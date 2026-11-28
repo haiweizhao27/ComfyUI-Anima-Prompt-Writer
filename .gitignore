@@ -1,24 +1,17 @@
-# 本机专用，不入库
+# 模型权重不入库（体积大、按需下载）
+llm/
+*.gguf
+*.safetensors
+model_dirs.txt
 llama_dir.txt
-chars.json
-bin/
 
-# 备份
-*.bak.json
-*.full.bak.*
+# 大体积可选数据（需要时自行放入插件目录）
+tag.sqlite
+lex_ext.json
+characters_moss.json
+artists_master.json
 
-# Python
+# 运行期
 __pycache__/
-*.py[cod]
-*.egg-info/
-.venv/
-venv/
-
-# 编辑器 / 系统
-.vscode/
-.idea/
+*.pyc
 .DS_Store
-Thumbs.db
-
-# 输出
-*.log

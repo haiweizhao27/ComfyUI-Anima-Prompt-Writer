@@ -1,0 +1,6757 @@
+{
+ "Fooocus Sharp": {
+  "weak": [
+   "cinematic still",
+   "emotional"
+  ],
+  "normal": [
+   "cinematic still",
+   "emotional",
+   "harmonious",
+   "vignette"
+  ],
+  "strong": [
+   "cinematic still",
+   "emotional",
+   "harmonious",
+   "vignette",
+   "4k epic detailed",
+   "shot on kodak"
+  ],
+  "neg": [
+   "anime",
+   "cartoon",
+   "graphic",
+   "(blur",
+   "bokeh)",
+   "painting",
+   "crayon",
+   "graphite"
+  ]
+ },
+ "Fooocus Masterpiece": {
+  "weak": [
+   "ultra-detailed",
+   "illustration"
+  ],
+  "normal": [
+   "ultra-detailed",
+   "illustration",
+   "disheveled hair",
+   "detailed eyes"
+  ],
+  "strong": [
+   "ultra-detailed",
+   "illustration",
+   "disheveled hair",
+   "detailed eyes",
+   "perfect composition",
+   "moist skin"
+  ],
+  "neg": [
+   "longbody",
+   "missing fingers",
+   "pubic hair",
+   "extra digit",
+   "fewer digits",
+   "cropped"
+  ]
+ },
+ "Fooocus Photograph": {
+  "weak": [
+   "photograph",
+   "50mm"
+  ],
+  "normal": [
+   "photograph",
+   "50mm",
+   "35mm photo",
+   "grainy"
+  ],
+  "strong": [
+   "photograph",
+   "50mm",
+   "35mm photo",
+   "grainy",
+   "vignette",
+   "vintage"
+  ],
+  "neg": [
+   "brad pitt",
+   "bokeh",
+   "depth of field",
+   "cropped",
+   "regular face",
+   "saturated",
+   "contrast",
+   "semi-realistic"
+  ]
+ },
+ "Fooocus Cinematic": {
+  "weak": [
+   "cinematic still",
+   "emotional"
+  ],
+  "normal": [
+   "cinematic still",
+   "emotional",
+   "harmonious",
+   "vignette"
+  ],
+  "strong": [
+   "cinematic still",
+   "emotional",
+   "harmonious",
+   "vignette",
+   "high budget",
+   "bokeh"
+  ],
+  "neg": [
+   "anime",
+   "cartoon",
+   "graphic",
+   "painting",
+   "crayon",
+   "graphite",
+   "abstract",
+   "glitch"
+  ]
+ },
+ "sai-3d-model": {
+  "weak": [
+   "professional 3d model",
+   "octane render"
+  ],
+  "normal": [
+   "professional 3d model",
+   "octane render",
+   "volumetric",
+   "dramatic lighting"
+  ],
+  "strong": [
+   "professional 3d model",
+   "octane render",
+   "volumetric",
+   "dramatic lighting"
+  ],
+  "neg": [
+   "noisy",
+   "low poly",
+   "painting"
+  ]
+ },
+ "sai-analog film": {
+  "weak": [
+   "analog film photo",
+   "faded film"
+  ],
+  "normal": [
+   "analog film photo",
+   "faded film",
+   "desaturated",
+   "35mm photo"
+  ],
+  "strong": [
+   "analog film photo",
+   "faded film",
+   "desaturated",
+   "35mm photo",
+   "grainy",
+   "vignette"
+  ],
+  "neg": [
+   "painting",
+   "drawing",
+   "illustration",
+   "glitch",
+   "cross-eyed"
+  ]
+ },
+ "sai-anime": {
+  "weak": [
+   "anime artwork",
+   "anime style"
+  ],
+  "normal": [
+   "anime artwork",
+   "anime style",
+   "key visual",
+   "vibrant"
+  ],
+  "strong": [
+   "anime artwork",
+   "anime style",
+   "key visual",
+   "vibrant",
+   "studio anime"
+  ],
+  "neg": [
+   "photo",
+   "black and white",
+   "realism",
+   "low contrast"
+  ]
+ },
+ "sai-cinematic": {
+  "weak": [
+   "cinematic film still",
+   "shallow depth of field"
+  ],
+  "normal": [
+   "cinematic film still",
+   "shallow depth of field",
+   "vignette",
+   "high budget"
+  ],
+  "strong": [
+   "cinematic film still",
+   "shallow depth of field",
+   "vignette",
+   "high budget",
+   "bokeh",
+   "cinemascope"
+  ],
+  "neg": [
+   "anime",
+   "cartoon",
+   "graphic",
+   "painting",
+   "crayon",
+   "graphite",
+   "abstract",
+   "glitch"
+  ]
+ },
+ "sai-comic book": {
+  "weak": [
+   "comic",
+   "graphic illustration"
+  ],
+  "normal": [
+   "comic",
+   "graphic illustration",
+   "comic art",
+   "graphic novel art"
+  ],
+  "strong": [
+   "comic",
+   "graphic illustration",
+   "comic art",
+   "graphic novel art",
+   "vibrant"
+  ],
+  "neg": [
+   "photograph",
+   "glitch",
+   "noisy",
+   "realistic",
+   "stock photo"
+  ]
+ },
+ "sai-craft clay": {
+  "weak": [
+   "play-doh style",
+   "sculpture"
+  ],
+  "normal": [
+   "play-doh style",
+   "sculpture",
+   "clay art",
+   "centered composition"
+  ],
+  "strong": [
+   "play-doh style",
+   "sculpture",
+   "clay art",
+   "centered composition",
+   "claymation"
+  ],
+  "neg": [
+   "sloppy",
+   "messy",
+   "grainy",
+   "photo"
+  ]
+ },
+ "sai-digital art": {
+  "weak": [
+   "concept art",
+   "digital artwork"
+  ],
+  "normal": [
+   "concept art",
+   "digital artwork",
+   "illustrative",
+   "painterly"
+  ],
+  "strong": [
+   "concept art",
+   "digital artwork",
+   "illustrative",
+   "painterly",
+   "matte painting"
+  ],
+  "neg": [
+   "photo",
+   "photorealistic",
+   "realism"
+  ]
+ },
+ "sai-enhance": {
+  "weak": [
+   "breathtaking",
+   "award-winning"
+  ],
+  "normal": [
+   "breathtaking",
+   "award-winning",
+   "professional"
+  ],
+  "strong": [
+   "breathtaking",
+   "award-winning",
+   "professional"
+  ],
+  "neg": [
+   "noisy",
+   "distorted",
+   "grainy"
+  ]
+ },
+ "sai-fantasy art": {
+  "weak": [
+   "ethereal fantasy concept art of",
+   "magnificent"
+  ],
+  "normal": [
+   "ethereal fantasy concept art of",
+   "magnificent",
+   "celestial",
+   "ethereal"
+  ],
+  "strong": [
+   "ethereal fantasy concept art of",
+   "magnificent",
+   "celestial",
+   "ethereal",
+   "painterly",
+   "epic"
+  ],
+  "neg": [
+   "photographic",
+   "realistic",
+   "realism",
+   "35mm film",
+   "dslr",
+   "cropped",
+   "frame",
+   "glitch"
+  ]
+ },
+ "sai-isometric": {
+  "weak": [
+   "isometric style",
+   "vibrant"
+  ],
+  "normal": [
+   "isometric style",
+   "vibrant",
+   "beautiful",
+   "crisp"
+  ],
+  "strong": [
+   "isometric style",
+   "vibrant",
+   "beautiful",
+   "crisp",
+   "intricate"
+  ],
+  "neg": [
+   "blur",
+   "noise",
+   "noisy",
+   "realistic",
+   "photographic"
+  ]
+ },
+ "sai-line art": {
+  "weak": [
+   "line art drawing",
+   "professional"
+  ],
+  "normal": [
+   "line art drawing",
+   "professional",
+   "sleek",
+   "modern"
+  ],
+  "strong": [
+   "line art drawing",
+   "professional",
+   "sleek",
+   "modern",
+   "minimalist",
+   "graphic"
+  ],
+  "neg": [
+   "anime",
+   "photorealistic",
+   "35mm film",
+   "glitch",
+   "noisy",
+   "off-center",
+   "cross-eyed",
+   "closed eyes"
+  ]
+ },
+ "sai-lowpoly": {
+  "weak": [
+   "low-poly style",
+   "low-poly game art"
+  ],
+  "normal": [
+   "low-poly style",
+   "low-poly game art",
+   "polygon mesh",
+   "jagged"
+  ],
+  "strong": [
+   "low-poly style",
+   "low-poly game art",
+   "polygon mesh",
+   "jagged",
+   "blocky",
+   "wireframe edges"
+  ],
+  "neg": [
+   "noisy",
+   "sloppy",
+   "messy",
+   "grainy",
+   "photo"
+  ]
+ },
+ "sai-neonpunk": {
+  "weak": [
+   "neonpunk style",
+   "cyberpunk"
+  ],
+  "normal": [
+   "neonpunk style",
+   "cyberpunk",
+   "vaporwave",
+   "neon"
+  ],
+  "strong": [
+   "neonpunk style",
+   "cyberpunk",
+   "vaporwave",
+   "neon",
+   "vibes",
+   "vibrant"
+  ],
+  "neg": [
+   "painting",
+   "drawing",
+   "illustration",
+   "glitch",
+   "cross-eyed"
+  ]
+ },
+ "sai-origami": {
+  "weak": [
+   "origami style",
+   "paper art"
+  ],
+  "normal": [
+   "origami style",
+   "paper art",
+   "pleated paper",
+   "folded"
+  ],
+  "strong": [
+   "origami style",
+   "paper art",
+   "pleated paper",
+   "folded",
+   "origami art",
+   "pleats"
+  ],
+  "neg": [
+   "noisy",
+   "sloppy",
+   "messy",
+   "grainy",
+   "photo"
+  ]
+ },
+ "sai-photographic": {
+  "weak": [
+   "cinematic photo",
+   "35mm photograph"
+  ],
+  "normal": [
+   "cinematic photo",
+   "35mm photograph",
+   "film",
+   "bokeh"
+  ],
+  "strong": [
+   "cinematic photo",
+   "35mm photograph",
+   "film",
+   "bokeh",
+   "professional"
+  ],
+  "neg": [
+   "drawing",
+   "painting",
+   "crayon",
+   "sketch",
+   "graphite",
+   "impressionist",
+   "noisy",
+   "soft"
+  ]
+ },
+ "sai-pixel art": {
+  "weak": [
+   "pixel-art",
+   "low-res"
+  ],
+  "normal": [
+   "pixel-art",
+   "low-res",
+   "blocky",
+   "pixel art style"
+  ],
+  "strong": [
+   "pixel-art",
+   "low-res",
+   "blocky",
+   "pixel art style",
+   "8-bit graphics"
+  ],
+  "neg": [
+   "sloppy",
+   "messy",
+   "noisy",
+   "photo",
+   "realistic"
+  ]
+ },
+ "mre-cinematic-dynamic": {
+  "weak": [
+   "epic cinematic shot of dynamic in motion",
+   "main subject of high budget action movie"
+  ],
+  "normal": [
+   "epic cinematic shot of dynamic in motion",
+   "main subject of high budget action movie",
+   "raw photo",
+   "motion blur"
+  ],
+  "strong": [
+   "epic cinematic shot of dynamic in motion",
+   "main subject of high budget action movie",
+   "raw photo",
+   "motion blur",
+   "high resolution"
+  ],
+  "neg": [
+   "static",
+   "still",
+   "motionless",
+   "sluggish. drawing",
+   "painting",
+   "illustration",
+   "low resolution"
+  ]
+ },
+ "mre-spontaneous-picture": {
+  "weak": [
+   "spontaneous picture of",
+   "taken by talented amateur"
+  ],
+  "normal": [
+   "spontaneous picture of",
+   "taken by talented amateur",
+   "high resolution",
+   "magical moment"
+  ],
+  "strong": [
+   "spontaneous picture of",
+   "taken by talented amateur",
+   "high resolution",
+   "magical moment",
+   "natural look",
+   "simple but good looking"
+  ],
+  "neg": [
+   "low resolution"
+  ]
+ },
+ "mre-artistic-vision": {
+  "weak": [
+   "powerful artistic vision of",
+   "high resolution"
+  ],
+  "normal": [
+   "powerful artistic vision of",
+   "high resolution"
+  ],
+  "strong": [
+   "powerful artistic vision of",
+   "high resolution"
+  ],
+  "neg": [
+   "insignificant",
+   "flawed",
+   "low resolution"
+  ]
+ },
+ "mre-dark-dream": {
+  "weak": [
+   "dark and unsettling dream showing",
+   "high resolution"
+  ],
+  "normal": [
+   "dark and unsettling dream showing",
+   "high resolution",
+   "created by genius but depressed mad artist",
+   "grim beauty"
+  ],
+  "strong": [
+   "dark and unsettling dream showing",
+   "high resolution",
+   "created by genius but depressed mad artist",
+   "grim beauty"
+  ],
+  "neg": [
+   "naive",
+   "cheerful. comfortable",
+   "casual",
+   "boring",
+   "low resolution"
+  ]
+ },
+ "mre-gloomy-art": {
+  "weak": [
+   "forming",
+   "masterful usage of lighting"
+  ],
+  "normal": [
+   "forming",
+   "masterful usage of lighting",
+   "shadows and chiaroscuro",
+   "made by black-hearted artist"
+  ],
+  "strong": [
+   "forming",
+   "masterful usage of lighting",
+   "shadows and chiaroscuro",
+   "made by black-hearted artist",
+   "drawing from darkness",
+   "high resolution"
+  ],
+  "neg": [
+   "low resolution"
+  ]
+ },
+ "mre-bad-dream": {
+  "weak": [
+   "true horror",
+   "bone-chilling vision"
+  ],
+  "normal": [
+   "true horror",
+   "bone-chilling vision",
+   "mad world that shouldn't exist",
+   "high resolution"
+  ],
+  "strong": [
+   "true horror",
+   "bone-chilling vision",
+   "mad world that shouldn't exist",
+   "high resolution"
+  ],
+  "neg": [
+   "nice dream",
+   "low resolution"
+  ]
+ },
+ "mre-underground": {
+  "weak": [
+   "uncanny caliginous vision of",
+   "created by remarkable underground artist"
+  ],
+  "normal": [
+   "uncanny caliginous vision of",
+   "created by remarkable underground artist",
+   "high resolution",
+   "raw and brutal art"
+  ],
+  "strong": [
+   "uncanny caliginous vision of",
+   "created by remarkable underground artist",
+   "high resolution",
+   "raw and brutal art",
+   "careless but impressive style",
+   "inspired by darkness and chaos"
+  ],
+  "neg": [
+   "photography",
+   "mainstream",
+   "low resolution"
+  ]
+ },
+ "mre-surreal-painting": {
+  "weak": [
+   "harmonious madness",
+   "synergy with chance"
+  ],
+  "normal": [
+   "harmonious madness",
+   "synergy with chance",
+   "unique artstyle",
+   "mindbending art"
+  ],
+  "strong": [
+   "harmonious madness",
+   "synergy with chance",
+   "unique artstyle",
+   "mindbending art",
+   "magical surrealism",
+   "high resolution"
+  ],
+  "neg": [
+   "photography",
+   "illustration",
+   "drawing. realistic",
+   "possible. logical",
+   "low resolution"
+  ]
+ },
+ "mre-dynamic-illustration": {
+  "weak": [
+   "insanely dynamic illustration of",
+   "high resolution"
+  ],
+  "normal": [
+   "insanely dynamic illustration of",
+   "high resolution",
+   "crazy artstyle",
+   "careless brushstrokes"
+  ],
+  "strong": [
+   "insanely dynamic illustration of",
+   "high resolution",
+   "crazy artstyle",
+   "careless brushstrokes",
+   "emotional and fun"
+  ],
+  "neg": [
+   "photography",
+   "realistic. static",
+   "still",
+   "slow",
+   "low resolution"
+  ]
+ },
+ "mre-undead-art": {
+  "weak": [
+   "tribute to the death and decay",
+   "miserable art of the damned"
+  ],
+  "normal": [
+   "tribute to the death and decay",
+   "miserable art of the damned",
+   "wretched and decaying world",
+   "high resolution"
+  ],
+  "strong": [
+   "tribute to the death and decay",
+   "miserable art of the damned",
+   "wretched and decaying world",
+   "high resolution"
+  ],
+  "neg": [
+   "alive",
+   "playful",
+   "low resolution"
+  ]
+ },
+ "mre-elemental-art": {
+  "weak": [
+   "avatar of elements",
+   "magical surrealism"
+  ],
+  "normal": [
+   "avatar of elements",
+   "magical surrealism",
+   "wizardry",
+   "high resolution"
+  ],
+  "strong": [
+   "avatar of elements",
+   "magical surrealism",
+   "wizardry",
+   "high resolution"
+  ],
+  "neg": [
+   "photography",
+   "realistic",
+   "low resolution"
+  ]
+ },
+ "mre-space-art": {
+  "weak": [
+   "symbol of the interstellar singularity",
+   "high resolution"
+  ],
+  "normal": [
+   "symbol of the interstellar singularity",
+   "high resolution"
+  ],
+  "strong": [
+   "symbol of the interstellar singularity",
+   "high resolution"
+  ],
+  "neg": [
+   "created by human race",
+   "low resolution"
+  ]
+ },
+ "mre-ancient-illustration": {
+  "weak": [
+   "sublime ancient illustration of",
+   "predating human civilization"
+  ],
+  "normal": [
+   "sublime ancient illustration of",
+   "predating human civilization",
+   "crude and simple",
+   "but also surprisingly beautiful artwork"
+  ],
+  "strong": [
+   "sublime ancient illustration of",
+   "predating human civilization",
+   "crude and simple",
+   "but also surprisingly beautiful artwork",
+   "made by genius primeval artist",
+   "high resolution"
+  ],
+  "neg": [
+   "low resolution"
+  ]
+ },
+ "mre-brave-art": {
+  "weak": [
+   "brave",
+   "shocking"
+  ],
+  "normal": [
+   "brave",
+   "shocking",
+   "and brutally true art showing",
+   "truth found in chaos"
+  ],
+  "strong": [
+   "brave",
+   "shocking",
+   "and brutally true art showing",
+   "truth found in chaos",
+   "high resolution"
+  ],
+  "neg": [
+   "low resolution"
+  ]
+ },
+ "mre-heroic-fantasy": {
+  "weak": [
+   "heroic fantasy painting of",
+   "in the dangerous fantasy world"
+  ],
+  "normal": [
+   "heroic fantasy painting of",
+   "in the dangerous fantasy world",
+   "airbrush over oil on canvas",
+   "high resolution"
+  ],
+  "strong": [
+   "heroic fantasy painting of",
+   "in the dangerous fantasy world",
+   "airbrush over oil on canvas",
+   "high resolution"
+  ],
+  "neg": [
+   "low resolution"
+  ]
+ },
+ "mre-dark-cyberpunk": {
+  "weak": [
+   "ruled by ruthless criminal corporations",
+   "high resolution"
+  ],
+  "normal": [
+   "ruled by ruthless criminal corporations",
+   "high resolution"
+  ],
+  "strong": [
+   "ruled by ruthless criminal corporations",
+   "high resolution"
+  ],
+  "neg": [
+   "low resolution"
+  ]
+ },
+ "mre-lyrical-geometry": {
+  "weak": [
+   "oil on metal",
+   "high resolution"
+  ],
+  "normal": [
+   "oil on metal",
+   "high resolution"
+  ],
+  "strong": [
+   "oil on metal",
+   "high resolution"
+  ],
+  "neg": [
+   "photography",
+   "realistic",
+   "drawing",
+   "low resolution"
+  ]
+ },
+ "mre-sumi-e-symbolic": {
+  "weak": [
+   "master level raw art",
+   "high resolution"
+  ],
+  "normal": [
+   "master level raw art",
+   "high resolution"
+  ],
+  "strong": [
+   "master level raw art",
+   "high resolution"
+  ],
+  "neg": [
+   "photography",
+   "low resolution"
+  ]
+ },
+ "mre-sumi-e-detailed": {
+  "weak": [
+   "highly detailed black sumi-e painting of",
+   "in-depth study of perfection"
+  ],
+  "normal": [
+   "highly detailed black sumi-e painting of",
+   "in-depth study of perfection",
+   "created by a master",
+   "high resolution"
+  ],
+  "strong": [
+   "highly detailed black sumi-e painting of",
+   "in-depth study of perfection",
+   "created by a master",
+   "high resolution"
+  ],
+  "neg": [
+   "low resolution"
+  ]
+ },
+ "mre-manga": {
+  "weak": [
+   "manga artwork presenting",
+   "created by japanese manga artist"
+  ],
+  "normal": [
+   "manga artwork presenting",
+   "created by japanese manga artist",
+   "highly emotional",
+   "high resolution"
+  ],
+  "strong": [
+   "manga artwork presenting",
+   "created by japanese manga artist",
+   "highly emotional",
+   "high resolution"
+  ],
+  "neg": [
+   "low resolution"
+  ]
+ },
+ "mre-anime": {
+  "weak": [
+   "anime artwork illustrating",
+   "created by japanese anime studio"
+  ],
+  "normal": [
+   "anime artwork illustrating",
+   "created by japanese anime studio",
+   "highly emotional",
+   "high resolution"
+  ],
+  "strong": [
+   "anime artwork illustrating",
+   "created by japanese anime studio",
+   "highly emotional",
+   "high resolution"
+  ],
+  "neg": [
+   "low resolution"
+  ]
+ },
+ "mre-comic": {
+  "weak": [
+   "fabulous artwork",
+   "high resolution"
+  ],
+  "normal": [
+   "fabulous artwork",
+   "high resolution"
+  ],
+  "strong": [
+   "fabulous artwork",
+   "high resolution"
+  ],
+  "neg": [
+   "low resolution"
+  ]
+ },
+ "ads-advertising": {
+  "weak": [
+   "advertising poster style",
+   "professional"
+  ],
+  "normal": [
+   "advertising poster style",
+   "professional",
+   "modern",
+   "product-focused"
+  ],
+  "strong": [
+   "advertising poster style",
+   "professional",
+   "modern",
+   "product-focused",
+   "commercial",
+   "eye-catching"
+  ],
+  "neg": [
+   "noisy",
+   "amateurish",
+   "sloppy",
+   "unattractive"
+  ]
+ },
+ "ads-automotive": {
+  "weak": [
+   "automotive advertisement style",
+   "sleek"
+  ],
+  "normal": [
+   "automotive advertisement style",
+   "sleek",
+   "dynamic",
+   "professional"
+  ],
+  "strong": [
+   "automotive advertisement style",
+   "sleek",
+   "dynamic",
+   "professional",
+   "commercial",
+   "vehicle-focused"
+  ],
+  "neg": [
+   "noisy",
+   "unattractive",
+   "sloppy",
+   "unprofessional"
+  ]
+ },
+ "ads-corporate": {
+  "weak": [
+   "corporate branding style",
+   "professional"
+  ],
+  "normal": [
+   "corporate branding style",
+   "professional",
+   "clean",
+   "modern"
+  ],
+  "strong": [
+   "corporate branding style",
+   "professional",
+   "clean",
+   "modern",
+   "sleek",
+   "minimalist"
+  ],
+  "neg": [
+   "noisy",
+   "grungy",
+   "sloppy",
+   "cluttered",
+   "disorganized"
+  ]
+ },
+ "ads-fashion editorial": {
+  "weak": [
+   "fashion editorial style",
+   "high fashion"
+  ],
+  "normal": [
+   "fashion editorial style",
+   "high fashion",
+   "trendy",
+   "stylish"
+  ],
+  "strong": [
+   "fashion editorial style",
+   "high fashion",
+   "trendy",
+   "stylish",
+   "editorial",
+   "magazine style"
+  ],
+  "neg": [
+   "outdated",
+   "noisy",
+   "unattractive",
+   "sloppy"
+  ]
+ },
+ "ads-food photography": {
+  "weak": [
+   "food photography style",
+   "appetizing"
+  ],
+  "normal": [
+   "food photography style",
+   "appetizing",
+   "professional",
+   "culinary"
+  ],
+  "strong": [
+   "food photography style",
+   "appetizing",
+   "professional",
+   "culinary",
+   "high-resolution",
+   "commercial"
+  ],
+  "neg": [
+   "unappetizing",
+   "sloppy",
+   "unprofessional",
+   "noisy"
+  ]
+ },
+ "ads-gourmet food photography": {
+  "weak": [
+   "gourmet food photo of",
+   "soft natural lighting"
+  ],
+  "normal": [
+   "gourmet food photo of",
+   "soft natural lighting",
+   "macro details",
+   "vibrant colors"
+  ],
+  "strong": [
+   "gourmet food photo of",
+   "soft natural lighting",
+   "macro details",
+   "vibrant colors",
+   "fresh ingredients",
+   "glistening textures"
+  ],
+  "neg": [
+   "cartoon",
+   "anime",
+   "sketch",
+   "grayscale",
+   "dull",
+   "overexposed",
+   "cluttered",
+   "messy plate"
+  ]
+ },
+ "ads-luxury": {
+  "weak": [
+   "luxury product style",
+   "elegant"
+  ],
+  "normal": [
+   "luxury product style",
+   "elegant",
+   "sophisticated",
+   "high-end"
+  ],
+  "strong": [
+   "luxury product style",
+   "elegant",
+   "sophisticated",
+   "high-end",
+   "luxurious",
+   "professional"
+  ],
+  "neg": [
+   "cheap",
+   "noisy",
+   "unattractive",
+   "amateurish"
+  ]
+ },
+ "ads-real estate": {
+  "weak": [
+   "real estate photography style",
+   "professional"
+  ],
+  "normal": [
+   "real estate photography style",
+   "professional",
+   "inviting",
+   "well-lit"
+  ],
+  "strong": [
+   "real estate photography style",
+   "professional",
+   "inviting",
+   "well-lit",
+   "high-resolution",
+   "property-focused"
+  ],
+  "neg": [
+   "dark",
+   "unappealing",
+   "noisy",
+   "unprofessional"
+  ]
+ },
+ "ads-retail": {
+  "weak": [
+   "retail packaging style",
+   "vibrant"
+  ],
+  "normal": [
+   "retail packaging style",
+   "vibrant",
+   "enticing",
+   "commercial"
+  ],
+  "strong": [
+   "retail packaging style",
+   "vibrant",
+   "enticing",
+   "commercial",
+   "product-focused",
+   "eye-catching"
+  ],
+  "neg": [
+   "noisy",
+   "amateurish",
+   "sloppy",
+   "unattractive"
+  ]
+ },
+ "artstyle-abstract": {
+  "weak": [
+   "abstract style",
+   "non-representational"
+  ],
+  "normal": [
+   "abstract style",
+   "non-representational",
+   "colors and shapes",
+   "expression of feelings"
+  ],
+  "strong": [
+   "abstract style",
+   "non-representational",
+   "colors and shapes",
+   "expression of feelings",
+   "imaginative"
+  ],
+  "neg": [
+   "realistic",
+   "photographic",
+   "figurative",
+   "concrete"
+  ]
+ },
+ "artstyle-abstract expressionism": {
+  "weak": [
+   "abstract expressionist painting",
+   "energetic brushwork"
+  ],
+  "normal": [
+   "abstract expressionist painting",
+   "energetic brushwork",
+   "bold colors",
+   "abstract forms"
+  ],
+  "strong": [
+   "abstract expressionist painting",
+   "energetic brushwork",
+   "bold colors",
+   "abstract forms",
+   "expressive",
+   "emotional"
+  ],
+  "neg": [
+   "realistic",
+   "photorealistic",
+   "low contrast",
+   "plain",
+   "simple",
+   "monochrome"
+  ]
+ },
+ "artstyle-art deco": {
+  "weak": [
+   "art deco style",
+   "geometric shapes"
+  ],
+  "normal": [
+   "art deco style",
+   "geometric shapes",
+   "bold colors",
+   "luxurious"
+  ],
+  "strong": [
+   "art deco style",
+   "geometric shapes",
+   "bold colors",
+   "luxurious",
+   "elegant",
+   "decorative"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic",
+   "modernist",
+   "minimalist"
+  ]
+ },
+ "artstyle-art nouveau": {
+  "weak": [
+   "art nouveau style",
+   "elegant"
+  ],
+  "normal": [
+   "art nouveau style",
+   "elegant",
+   "decorative",
+   "curvilinear forms"
+  ],
+  "strong": [
+   "art nouveau style",
+   "elegant",
+   "decorative",
+   "curvilinear forms",
+   "nature-inspired",
+   "ornate"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic",
+   "modernist",
+   "minimalist"
+  ]
+ },
+ "artstyle-constructivist": {
+  "weak": [
+   "constructivist style",
+   "geometric shapes"
+  ],
+  "normal": [
+   "constructivist style",
+   "geometric shapes",
+   "bold colors",
+   "dynamic composition"
+  ],
+  "strong": [
+   "constructivist style",
+   "geometric shapes",
+   "bold colors",
+   "dynamic composition",
+   "propaganda art style"
+  ],
+  "neg": [
+   "realistic",
+   "photorealistic",
+   "low contrast",
+   "plain",
+   "simple",
+   "abstract expressionism"
+  ]
+ },
+ "artstyle-cubist": {
+  "weak": [
+   "cubist artwork",
+   "geometric shapes"
+  ],
+  "normal": [
+   "cubist artwork",
+   "geometric shapes",
+   "abstract",
+   "innovative"
+  ],
+  "strong": [
+   "cubist artwork",
+   "geometric shapes",
+   "abstract",
+   "innovative",
+   "revolutionary"
+  ],
+  "neg": [
+   "anime",
+   "photorealistic",
+   "35mm film",
+   "glitch",
+   "low contrast",
+   "noisy"
+  ]
+ },
+ "artstyle-expressionist": {
+  "weak": [
+   "expressionist",
+   "raw"
+  ],
+  "normal": [
+   "expressionist",
+   "raw",
+   "emotional",
+   "dynamic"
+  ],
+  "strong": [
+   "expressionist",
+   "raw",
+   "emotional",
+   "dynamic",
+   "distortion for emotional effect",
+   "vibrant"
+  ],
+  "neg": [
+   "realism",
+   "symmetry",
+   "quiet",
+   "calm",
+   "photo"
+  ]
+ },
+ "artstyle-graffiti": {
+  "weak": [
+   "graffiti style",
+   "street art"
+  ],
+  "normal": [
+   "graffiti style",
+   "street art",
+   "vibrant",
+   "urban"
+  ],
+  "strong": [
+   "graffiti style",
+   "street art",
+   "vibrant",
+   "urban",
+   "tag",
+   "mural"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic"
+  ]
+ },
+ "artstyle-hyperrealism": {
+  "weak": [
+   "hyperrealistic art",
+   "extremely high-resolution details"
+  ],
+  "normal": [
+   "hyperrealistic art",
+   "extremely high-resolution details",
+   "photographic",
+   "realism pushed to extreme"
+  ],
+  "strong": [
+   "hyperrealistic art",
+   "extremely high-resolution details",
+   "photographic",
+   "realism pushed to extreme",
+   "fine texture",
+   "incredibly lifelike"
+  ],
+  "neg": [
+   "simplified",
+   "abstract",
+   "unrealistic",
+   "impressionistic",
+   "low resolution"
+  ]
+ },
+ "artstyle-impressionist": {
+  "weak": [
+   "impressionist painting",
+   "loose brushwork"
+  ],
+  "normal": [
+   "impressionist painting",
+   "loose brushwork",
+   "vibrant color",
+   "light and shadow play"
+  ],
+  "strong": [
+   "impressionist painting",
+   "loose brushwork",
+   "vibrant color",
+   "light and shadow play",
+   "captures feeling over form"
+  ],
+  "neg": [
+   "anime",
+   "photorealistic",
+   "35mm film",
+   "glitch",
+   "low contrast",
+   "noisy"
+  ]
+ },
+ "artstyle-pointillism": {
+  "weak": [
+   "pointillism style",
+   "composed entirely of small"
+  ],
+  "normal": [
+   "pointillism style",
+   "composed entirely of small",
+   "distinct dots of color",
+   "vibrant"
+  ],
+  "strong": [
+   "pointillism style",
+   "composed entirely of small",
+   "distinct dots of color",
+   "vibrant"
+  ],
+  "neg": [
+   "line drawing",
+   "smooth shading",
+   "large color fields",
+   "simplistic"
+  ]
+ },
+ "artstyle-pop art": {
+  "weak": [
+   "pop art style",
+   "bright colors"
+  ],
+  "normal": [
+   "pop art style",
+   "bright colors",
+   "bold outlines",
+   "popular culture themes"
+  ],
+  "strong": [
+   "pop art style",
+   "bright colors",
+   "bold outlines",
+   "popular culture themes",
+   "ironic or kitsch"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic",
+   "minimalist"
+  ]
+ },
+ "artstyle-psychedelic": {
+  "weak": [
+   "psychedelic style",
+   "vibrant colors"
+  ],
+  "normal": [
+   "psychedelic style",
+   "vibrant colors",
+   "swirling patterns",
+   "abstract forms"
+  ],
+  "strong": [
+   "psychedelic style",
+   "vibrant colors",
+   "swirling patterns",
+   "abstract forms",
+   "surreal",
+   "trippy"
+  ],
+  "neg": [
+   "monochrome",
+   "black and white",
+   "low contrast",
+   "realistic",
+   "photorealistic",
+   "plain",
+   "simple"
+  ]
+ },
+ "artstyle-renaissance": {
+  "weak": [
+   "renaissance style",
+   "realistic"
+  ],
+  "normal": [
+   "renaissance style",
+   "realistic",
+   "perspective",
+   "light and shadow"
+  ],
+  "strong": [
+   "renaissance style",
+   "realistic",
+   "perspective",
+   "light and shadow",
+   "religious or mythological themes"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "modernist",
+   "minimalist",
+   "abstract"
+  ]
+ },
+ "artstyle-steampunk": {
+  "weak": [
+   "steampunk style",
+   "antique"
+  ],
+  "normal": [
+   "steampunk style",
+   "antique",
+   "mechanical",
+   "brass and copper tones"
+  ],
+  "strong": [
+   "steampunk style",
+   "antique",
+   "mechanical",
+   "brass and copper tones",
+   "gears",
+   "intricate"
+  ],
+  "neg": [
+   "glitch",
+   "noisy",
+   "low contrast",
+   "anime",
+   "photorealistic"
+  ]
+ },
+ "artstyle-surrealist": {
+  "weak": [
+   "surrealist art",
+   "dreamlike"
+  ],
+  "normal": [
+   "surrealist art",
+   "dreamlike",
+   "mysterious",
+   "provocative"
+  ],
+  "strong": [
+   "surrealist art",
+   "dreamlike",
+   "mysterious",
+   "provocative",
+   "symbolic",
+   "intricate"
+  ],
+  "neg": [
+   "anime",
+   "photorealistic",
+   "realistic",
+   "glitch",
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "artstyle-typography": {
+  "weak": [
+   "typographic art",
+   "stylized"
+  ],
+  "normal": [
+   "typographic art",
+   "stylized",
+   "intricate",
+   "artistic"
+  ],
+  "strong": [
+   "typographic art",
+   "stylized",
+   "intricate",
+   "artistic",
+   "text-based"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic"
+  ]
+ },
+ "artstyle-watercolor": {
+  "weak": [
+   "watercolor painting",
+   "vibrant"
+  ],
+  "normal": [
+   "watercolor painting",
+   "vibrant",
+   "beautiful",
+   "painterly"
+  ],
+  "strong": [
+   "watercolor painting",
+   "vibrant",
+   "beautiful",
+   "painterly",
+   "textural",
+   "artistic"
+  ],
+  "neg": [
+   "anime",
+   "photorealistic",
+   "35mm film",
+   "glitch",
+   "low contrast",
+   "noisy"
+  ]
+ },
+ "futuristic-biomechanical": {
+  "weak": [
+   "biomechanical style",
+   "blend of organic and mechanical elements"
+  ],
+  "normal": [
+   "biomechanical style",
+   "blend of organic and mechanical elements",
+   "futuristic",
+   "cybernetic"
+  ],
+  "strong": [
+   "biomechanical style",
+   "blend of organic and mechanical elements",
+   "futuristic",
+   "cybernetic",
+   "intricate"
+  ],
+  "neg": [
+   "natural",
+   "rustic",
+   "primitive",
+   "organic",
+   "simplistic"
+  ]
+ },
+ "futuristic-biomechanical cyberpunk": {
+  "weak": [
+   "biomechanical cyberpunk",
+   "cybernetics"
+  ],
+  "normal": [
+   "biomechanical cyberpunk",
+   "cybernetics",
+   "human-machine fusion",
+   "dystopian"
+  ],
+  "strong": [
+   "biomechanical cyberpunk",
+   "cybernetics",
+   "human-machine fusion",
+   "dystopian",
+   "organic meets artificial",
+   "dark"
+  ],
+  "neg": [
+   "natural",
+   "colorful",
+   "sketch",
+   "low contrast",
+   "watercolor"
+  ]
+ },
+ "futuristic-cybernetic": {
+  "weak": [
+   "cybernetic style",
+   "futuristic"
+  ],
+  "normal": [
+   "cybernetic style",
+   "futuristic",
+   "technological",
+   "cybernetic enhancements"
+  ],
+  "strong": [
+   "cybernetic style",
+   "futuristic",
+   "technological",
+   "cybernetic enhancements",
+   "robotics",
+   "artificial intelligence themes"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic",
+   "historical",
+   "medieval"
+  ]
+ },
+ "futuristic-cybernetic robot": {
+  "weak": [
+   "cybernetic robot",
+   "android"
+  ],
+  "normal": [
+   "cybernetic robot",
+   "android",
+   "machine",
+   "metal"
+  ],
+  "strong": [
+   "cybernetic robot",
+   "android",
+   "machine",
+   "metal",
+   "wires",
+   "tech"
+  ],
+  "neg": [
+   "organic",
+   "natural",
+   "human",
+   "sketch",
+   "watercolor",
+   "low contrast"
+  ]
+ },
+ "futuristic-cyberpunk cityscape": {
+  "weak": [
+   "cyberpunk cityscape",
+   "neon lights"
+  ],
+  "normal": [
+   "cyberpunk cityscape",
+   "neon lights",
+   "dark alleys",
+   "skyscrapers"
+  ],
+  "strong": [
+   "cyberpunk cityscape",
+   "neon lights",
+   "dark alleys",
+   "skyscrapers",
+   "futuristic",
+   "vibrant colors"
+  ],
+  "neg": [
+   "natural",
+   "rural",
+   "low contrast",
+   "black and white",
+   "sketch",
+   "watercolor"
+  ]
+ },
+ "futuristic-futuristic": {
+  "weak": [
+   "futuristic style",
+   "sleek"
+  ],
+  "normal": [
+   "futuristic style",
+   "sleek",
+   "modern",
+   "ultramodern"
+  ],
+  "strong": [
+   "futuristic style",
+   "sleek",
+   "modern",
+   "ultramodern",
+   "high tech"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic",
+   "vintage",
+   "antique"
+  ]
+ },
+ "futuristic-retro cyberpunk": {
+  "weak": [
+   "retro cyberpunk",
+   "80's inspired"
+  ],
+  "normal": [
+   "retro cyberpunk",
+   "80's inspired",
+   "synthwave",
+   "neon"
+  ],
+  "strong": [
+   "retro cyberpunk",
+   "80's inspired",
+   "synthwave",
+   "neon",
+   "vibrant",
+   "retro futurism"
+  ],
+  "neg": [
+   "modern",
+   "desaturated",
+   "black and white",
+   "realism",
+   "low contrast"
+  ]
+ },
+ "futuristic-retro futurism": {
+  "weak": [
+   "retro-futuristic",
+   "vintage sci-fi"
+  ],
+  "normal": [
+   "retro-futuristic",
+   "vintage sci-fi",
+   "50s and 60s style",
+   "atomic age"
+  ],
+  "strong": [
+   "retro-futuristic",
+   "vintage sci-fi",
+   "50s and 60s style",
+   "atomic age",
+   "vibrant"
+  ],
+  "neg": [
+   "contemporary",
+   "realistic",
+   "rustic",
+   "primitive"
+  ]
+ },
+ "futuristic-sci-fi": {
+  "weak": [
+   "sci-fi style",
+   "futuristic"
+  ],
+  "normal": [
+   "sci-fi style",
+   "futuristic",
+   "technological",
+   "alien worlds"
+  ],
+  "strong": [
+   "sci-fi style",
+   "futuristic",
+   "technological",
+   "alien worlds",
+   "space themes",
+   "advanced civilizations"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic",
+   "historical",
+   "medieval"
+  ]
+ },
+ "futuristic-vaporwave": {
+  "weak": [
+   "vaporwave style",
+   "retro aesthetic"
+  ],
+  "normal": [
+   "vaporwave style",
+   "retro aesthetic",
+   "cyberpunk",
+   "vibrant"
+  ],
+  "strong": [
+   "vaporwave style",
+   "retro aesthetic",
+   "cyberpunk",
+   "vibrant",
+   "neon colors",
+   "vintage 80s and 90s style"
+  ],
+  "neg": [
+   "monochrome",
+   "muted colors",
+   "realism",
+   "rustic",
+   "minimalist",
+   "dark"
+  ]
+ },
+ "game-bubble bobble": {
+  "weak": [
+   "bubble bobble style",
+   "8-bit"
+  ],
+  "normal": [
+   "bubble bobble style",
+   "8-bit",
+   "cute",
+   "pixelated"
+  ],
+  "strong": [
+   "bubble bobble style",
+   "8-bit",
+   "cute",
+   "pixelated",
+   "fantasy",
+   "vibrant"
+  ],
+  "neg": [
+   "realistic",
+   "modern",
+   "photorealistic",
+   "violent",
+   "horror"
+  ]
+ },
+ "game-cyberpunk game": {
+  "weak": [
+   "cyberpunk game style",
+   "neon"
+  ],
+  "normal": [
+   "cyberpunk game style",
+   "neon",
+   "dystopian",
+   "futuristic"
+  ],
+  "strong": [
+   "cyberpunk game style",
+   "neon",
+   "dystopian",
+   "futuristic",
+   "digital",
+   "vibrant"
+  ],
+  "neg": [
+   "historical",
+   "natural",
+   "rustic",
+   "low detailed"
+  ]
+ },
+ "game-fighting game": {
+  "weak": [
+   "fighting game style",
+   "dynamic"
+  ],
+  "normal": [
+   "fighting game style",
+   "dynamic",
+   "vibrant",
+   "action-packed"
+  ],
+  "strong": [
+   "fighting game style",
+   "dynamic",
+   "vibrant",
+   "action-packed",
+   "detailed character design",
+   "reminiscent of fighting video games"
+  ],
+  "neg": [
+   "peaceful",
+   "calm",
+   "minimalist",
+   "photorealistic"
+  ]
+ },
+ "game-gta": {
+  "weak": [
+   "gta-style artwork",
+   "satirical"
+  ],
+  "normal": [
+   "gta-style artwork",
+   "satirical",
+   "exaggerated",
+   "pop art style"
+  ],
+  "strong": [
+   "gta-style artwork",
+   "satirical",
+   "exaggerated",
+   "pop art style",
+   "vibrant colors",
+   "iconic characters"
+  ],
+  "neg": [
+   "realistic",
+   "black and white",
+   "low contrast",
+   "impressionist",
+   "cubist",
+   "noisy"
+  ]
+ },
+ "game-mario": {
+  "weak": [
+   "super mario style",
+   "vibrant"
+  ],
+  "normal": [
+   "super mario style",
+   "vibrant",
+   "cute",
+   "cartoony"
+  ],
+  "strong": [
+   "super mario style",
+   "vibrant",
+   "cute",
+   "cartoony",
+   "fantasy",
+   "playful"
+  ],
+  "neg": [
+   "realistic",
+   "modern",
+   "horror",
+   "dystopian",
+   "violent"
+  ]
+ },
+ "game-minecraft": {
+  "weak": [
+   "minecraft style",
+   "blocky"
+  ],
+  "normal": [
+   "minecraft style",
+   "blocky",
+   "pixelated",
+   "vibrant colors"
+  ],
+  "strong": [
+   "minecraft style",
+   "blocky",
+   "pixelated",
+   "vibrant colors",
+   "recognizable characters and objects",
+   "game assets"
+  ],
+  "neg": [
+   "smooth",
+   "realistic",
+   "photorealistic",
+   "noise"
+  ]
+ },
+ "game-pokemon": {
+  "weak": [
+   "pokémon style",
+   "vibrant"
+  ],
+  "normal": [
+   "pokémon style",
+   "vibrant",
+   "cute",
+   "anime"
+  ],
+  "strong": [
+   "pokémon style",
+   "vibrant",
+   "cute",
+   "anime",
+   "fantasy",
+   "reminiscent of pokémon series"
+  ],
+  "neg": [
+   "realistic",
+   "modern",
+   "horror",
+   "dystopian",
+   "violent"
+  ]
+ },
+ "game-retro arcade": {
+  "weak": [
+   "retro arcade style",
+   "8-bit"
+  ],
+  "normal": [
+   "retro arcade style",
+   "8-bit",
+   "pixelated",
+   "vibrant"
+  ],
+  "strong": [
+   "retro arcade style",
+   "8-bit",
+   "pixelated",
+   "vibrant",
+   "classic video game",
+   "old school gaming"
+  ],
+  "neg": [
+   "modern",
+   "ultra-high resolution",
+   "photorealistic"
+  ]
+ },
+ "game-retro game": {
+  "weak": [
+   "retro game art",
+   "16-bit"
+  ],
+  "normal": [
+   "retro game art",
+   "16-bit",
+   "vibrant colors",
+   "pixelated"
+  ],
+  "strong": [
+   "retro game art",
+   "16-bit",
+   "vibrant colors",
+   "pixelated",
+   "nostalgic",
+   "charming"
+  ],
+  "neg": [
+   "realistic",
+   "photorealistic",
+   "35mm film",
+   "glitch",
+   "low contrast",
+   "noisy"
+  ]
+ },
+ "game-rpg fantasy game": {
+  "weak": [
+   "role-playing game (rpg) style fantasy",
+   "vibrant"
+  ],
+  "normal": [
+   "role-playing game (rpg) style fantasy",
+   "vibrant",
+   "immersive",
+   "reminiscent of high fantasy rpg games"
+  ],
+  "strong": [
+   "role-playing game (rpg) style fantasy",
+   "vibrant",
+   "immersive",
+   "reminiscent of high fantasy rpg games"
+  ],
+  "neg": [
+   "sci-fi",
+   "modern",
+   "urban",
+   "futuristic",
+   "low detailed"
+  ]
+ },
+ "game-strategy game": {
+  "weak": [
+   "strategy game style",
+   "overhead view"
+  ],
+  "normal": [
+   "strategy game style",
+   "overhead view",
+   "detailed map",
+   "units"
+  ],
+  "strong": [
+   "strategy game style",
+   "overhead view",
+   "detailed map",
+   "units"
+  ],
+  "neg": [
+   "first-person view",
+   "modern",
+   "photorealistic"
+  ]
+ },
+ "game-streetfighter": {
+  "weak": [
+   "street fighter style",
+   "vibrant"
+  ],
+  "normal": [
+   "street fighter style",
+   "vibrant",
+   "dynamic",
+   "arcade"
+  ],
+  "strong": [
+   "street fighter style",
+   "vibrant",
+   "dynamic",
+   "arcade",
+   "2d fighting game",
+   "reminiscent of street fighter series"
+  ],
+  "neg": [
+   "realistic",
+   "modern",
+   "photorealistic",
+   "turn-based strategy"
+  ]
+ },
+ "game-zelda": {
+  "weak": [
+   "legend of zelda style",
+   "vibrant"
+  ],
+  "normal": [
+   "legend of zelda style",
+   "vibrant",
+   "fantasy",
+   "epic"
+  ],
+  "strong": [
+   "legend of zelda style",
+   "vibrant",
+   "fantasy",
+   "epic",
+   "heroic",
+   "reminiscent of the legend of zelda series"
+  ],
+  "neg": [
+   "sci-fi",
+   "modern",
+   "realistic",
+   "horror"
+  ]
+ },
+ "misc-architectural": {
+  "weak": [
+   "architectural style",
+   "clean lines"
+  ],
+  "normal": [
+   "architectural style",
+   "clean lines",
+   "geometric shapes",
+   "minimalist"
+  ],
+  "strong": [
+   "architectural style",
+   "clean lines",
+   "geometric shapes",
+   "minimalist",
+   "modern",
+   "architectural drawing"
+  ],
+  "neg": [
+   "curved lines",
+   "ornate",
+   "baroque",
+   "abstract",
+   "grunge"
+  ]
+ },
+ "misc-disco": {
+  "weak": [
+   "disco-themed",
+   "vibrant"
+  ],
+  "normal": [
+   "disco-themed",
+   "vibrant",
+   "groovy",
+   "retro 70s style"
+  ],
+  "strong": [
+   "disco-themed",
+   "vibrant",
+   "groovy",
+   "retro 70s style",
+   "shiny disco balls",
+   "neon lights"
+  ],
+  "neg": [
+   "minimalist",
+   "rustic",
+   "monochrome",
+   "contemporary",
+   "simplistic"
+  ]
+ },
+ "misc-dreamscape": {
+  "weak": [
+   "dreamscape",
+   "surreal"
+  ],
+  "normal": [
+   "dreamscape",
+   "surreal",
+   "ethereal",
+   "dreamy"
+  ],
+  "strong": [
+   "dreamscape",
+   "surreal",
+   "ethereal",
+   "dreamy",
+   "mysterious",
+   "fantasy"
+  ],
+  "neg": [
+   "realistic",
+   "concrete",
+   "ordinary",
+   "mundane"
+  ]
+ },
+ "misc-dystopian": {
+  "weak": [
+   "dystopian style",
+   "bleak"
+  ],
+  "normal": [
+   "dystopian style",
+   "bleak",
+   "post-apocalyptic",
+   "somber"
+  ],
+  "strong": [
+   "dystopian style",
+   "bleak",
+   "post-apocalyptic",
+   "somber",
+   "dramatic"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "cheerful",
+   "optimistic",
+   "vibrant",
+   "colorful"
+  ]
+ },
+ "misc-fairy tale": {
+  "weak": [
+   "fairy tale",
+   "magical"
+  ],
+  "normal": [
+   "fairy tale",
+   "magical",
+   "fantastical",
+   "enchanting"
+  ],
+  "strong": [
+   "fairy tale",
+   "magical",
+   "fantastical",
+   "enchanting",
+   "storybook style"
+  ],
+  "neg": [
+   "realistic",
+   "modern",
+   "ordinary",
+   "mundane"
+  ]
+ },
+ "misc-gothic": {
+  "weak": [
+   "gothic style",
+   "dark"
+  ],
+  "normal": [
+   "gothic style",
+   "dark",
+   "mysterious",
+   "haunting"
+  ],
+  "strong": [
+   "gothic style",
+   "dark",
+   "mysterious",
+   "haunting",
+   "dramatic",
+   "ornate"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic",
+   "cheerful",
+   "optimistic"
+  ]
+ },
+ "misc-grunge": {
+  "weak": [
+   "grunge style",
+   "textured"
+  ],
+  "normal": [
+   "grunge style",
+   "textured",
+   "distressed",
+   "vintage"
+  ],
+  "strong": [
+   "grunge style",
+   "textured",
+   "distressed",
+   "vintage",
+   "edgy",
+   "punk rock vibe"
+  ],
+  "neg": [
+   "smooth",
+   "clean",
+   "minimalist",
+   "sleek",
+   "modern",
+   "photorealistic"
+  ]
+ },
+ "misc-horror": {
+  "weak": [
+   "horror-themed",
+   "eerie"
+  ],
+  "normal": [
+   "horror-themed",
+   "eerie",
+   "unsettling",
+   "dark"
+  ],
+  "strong": [
+   "horror-themed",
+   "eerie",
+   "unsettling",
+   "dark",
+   "spooky",
+   "suspenseful"
+  ],
+  "neg": [
+   "cheerful",
+   "bright",
+   "vibrant",
+   "light-hearted",
+   "cute"
+  ]
+ },
+ "misc-kawaii": {
+  "weak": [
+   "kawaii style",
+   "cute"
+  ],
+  "normal": [
+   "kawaii style",
+   "cute",
+   "adorable",
+   "brightly colored"
+  ],
+  "strong": [
+   "kawaii style",
+   "cute",
+   "adorable",
+   "brightly colored",
+   "cheerful",
+   "anime influence"
+  ],
+  "neg": [
+   "dark",
+   "scary",
+   "realistic",
+   "monochrome",
+   "abstract"
+  ]
+ },
+ "misc-lovecraftian": {
+  "weak": [
+   "lovecraftian horror",
+   "eldritch"
+  ],
+  "normal": [
+   "lovecraftian horror",
+   "eldritch",
+   "cosmic horror",
+   "unknown"
+  ],
+  "strong": [
+   "lovecraftian horror",
+   "eldritch",
+   "cosmic horror",
+   "unknown",
+   "mysterious",
+   "surreal"
+  ],
+  "neg": [
+   "light-hearted",
+   "mundane",
+   "familiar",
+   "simplistic",
+   "realistic"
+  ]
+ },
+ "misc-macabre": {
+  "weak": [
+   "macabre style",
+   "dark"
+  ],
+  "normal": [
+   "macabre style",
+   "dark",
+   "gothic",
+   "grim"
+  ],
+  "strong": [
+   "macabre style",
+   "dark",
+   "gothic",
+   "grim",
+   "haunting"
+  ],
+  "neg": [
+   "bright",
+   "cheerful",
+   "light-hearted",
+   "cartoonish",
+   "cute"
+  ]
+ },
+ "misc-manga": {
+  "weak": [
+   "manga style",
+   "vibrant"
+  ],
+  "normal": [
+   "manga style",
+   "vibrant",
+   "high-energy",
+   "iconic"
+  ],
+  "strong": [
+   "manga style",
+   "vibrant",
+   "high-energy",
+   "iconic",
+   "japanese comic style"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic",
+   "western comic style"
+  ]
+ },
+ "misc-metropolis": {
+  "weak": [
+   "metropolis-themed",
+   "urban"
+  ],
+  "normal": [
+   "metropolis-themed",
+   "urban",
+   "cityscape",
+   "skyscrapers"
+  ],
+  "strong": [
+   "metropolis-themed",
+   "urban",
+   "cityscape",
+   "skyscrapers",
+   "modern",
+   "futuristic"
+  ],
+  "neg": [
+   "rural",
+   "natural",
+   "rustic",
+   "historical",
+   "simple"
+  ]
+ },
+ "misc-minimalist": {
+  "weak": [
+   "minimalist style",
+   "simple"
+  ],
+  "normal": [
+   "minimalist style",
+   "simple",
+   "clean",
+   "uncluttered"
+  ],
+  "strong": [
+   "minimalist style",
+   "simple",
+   "clean",
+   "uncluttered",
+   "modern",
+   "elegant"
+  ],
+  "neg": [
+   "ornate",
+   "complicated",
+   "cluttered",
+   "disordered",
+   "messy",
+   "noisy"
+  ]
+ },
+ "misc-monochrome": {
+  "weak": [
+   "monochrome",
+   "black and white"
+  ],
+  "normal": [
+   "monochrome",
+   "black and white",
+   "contrast",
+   "tone"
+  ],
+  "strong": [
+   "monochrome",
+   "black and white",
+   "contrast",
+   "tone",
+   "texture"
+  ],
+  "neg": [
+   "colorful",
+   "vibrant",
+   "noisy"
+  ]
+ },
+ "misc-nautical": {
+  "weak": [
+   "nautical-themed",
+   "sea"
+  ],
+  "normal": [
+   "nautical-themed",
+   "sea",
+   "ocean",
+   "ships"
+  ],
+  "strong": [
+   "nautical-themed",
+   "sea",
+   "ocean",
+   "ships",
+   "maritime",
+   "beach"
+  ],
+  "neg": [
+   "landlocked",
+   "desert",
+   "mountains",
+   "urban",
+   "rustic"
+  ]
+ },
+ "misc-space": {
+  "weak": [
+   "space-themed",
+   "cosmic"
+  ],
+  "normal": [
+   "space-themed",
+   "cosmic",
+   "celestial",
+   "stars"
+  ],
+  "strong": [
+   "space-themed",
+   "cosmic",
+   "celestial",
+   "stars",
+   "galaxies",
+   "nebulas"
+  ],
+  "neg": [
+   "earthly",
+   "mundane",
+   "ground-based",
+   "realism"
+  ]
+ },
+ "misc-stained glass": {
+  "weak": [
+   "stained glass style",
+   "vibrant"
+  ],
+  "normal": [
+   "stained glass style",
+   "vibrant",
+   "beautiful",
+   "translucent"
+  ],
+  "strong": [
+   "stained glass style",
+   "vibrant",
+   "beautiful",
+   "translucent",
+   "intricate"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic"
+  ]
+ },
+ "misc-techwear fashion": {
+  "weak": [
+   "techwear fashion",
+   "futuristic"
+  ],
+  "normal": [
+   "techwear fashion",
+   "futuristic",
+   "cyberpunk",
+   "urban"
+  ],
+  "strong": [
+   "techwear fashion",
+   "futuristic",
+   "cyberpunk",
+   "urban",
+   "tactical",
+   "sleek"
+  ],
+  "neg": [
+   "vintage",
+   "rural",
+   "colorful",
+   "low contrast",
+   "realism",
+   "sketch",
+   "watercolor"
+  ]
+ },
+ "misc-tribal": {
+  "weak": [
+   "tribal style",
+   "indigenous"
+  ],
+  "normal": [
+   "tribal style",
+   "indigenous",
+   "ethnic",
+   "traditional patterns"
+  ],
+  "strong": [
+   "tribal style",
+   "indigenous",
+   "ethnic",
+   "traditional patterns",
+   "bold",
+   "natural colors"
+  ],
+  "neg": [
+   "modern",
+   "futuristic",
+   "minimalist",
+   "pastel"
+  ]
+ },
+ "misc-zentangle": {
+  "weak": [
+   "zentangle",
+   "intricate"
+  ],
+  "normal": [
+   "zentangle",
+   "intricate",
+   "abstract",
+   "monochrome"
+  ],
+  "strong": [
+   "zentangle",
+   "intricate",
+   "abstract",
+   "monochrome",
+   "patterns",
+   "meditative"
+  ],
+  "neg": [
+   "colorful",
+   "representative",
+   "simplistic",
+   "large fields of color"
+  ]
+ },
+ "papercraft-collage": {
+  "weak": [
+   "collage style",
+   "mixed media"
+  ],
+  "normal": [
+   "collage style",
+   "mixed media",
+   "layered",
+   "textural"
+  ],
+  "strong": [
+   "collage style",
+   "mixed media",
+   "layered",
+   "textural",
+   "artistic"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic"
+  ]
+ },
+ "papercraft-flat papercut": {
+  "weak": [
+   "flat papercut style",
+   "silhouette"
+  ],
+  "normal": [
+   "flat papercut style",
+   "silhouette",
+   "clean cuts",
+   "paper"
+  ],
+  "strong": [
+   "flat papercut style",
+   "silhouette",
+   "clean cuts",
+   "paper",
+   "sharp edges",
+   "minimalist"
+  ],
+  "neg": [
+   "high detail",
+   "noise",
+   "grainy",
+   "painting",
+   "drawing",
+   "photo"
+  ]
+ },
+ "papercraft-kirigami": {
+  "weak": [
+   "kirigami representation of",
+   "paper folding"
+  ],
+  "normal": [
+   "kirigami representation of",
+   "paper folding",
+   "paper cutting",
+   "japanese"
+  ],
+  "strong": [
+   "kirigami representation of",
+   "paper folding",
+   "paper cutting",
+   "japanese",
+   "intricate",
+   "symmetrical"
+  ],
+  "neg": [
+   "painting",
+   "drawing",
+   "noisy"
+  ]
+ },
+ "papercraft-paper mache": {
+  "weak": [
+   "paper mache representation of",
+   "sculptural"
+  ],
+  "normal": [
+   "paper mache representation of",
+   "sculptural",
+   "textured",
+   "handmade"
+  ],
+  "strong": [
+   "paper mache representation of",
+   "sculptural",
+   "textured",
+   "handmade",
+   "vibrant",
+   "fun"
+  ],
+  "neg": [
+   "flat",
+   "photo",
+   "sketch",
+   "digital art",
+   "noisy"
+  ]
+ },
+ "papercraft-paper quilling": {
+  "weak": [
+   "paper quilling art of",
+   "intricate"
+  ],
+  "normal": [
+   "paper quilling art of",
+   "intricate",
+   "delicate",
+   "curling"
+  ],
+  "strong": [
+   "paper quilling art of",
+   "intricate",
+   "delicate",
+   "curling",
+   "rolling",
+   "shaping"
+  ],
+  "neg": [
+   "photo",
+   "painting",
+   "drawing",
+   "flat",
+   "noisy"
+  ]
+ },
+ "papercraft-papercut collage": {
+  "weak": [
+   "papercut collage of",
+   "mixed media"
+  ],
+  "normal": [
+   "papercut collage of",
+   "mixed media",
+   "textured paper",
+   "overlapping"
+  ],
+  "strong": [
+   "papercut collage of",
+   "mixed media",
+   "textured paper",
+   "overlapping",
+   "asymmetrical",
+   "abstract"
+  ],
+  "neg": [
+   "photo",
+   "realistic",
+   "drawing",
+   "painting",
+   "high detail"
+  ]
+ },
+ "papercraft-papercut shadow box": {
+  "weak": [
+   "3d papercut shadow box of",
+   "layered"
+  ],
+  "normal": [
+   "3d papercut shadow box of",
+   "layered",
+   "dimensional",
+   "depth"
+  ],
+  "strong": [
+   "3d papercut shadow box of",
+   "layered",
+   "dimensional",
+   "depth",
+   "silhouette",
+   "shadow"
+  ],
+  "neg": [
+   "painting",
+   "drawing",
+   "photo",
+   "flat",
+   "high detail",
+   "noisy"
+  ]
+ },
+ "papercraft-stacked papercut": {
+  "weak": [
+   "stacked papercut art of",
+   "layered"
+  ],
+  "normal": [
+   "stacked papercut art of",
+   "layered",
+   "dimensional",
+   "depth"
+  ],
+  "strong": [
+   "stacked papercut art of",
+   "layered",
+   "dimensional",
+   "depth",
+   "precision cut",
+   "stacked layers"
+  ],
+  "neg": [
+   "flat",
+   "noisy",
+   "painting",
+   "drawing",
+   "photo"
+  ]
+ },
+ "papercraft-thick layered papercut": {
+  "weak": [
+   "thick layered papercut art of",
+   "deep 3d"
+  ],
+  "normal": [
+   "thick layered papercut art of",
+   "deep 3d",
+   "volumetric",
+   "dimensional"
+  ],
+  "strong": [
+   "thick layered papercut art of",
+   "deep 3d",
+   "volumetric",
+   "dimensional",
+   "depth",
+   "thick paper"
+  ],
+  "neg": [
+   "flat",
+   "thin paper",
+   "low stack",
+   "painting",
+   "drawing",
+   "photo"
+  ]
+ },
+ "photo-alien": {
+  "weak": [
+   "alien-themed",
+   "extraterrestrial"
+  ],
+  "normal": [
+   "alien-themed",
+   "extraterrestrial",
+   "cosmic",
+   "otherworldly"
+  ],
+  "strong": [
+   "alien-themed",
+   "extraterrestrial",
+   "cosmic",
+   "otherworldly",
+   "mysterious",
+   "sci-fi"
+  ],
+  "neg": [
+   "earthly",
+   "mundane",
+   "common",
+   "realistic",
+   "simple"
+  ]
+ },
+ "photo-film noir": {
+  "weak": [
+   "film noir style",
+   "monochrome"
+  ],
+  "normal": [
+   "film noir style",
+   "monochrome",
+   "high contrast",
+   "dramatic shadows"
+  ],
+  "strong": [
+   "film noir style",
+   "monochrome",
+   "high contrast",
+   "dramatic shadows",
+   "1940s style",
+   "mysterious"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic",
+   "vibrant",
+   "colorful"
+  ]
+ },
+ "photo-glamour": {
+  "weak": [
+   "glamorous photo",
+   "high fashion"
+  ],
+  "normal": [
+   "glamorous photo",
+   "high fashion",
+   "luxurious",
+   "extravagant"
+  ],
+  "strong": [
+   "glamorous photo",
+   "high fashion",
+   "luxurious",
+   "extravagant",
+   "stylish",
+   "sensual"
+  ],
+  "neg": [
+   "noisy",
+   "distorted",
+   "grainy",
+   "sketch",
+   "low contrast",
+   "dull",
+   "plain",
+   "modest"
+  ]
+ },
+ "photo-hdr": {
+  "weak": [
+   "hdr photo of",
+   "high dynamic range"
+  ],
+  "normal": [
+   "hdr photo of",
+   "high dynamic range",
+   "vivid",
+   "rich details"
+  ],
+  "strong": [
+   "hdr photo of",
+   "high dynamic range",
+   "vivid",
+   "rich details",
+   "clear shadows and highlights",
+   "realistic"
+  ],
+  "neg": [
+   "flat",
+   "low contrast",
+   "oversaturated",
+   "underexposed",
+   "overexposed",
+   "blurred",
+   "noisy"
+  ]
+ },
+ "photo-iphone photographic": {
+  "weak": [
+   "iphone photo",
+   "large depth of field"
+  ],
+  "normal": [
+   "iphone photo",
+   "large depth of field",
+   "deep depth of field"
+  ],
+  "strong": [
+   "iphone photo",
+   "large depth of field",
+   "deep depth of field"
+  ],
+  "neg": [
+   "drawing",
+   "painting",
+   "crayon",
+   "sketch",
+   "graphite",
+   "impressionist",
+   "noisy",
+   "soft"
+  ]
+ },
+ "photo-long exposure": {
+  "weak": [
+   "long exposure photo of",
+   "blurred motion"
+  ],
+  "normal": [
+   "long exposure photo of",
+   "blurred motion",
+   "streaks of light",
+   "surreal"
+  ],
+  "strong": [
+   "long exposure photo of",
+   "blurred motion",
+   "streaks of light",
+   "surreal",
+   "dreamy",
+   "ghosting effect"
+  ],
+  "neg": [
+   "static",
+   "noisy",
+   "shaky",
+   "abrupt",
+   "flat",
+   "low contrast"
+  ]
+ },
+ "photo-neon noir": {
+  "weak": [
+   "neon noir",
+   "cyberpunk"
+  ],
+  "normal": [
+   "neon noir",
+   "cyberpunk",
+   "dark",
+   "rainy streets"
+  ],
+  "strong": [
+   "neon noir",
+   "cyberpunk",
+   "dark",
+   "rainy streets",
+   "neon signs",
+   "high contrast"
+  ],
+  "neg": [
+   "bright",
+   "sunny",
+   "daytime",
+   "low contrast",
+   "black and white",
+   "sketch",
+   "watercolor"
+  ]
+ },
+ "photo-silhouette": {
+  "weak": [
+   "silhouette style",
+   "high contrast"
+  ],
+  "normal": [
+   "silhouette style",
+   "high contrast",
+   "minimalistic",
+   "black and white"
+  ],
+  "strong": [
+   "silhouette style",
+   "high contrast",
+   "minimalistic",
+   "black and white",
+   "stark",
+   "dramatic"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "color",
+   "realism",
+   "photorealistic"
+  ]
+ },
+ "photo-tilt-shift": {
+  "weak": [
+   "tilt-shift photo of",
+   "selective focus"
+  ],
+  "normal": [
+   "tilt-shift photo of",
+   "selective focus",
+   "miniature effect",
+   "blurred background"
+  ],
+  "strong": [
+   "tilt-shift photo of",
+   "selective focus",
+   "miniature effect",
+   "blurred background",
+   "vibrant",
+   "perspective control"
+  ],
+  "neg": [
+   "noisy",
+   "flat",
+   "low contrast",
+   "unrealistic",
+   "oversaturated",
+   "underexposed"
+  ]
+ },
+ "cinematic-diva": {
+  "weak": [
+   "a cinematic photograph of",
+   "beautiful lighting"
+  ],
+  "normal": [
+   "a cinematic photograph of",
+   "beautiful lighting",
+   "great composition"
+  ],
+  "strong": [
+   "a cinematic photograph of",
+   "beautiful lighting",
+   "great composition"
+  ],
+  "neg": [
+   "noisy"
+  ]
+ },
+ "Abstract Expressionism": {
+  "weak": [
+   "abstract expressionism art",
+   "high contrast"
+  ],
+  "normal": [
+   "abstract expressionism art",
+   "high contrast",
+   "minimalistic",
+   "colorful"
+  ],
+  "strong": [
+   "abstract expressionism art",
+   "high contrast",
+   "minimalistic",
+   "colorful",
+   "stark",
+   "dramatic"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realism",
+   "photorealistic"
+  ]
+ },
+ "Academia": {
+  "weak": [
+   "academia",
+   "preppy ivy league style"
+  ],
+  "normal": [
+   "academia",
+   "preppy ivy league style",
+   "stark",
+   "dramatic"
+  ],
+  "strong": [
+   "academia",
+   "preppy ivy league style",
+   "stark",
+   "dramatic",
+   "chic boarding school"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "grunge",
+   "sloppy",
+   "unkempt"
+  ]
+ },
+ "Action Figure": {
+  "weak": [
+   "action figure",
+   "plastic collectable action figure"
+  ],
+  "normal": [
+   "action figure",
+   "plastic collectable action figure",
+   "collectable toy action figure"
+  ],
+  "strong": [
+   "action figure",
+   "plastic collectable action figure",
+   "collectable toy action figure"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Adorable 3D Character": {
+  "weak": [
+   "adorable 3d character",
+   "3d render"
+  ],
+  "normal": [
+   "adorable 3d character",
+   "3d render",
+   "adorable character",
+   "3d art"
+  ],
+  "strong": [
+   "adorable 3d character",
+   "3d render",
+   "adorable character",
+   "3d art"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "grunge",
+   "sloppy",
+   "unkempt",
+   "photograph",
+   "photo",
+   "realistic"
+  ]
+ },
+ "Adorable Kawaii": {
+  "weak": [
+   "adorable kawaii",
+   "pretty"
+  ],
+  "normal": [
+   "adorable kawaii",
+   "pretty",
+   "cute",
+   "adorable"
+  ],
+  "strong": [
+   "adorable kawaii",
+   "pretty",
+   "cute",
+   "adorable",
+   "kawaii"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "gothic",
+   "dark",
+   "moody",
+   "monochromatic"
+  ]
+ },
+ "Art Deco": {
+  "weak": [
+   "art deco",
+   "sleek"
+  ],
+  "normal": [
+   "art deco",
+   "sleek",
+   "geometric forms",
+   "art deco style"
+  ],
+  "strong": [
+   "art deco",
+   "sleek",
+   "geometric forms",
+   "art deco style"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Art Nouveau": {
+  "weak": [
+   "art nouveau",
+   "beautiful art"
+  ],
+  "normal": [
+   "art nouveau",
+   "beautiful art",
+   "sleek",
+   "organic forms"
+  ],
+  "strong": [
+   "art nouveau",
+   "beautiful art",
+   "sleek",
+   "organic forms",
+   "long",
+   "sinuous"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "industrial",
+   "mechanical"
+  ]
+ },
+ "Astral Aura": {
+  "weak": [
+   "astral aura",
+   "astral"
+  ],
+  "normal": [
+   "astral aura",
+   "astral",
+   "colorful aura",
+   "vibrant energy"
+  ],
+  "strong": [
+   "astral aura",
+   "astral",
+   "colorful aura",
+   "vibrant energy"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Avant-garde": {
+  "weak": [
+   "avant-garde",
+   "unusual"
+  ],
+  "normal": [
+   "avant-garde",
+   "unusual",
+   "experimental",
+   "avant-garde art"
+  ],
+  "strong": [
+   "avant-garde",
+   "unusual",
+   "experimental",
+   "avant-garde art"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Baroque": {
+  "weak": [
+   "baroque",
+   "dramatic"
+  ],
+  "normal": [
+   "baroque",
+   "dramatic",
+   "exuberant",
+   "grandeur"
+  ],
+  "strong": [
+   "baroque",
+   "dramatic",
+   "exuberant",
+   "grandeur",
+   "baroque art"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Bauhaus-Style Poster": {
+  "weak": [
+   "bauhaus-style poster",
+   "simple geometric shapes"
+  ],
+  "normal": [
+   "bauhaus-style poster",
+   "simple geometric shapes",
+   "clean lines",
+   "primary colors"
+  ],
+  "strong": [
+   "bauhaus-style poster",
+   "simple geometric shapes",
+   "clean lines",
+   "primary colors"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Blueprint Schematic Drawing": {
+  "weak": [
+   "blueprint schematic drawing",
+   "technical drawing"
+  ],
+  "normal": [
+   "blueprint schematic drawing",
+   "technical drawing",
+   "blueprint",
+   "schematic"
+  ],
+  "strong": [
+   "blueprint schematic drawing",
+   "technical drawing",
+   "blueprint",
+   "schematic"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Caricature": {
+  "weak": [
+   "caricature",
+   "exaggerated"
+  ],
+  "normal": [
+   "caricature",
+   "exaggerated",
+   "comical"
+  ],
+  "strong": [
+   "caricature",
+   "exaggerated",
+   "comical"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realistic"
+  ]
+ },
+ "Cel Shaded Art": {
+  "weak": [
+   "cel shaded art",
+   "flat color"
+  ],
+  "normal": [
+   "cel shaded art",
+   "flat color",
+   "toon shading",
+   "cel shaded style"
+  ],
+  "strong": [
+   "cel shaded art",
+   "flat color",
+   "toon shading",
+   "cel shaded style"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Character Design Sheet": {
+  "weak": [
+   "character design sheet",
+   "character reference sheet"
+  ],
+  "normal": [
+   "character design sheet",
+   "character reference sheet",
+   "character turn around"
+  ],
+  "strong": [
+   "character design sheet",
+   "character reference sheet",
+   "character turn around"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Classicism Art": {
+  "weak": [
+   "classicism art",
+   "inspired by roman and greek culture"
+  ],
+  "normal": [
+   "classicism art",
+   "inspired by roman and greek culture",
+   "clarity",
+   "harmonious"
+  ],
+  "strong": [
+   "classicism art",
+   "inspired by roman and greek culture",
+   "clarity",
+   "harmonious"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Color Field Painting": {
+  "weak": [
+   "color field painting",
+   "abstract"
+  ],
+  "normal": [
+   "color field painting",
+   "abstract",
+   "simple",
+   "geometic"
+  ],
+  "strong": [
+   "color field painting",
+   "abstract",
+   "simple",
+   "geometic",
+   "color field painting style"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Colored Pencil Art": {
+  "weak": [
+   "colored pencil art",
+   "colored pencil strokes"
+  ],
+  "normal": [
+   "colored pencil art",
+   "colored pencil strokes",
+   "light color",
+   "visible paper texture"
+  ],
+  "strong": [
+   "colored pencil art",
+   "colored pencil strokes",
+   "light color",
+   "visible paper texture"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Conceptual Art": {
+  "weak": [
+   "conceptual art",
+   "concept art"
+  ],
+  "normal": [
+   "conceptual art",
+   "concept art"
+  ],
+  "strong": [
+   "conceptual art",
+   "concept art"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Constructivism": {
+  "weak": [
+   "constructivism art",
+   "minimalistic"
+  ],
+  "normal": [
+   "constructivism art",
+   "minimalistic",
+   "geometric forms"
+  ],
+  "strong": [
+   "constructivism art",
+   "minimalistic",
+   "geometric forms"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Cubism": {
+  "weak": [
+   "cubism art",
+   "flat geometric forms"
+  ],
+  "normal": [
+   "cubism art",
+   "flat geometric forms"
+  ],
+  "strong": [
+   "cubism art",
+   "flat geometric forms"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Dadaism": {
+  "weak": [
+   "dadaism art",
+   "satirical"
+  ],
+  "normal": [
+   "dadaism art",
+   "satirical",
+   "nonsensical"
+  ],
+  "strong": [
+   "dadaism art",
+   "satirical",
+   "nonsensical"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Dark Fantasy": {
+  "weak": [
+   "dark fantasy art",
+   "dark"
+  ],
+  "normal": [
+   "dark fantasy art",
+   "dark",
+   "moody",
+   "dark fantasy style"
+  ],
+  "strong": [
+   "dark fantasy art",
+   "dark",
+   "moody",
+   "dark fantasy style"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "bright",
+   "sunny"
+  ]
+ },
+ "Dark Moody Atmosphere": {
+  "weak": [
+   "dark moody atmosphere",
+   "dramatic"
+  ],
+  "normal": [
+   "dark moody atmosphere",
+   "dramatic",
+   "mysterious"
+  ],
+  "strong": [
+   "dark moody atmosphere",
+   "dramatic",
+   "mysterious"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "vibrant",
+   "colorful",
+   "bright"
+  ]
+ },
+ "DMT Art Style": {
+  "weak": [
+   "dmt art style",
+   "bright colors"
+  ],
+  "normal": [
+   "dmt art style",
+   "bright colors",
+   "surreal visuals",
+   "swirling patterns"
+  ],
+  "strong": [
+   "dmt art style",
+   "bright colors",
+   "surreal visuals",
+   "swirling patterns"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Doodle Art": {
+  "weak": [
+   "doodle art style",
+   "drawing"
+  ],
+  "normal": [
+   "doodle art style",
+   "drawing",
+   "freeform",
+   "swirling patterns"
+  ],
+  "strong": [
+   "doodle art style",
+   "drawing",
+   "freeform",
+   "swirling patterns"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Double Exposure": {
+  "weak": [
+   "double exposure style",
+   "double image ghost effect"
+  ],
+  "normal": [
+   "double exposure style",
+   "double image ghost effect",
+   "image combination"
+  ],
+  "strong": [
+   "double exposure style",
+   "double image ghost effect",
+   "image combination"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Dripping Paint Splatter Art": {
+  "weak": [
+   "dripping paint splatter art",
+   "dramatic"
+  ],
+  "normal": [
+   "dripping paint splatter art",
+   "dramatic",
+   "paint drips",
+   "splatters"
+  ],
+  "strong": [
+   "dripping paint splatter art",
+   "dramatic",
+   "paint drips",
+   "splatters",
+   "dripping paint"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Expressionism": {
+  "weak": [
+   "expressionism art style",
+   "movement"
+  ],
+  "normal": [
+   "expressionism art style",
+   "movement",
+   "contrast",
+   "emotional"
+  ],
+  "strong": [
+   "expressionism art style",
+   "movement",
+   "contrast",
+   "emotional",
+   "exaggerated forms"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Faded Polaroid Photo": {
+  "weak": [
+   "faded polaroid photo",
+   "analog"
+  ],
+  "normal": [
+   "faded polaroid photo",
+   "analog",
+   "old faded photo",
+   "old polaroid"
+  ],
+  "strong": [
+   "faded polaroid photo",
+   "analog",
+   "old faded photo",
+   "old polaroid"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "vibrant",
+   "colorful"
+  ]
+ },
+ "Fauvism": {
+  "weak": [
+   "fauvism art",
+   "painterly"
+  ],
+  "normal": [
+   "fauvism art",
+   "painterly",
+   "bold colors",
+   "textured brushwork"
+  ],
+  "strong": [
+   "fauvism art",
+   "painterly",
+   "bold colors",
+   "textured brushwork"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Flat 2D Art": {
+  "weak": [
+   "flat 2d art",
+   "simple flat color"
+  ],
+  "normal": [
+   "flat 2d art",
+   "simple flat color",
+   "2-dimensional",
+   "flat 2d art style"
+  ],
+  "strong": [
+   "flat 2d art",
+   "simple flat color",
+   "2-dimensional",
+   "flat 2d art style"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "photo",
+   "realistic"
+  ]
+ },
+ "Fortnite Art Style": {
+  "weak": [
+   "fortnite art style",
+   "3d cartoon"
+  ],
+  "normal": [
+   "fortnite art style",
+   "3d cartoon",
+   "colorful"
+  ],
+  "strong": [
+   "fortnite art style",
+   "3d cartoon",
+   "colorful"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "photo",
+   "realistic"
+  ]
+ },
+ "Futurism": {
+  "weak": [
+   "futurism art style",
+   "dynamic"
+  ],
+  "normal": [
+   "futurism art style",
+   "dynamic",
+   "dramatic"
+  ],
+  "strong": [
+   "futurism art style",
+   "dynamic",
+   "dramatic"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Glitchcore": {
+  "weak": [
+   "glitchcore art style",
+   "dynamic"
+  ],
+  "normal": [
+   "glitchcore art style",
+   "dynamic",
+   "dramatic",
+   "distorted"
+  ],
+  "strong": [
+   "glitchcore art style",
+   "dynamic",
+   "dramatic",
+   "distorted",
+   "vibrant colors"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Glo-fi": {
+  "weak": [
+   "glo-fi art style",
+   "dynamic"
+  ],
+  "normal": [
+   "glo-fi art style",
+   "dynamic",
+   "dramatic",
+   "vibrant colors"
+  ],
+  "strong": [
+   "glo-fi art style",
+   "dynamic",
+   "dramatic",
+   "vibrant colors"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Googie Art Style": {
+  "weak": [
+   "googie art style",
+   "dynamic"
+  ],
+  "normal": [
+   "googie art style",
+   "dynamic",
+   "dramatic",
+   "1950's futurism"
+  ],
+  "strong": [
+   "googie art style",
+   "dynamic",
+   "dramatic",
+   "1950's futurism",
+   "bold boomerang angles"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Graffiti Art": {
+  "weak": [
+   "graffiti art style",
+   "dynamic"
+  ],
+  "normal": [
+   "graffiti art style",
+   "dynamic",
+   "dramatic",
+   "vibrant colors"
+  ],
+  "strong": [
+   "graffiti art style",
+   "dynamic",
+   "dramatic",
+   "vibrant colors"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Harlem Renaissance Art": {
+  "weak": [
+   "harlem renaissance art style",
+   "dynamic"
+  ],
+  "normal": [
+   "harlem renaissance art style",
+   "dynamic",
+   "dramatic",
+   "1920s african american culture"
+  ],
+  "strong": [
+   "harlem renaissance art style",
+   "dynamic",
+   "dramatic",
+   "1920s african american culture"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "High Fashion": {
+  "weak": [
+   "high fashion",
+   "dynamic"
+  ],
+  "normal": [
+   "high fashion",
+   "dynamic",
+   "dramatic",
+   "haute couture"
+  ],
+  "strong": [
+   "high fashion",
+   "dynamic",
+   "dramatic",
+   "haute couture",
+   "elegant",
+   "ornate clothing"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Idyllic": {
+  "weak": [
+   "idyllic",
+   "peaceful"
+  ],
+  "normal": [
+   "idyllic",
+   "peaceful",
+   "happy",
+   "pleasant"
+  ],
+  "strong": [
+   "idyllic",
+   "peaceful",
+   "happy",
+   "pleasant",
+   "harmonious",
+   "picturesque"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Impressionism": {
+  "weak": [
+   "impressionism",
+   "painterly"
+  ],
+  "normal": [
+   "impressionism",
+   "painterly",
+   "small brushstrokes",
+   "visible brushstrokes"
+  ],
+  "strong": [
+   "impressionism",
+   "painterly",
+   "small brushstrokes",
+   "visible brushstrokes",
+   "impressionistic style"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Infographic Drawing": {
+  "weak": [
+   "infographic drawing",
+   "diagram"
+  ],
+  "normal": [
+   "infographic drawing",
+   "diagram",
+   "infographic"
+  ],
+  "strong": [
+   "infographic drawing",
+   "diagram",
+   "infographic"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Ink Dripping Drawing": {
+  "weak": [
+   "ink dripping drawing",
+   "ink drawing"
+  ],
+  "normal": [
+   "ink dripping drawing",
+   "ink drawing",
+   "dripping ink"
+  ],
+  "strong": [
+   "ink dripping drawing",
+   "ink drawing",
+   "dripping ink"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "colorful",
+   "vibrant"
+  ]
+ },
+ "Japanese Ink Drawing": {
+  "weak": [
+   "japanese ink drawing",
+   "ink drawing"
+  ],
+  "normal": [
+   "japanese ink drawing",
+   "ink drawing",
+   "inkwash"
+  ],
+  "strong": [
+   "japanese ink drawing",
+   "ink drawing",
+   "inkwash"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "colorful",
+   "vibrant"
+  ]
+ },
+ "Knolling Photography": {
+  "weak": [
+   "knolling photography",
+   "flat lay photography"
+  ],
+  "normal": [
+   "knolling photography",
+   "flat lay photography",
+   "object arrangment"
+  ],
+  "strong": [
+   "knolling photography",
+   "flat lay photography",
+   "object arrangment"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Light Cheery Atmosphere": {
+  "weak": [
+   "light cheery atmosphere",
+   "happy"
+  ],
+  "normal": [
+   "light cheery atmosphere",
+   "happy",
+   "joyful",
+   "cheerful"
+  ],
+  "strong": [
+   "light cheery atmosphere",
+   "happy",
+   "joyful",
+   "cheerful",
+   "carefree",
+   "gleeful"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "monochromatic",
+   "dark",
+   "moody"
+  ]
+ },
+ "Logo Design": {
+  "weak": [
+   "logo design",
+   "dynamic graphic art"
+  ],
+  "normal": [
+   "logo design",
+   "dynamic graphic art",
+   "vector art",
+   "minimalist"
+  ],
+  "strong": [
+   "logo design",
+   "dynamic graphic art",
+   "vector art",
+   "minimalist",
+   "professional logo design"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Luxurious Elegance": {
+  "weak": [
+   "luxurious elegance",
+   "extravagant"
+  ],
+  "normal": [
+   "luxurious elegance",
+   "extravagant",
+   "ornate",
+   "designer"
+  ],
+  "strong": [
+   "luxurious elegance",
+   "extravagant",
+   "ornate",
+   "designer",
+   "opulent",
+   "picturesque"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Macro Photography": {
+  "weak": [
+   "macro photography",
+   "close-up"
+  ],
+  "normal": [
+   "macro photography",
+   "close-up",
+   "macro 100mm"
+  ],
+  "strong": [
+   "macro photography",
+   "close-up",
+   "macro 100mm"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Mandola Art": {
+  "weak": [
+   "mandola art style",
+   "complex"
+  ],
+  "normal": [
+   "mandola art style",
+   "complex",
+   "circular design",
+   "mandola"
+  ],
+  "strong": [
+   "mandola art style",
+   "complex",
+   "circular design",
+   "mandola"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Marker Drawing": {
+  "weak": [
+   "marker drawing",
+   "bold marker lines"
+  ],
+  "normal": [
+   "marker drawing",
+   "bold marker lines",
+   "visibile paper texture"
+  ],
+  "strong": [
+   "marker drawing",
+   "bold marker lines",
+   "visibile paper texture"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "photograph",
+   "realistic"
+  ]
+ },
+ "Medievalism": {
+  "weak": [
+   "medievalism",
+   "inspired by the middle ages"
+  ],
+  "normal": [
+   "medievalism",
+   "inspired by the middle ages",
+   "medieval art",
+   "elaborate patterns and decoration"
+  ],
+  "strong": [
+   "medievalism",
+   "inspired by the middle ages",
+   "medieval art",
+   "elaborate patterns and decoration"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Minimalism": {
+  "weak": [
+   "minimalism",
+   "abstract"
+  ],
+  "normal": [
+   "minimalism",
+   "abstract",
+   "simple geometic shapes",
+   "hard edges"
+  ],
+  "strong": [
+   "minimalism",
+   "abstract",
+   "simple geometic shapes",
+   "hard edges",
+   "sleek contours"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Neo-Baroque": {
+  "weak": [
+   "neo-baroque",
+   "ornate and elaborate"
+  ],
+  "normal": [
+   "neo-baroque",
+   "ornate and elaborate",
+   "dynaimc"
+  ],
+  "strong": [
+   "neo-baroque",
+   "ornate and elaborate",
+   "dynaimc"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Neo-Byzantine": {
+  "weak": [
+   "neo-byzantine",
+   "grand decorative religious style"
+  ],
+  "normal": [
+   "neo-byzantine",
+   "grand decorative religious style",
+   "orthodox christian inspired"
+  ],
+  "strong": [
+   "neo-byzantine",
+   "grand decorative religious style",
+   "orthodox christian inspired"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Neo-Futurism": {
+  "weak": [
+   "neo-futurism",
+   "high-tech"
+  ],
+  "normal": [
+   "neo-futurism",
+   "high-tech",
+   "curves",
+   "spirals"
+  ],
+  "strong": [
+   "neo-futurism",
+   "high-tech",
+   "curves",
+   "spirals",
+   "flowing lines",
+   "idealistic future"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Neo-Impressionism": {
+  "weak": [
+   "neo-impressionism",
+   "tiny dabs of color"
+  ],
+  "normal": [
+   "neo-impressionism",
+   "tiny dabs of color",
+   "pointillism",
+   "painterly"
+  ],
+  "strong": [
+   "neo-impressionism",
+   "tiny dabs of color",
+   "pointillism",
+   "painterly"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "photograph",
+   "realistic"
+  ]
+ },
+ "Neo-Rococo": {
+  "weak": [
+   "neo-rococo",
+   "curved forms"
+  ],
+  "normal": [
+   "neo-rococo",
+   "curved forms",
+   "naturalistic ornamentation",
+   "elaborate"
+  ],
+  "strong": [
+   "neo-rococo",
+   "curved forms",
+   "naturalistic ornamentation",
+   "elaborate",
+   "decorative",
+   "gaudy"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Neoclassicism": {
+  "weak": [
+   "neoclassicism",
+   "ancient rome and greece inspired"
+  ],
+  "normal": [
+   "neoclassicism",
+   "ancient rome and greece inspired",
+   "idealic",
+   "sober colors"
+  ],
+  "strong": [
+   "neoclassicism",
+   "ancient rome and greece inspired",
+   "idealic",
+   "sober colors"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Op Art": {
+  "weak": [
+   "op art",
+   "optical illusion"
+  ],
+  "normal": [
+   "op art",
+   "optical illusion",
+   "abstract",
+   "geometric pattern"
+  ],
+  "strong": [
+   "op art",
+   "optical illusion",
+   "abstract",
+   "geometric pattern",
+   "impression of movement"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Ornate and Intricate": {
+  "weak": [
+   "ornate and intricate",
+   "decorative"
+  ],
+  "normal": [
+   "ornate and intricate",
+   "decorative",
+   "elaborate",
+   "ornate"
+  ],
+  "strong": [
+   "ornate and intricate",
+   "decorative",
+   "elaborate",
+   "ornate",
+   "intricate"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Pencil Sketch Drawing": {
+  "weak": [
+   "pencil sketch drawing",
+   "black and white drawing"
+  ],
+  "normal": [
+   "pencil sketch drawing",
+   "black and white drawing",
+   "graphite drawing"
+  ],
+  "strong": [
+   "pencil sketch drawing",
+   "black and white drawing",
+   "graphite drawing"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Pop Art 2": {
+  "weak": [
+   "pop art",
+   "vivid colors"
+  ],
+  "normal": [
+   "pop art",
+   "vivid colors",
+   "flat color",
+   "strong lines"
+  ],
+  "strong": [
+   "pop art",
+   "vivid colors",
+   "flat color",
+   "strong lines"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "photo",
+   "realistic"
+  ]
+ },
+ "Rococo": {
+  "weak": [
+   "rococo",
+   "flamboyant"
+  ],
+  "normal": [
+   "rococo",
+   "flamboyant",
+   "pastel colors",
+   "curved lines"
+  ],
+  "strong": [
+   "rococo",
+   "flamboyant",
+   "pastel colors",
+   "curved lines",
+   "elaborate detail"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Silhouette Art": {
+  "weak": [
+   "silhouette art",
+   "high contrast"
+  ],
+  "normal": [
+   "silhouette art",
+   "high contrast",
+   "well defined"
+  ],
+  "strong": [
+   "silhouette art",
+   "high contrast",
+   "well defined"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Simple Vector Art": {
+  "weak": [
+   "simple vector art",
+   "2d flat"
+  ],
+  "normal": [
+   "simple vector art",
+   "2d flat",
+   "simple shapes",
+   "minimalistic"
+  ],
+  "strong": [
+   "simple vector art",
+   "2d flat",
+   "simple shapes",
+   "minimalistic",
+   "professional graphic",
+   "flat color"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "photo",
+   "realistic"
+  ]
+ },
+ "Sketchup": {
+  "weak": [
+   "sketchup",
+   "professional design"
+  ],
+  "normal": [
+   "sketchup",
+   "professional design"
+  ],
+  "strong": [
+   "sketchup",
+   "professional design"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "photo",
+   "photograph"
+  ]
+ },
+ "Steampunk 2": {
+  "weak": [
+   "steampunk",
+   "retrofuturistic science fantasy"
+  ],
+  "normal": [
+   "steampunk",
+   "retrofuturistic science fantasy",
+   "steam-powered tech",
+   "vintage industry"
+  ],
+  "strong": [
+   "steampunk",
+   "retrofuturistic science fantasy",
+   "steam-powered tech",
+   "vintage industry",
+   "gears",
+   "neo-victorian"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Surrealism": {
+  "weak": [
+   "surrealism",
+   "expressive"
+  ],
+  "normal": [
+   "surrealism",
+   "expressive",
+   "dramatic",
+   "organic lines and forms"
+  ],
+  "strong": [
+   "surrealism",
+   "expressive",
+   "dramatic",
+   "organic lines and forms",
+   "dreamlike and mysterious"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realistic"
+  ]
+ },
+ "Suprematism": {
+  "weak": [
+   "suprematism",
+   "abstract"
+  ],
+  "normal": [
+   "suprematism",
+   "abstract",
+   "limited color palette",
+   "geometric forms"
+  ],
+  "strong": [
+   "suprematism",
+   "abstract",
+   "limited color palette",
+   "geometric forms"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "realistic"
+  ]
+ },
+ "Terragen": {
+  "weak": [
+   "terragen",
+   "beautiful massive landscape"
+  ],
+  "normal": [
+   "terragen",
+   "beautiful massive landscape",
+   "epic scenery"
+  ],
+  "strong": [
+   "terragen",
+   "beautiful massive landscape",
+   "epic scenery"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Tranquil Relaxing Atmosphere": {
+  "weak": [
+   "tranquil relaxing atmosphere",
+   "calming style"
+  ],
+  "normal": [
+   "tranquil relaxing atmosphere",
+   "calming style",
+   "soothing colors",
+   "peaceful"
+  ],
+  "strong": [
+   "tranquil relaxing atmosphere",
+   "calming style",
+   "soothing colors",
+   "peaceful",
+   "idealic"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "oversaturated"
+  ]
+ },
+ "Sticker Designs": {
+  "weak": [
+   "vector art stickers",
+   "professional vector design"
+  ],
+  "normal": [
+   "vector art stickers",
+   "professional vector design",
+   "sticker designs",
+   "sticker sheet"
+  ],
+  "strong": [
+   "vector art stickers",
+   "professional vector design",
+   "sticker designs",
+   "sticker sheet"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Vibrant Rim Light": {
+  "weak": [
+   "vibrant rim light",
+   "bright rim light"
+  ],
+  "normal": [
+   "vibrant rim light",
+   "bright rim light",
+   "high contrast",
+   "bold edge light"
+  ],
+  "strong": [
+   "vibrant rim light",
+   "bright rim light",
+   "high contrast",
+   "bold edge light"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Volumetric Lighting": {
+  "weak": [
+   "volumetric lighting",
+   "light depth"
+  ],
+  "normal": [
+   "volumetric lighting",
+   "light depth",
+   "dramatic atmospheric lighting"
+  ],
+  "strong": [
+   "volumetric lighting",
+   "light depth",
+   "dramatic atmospheric lighting"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "Watercolor 2": {
+  "weak": [
+   "watercolor style painting",
+   "visible paper texture"
+  ],
+  "normal": [
+   "watercolor style painting",
+   "visible paper texture",
+   "colorwash",
+   "watercolor"
+  ],
+  "strong": [
+   "watercolor style painting",
+   "visible paper texture",
+   "colorwash",
+   "watercolor"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "photo",
+   "realistic"
+  ]
+ },
+ "Whimsical and Playful": {
+  "weak": [
+   "whimsical and playful",
+   "imaginative"
+  ],
+  "normal": [
+   "whimsical and playful",
+   "imaginative",
+   "fantastical",
+   "bight colors"
+  ],
+  "strong": [
+   "whimsical and playful",
+   "imaginative",
+   "fantastical",
+   "bight colors",
+   "stylized",
+   "happy"
+  ],
+  "neg": [
+   "noisy",
+   "low contrast",
+   "drab",
+   "boring",
+   "moody"
+  ]
+ },
+ "MK Chromolithography": {
+  "weak": [
+   "chromolithograph",
+   "vibrant colors"
+  ],
+  "normal": [
+   "chromolithograph",
+   "vibrant colors",
+   "intricate details",
+   "rich color saturation"
+  ],
+  "strong": [
+   "chromolithograph",
+   "vibrant colors",
+   "intricate details",
+   "rich color saturation",
+   "meticulous registration",
+   "multi-layered printing"
+  ],
+  "neg": [
+   "monochromatic",
+   "simple designs",
+   "limited color palette",
+   "imprecise registration",
+   "minimalistic",
+   "modern aesthetic",
+   "digital appearance"
+  ]
+ },
+ "MK Cross Processing Print": {
+  "weak": [
+   "cross processing print",
+   "experimental color shifts"
+  ],
+  "normal": [
+   "cross processing print",
+   "experimental color shifts",
+   "unconventional tonalities",
+   "vibrant and surreal hues"
+  ],
+  "strong": [
+   "cross processing print",
+   "experimental color shifts",
+   "unconventional tonalities",
+   "vibrant and surreal hues",
+   "heightened contrasts",
+   "unpredictable results"
+  ],
+  "neg": [
+   "predictable color tones",
+   "traditional processing",
+   "realistic color representation",
+   "subdued contrasts",
+   "standard photographic aesthetics"
+  ]
+ },
+ "MK Dufaycolor Photograph": {
+  "weak": [
+   "dufaycolor photograph",
+   "vintage color palette"
+  ],
+  "normal": [
+   "dufaycolor photograph",
+   "vintage color palette",
+   "distinctive color rendering",
+   "soft and dreamy atmosphere"
+  ],
+  "strong": [
+   "dufaycolor photograph",
+   "vintage color palette",
+   "distinctive color rendering",
+   "soft and dreamy atmosphere",
+   "historical charm",
+   "unique color process"
+  ],
+  "neg": [
+   "modern color reproduction",
+   "hyperrealistic tones",
+   "sharp and clear details",
+   "digital precision",
+   "contemporary aesthetic"
+  ]
+ },
+ "MK Herbarium": {
+  "weak": [
+   "herbarium drawing",
+   "botanical accuracy"
+  ],
+  "normal": [
+   "herbarium drawing",
+   "botanical accuracy",
+   "old botanical book illustration",
+   "detailed illustrations"
+  ],
+  "strong": [
+   "herbarium drawing",
+   "botanical accuracy",
+   "old botanical book illustration",
+   "detailed illustrations",
+   "pressed plants",
+   "delicate and precise linework"
+  ],
+  "neg": [
+   "abstract representation",
+   "vibrant colors",
+   "artistic interpretation",
+   "chaotic compositions",
+   "fantastical elements",
+   "digital appearance"
+  ]
+ },
+ "MK Punk Collage": {
+  "weak": [
+   "punk collage style",
+   "mixed media"
+  ],
+  "normal": [
+   "punk collage style",
+   "mixed media",
+   "papercut",
+   "textured paper"
+  ],
+  "strong": [
+   "punk collage style",
+   "mixed media",
+   "papercut",
+   "textured paper",
+   "overlapping",
+   "ripped posters"
+  ],
+  "neg": [
+   "conventional",
+   "noisy",
+   "low contrast"
+  ]
+ },
+ "MK mosaic": {
+  "weak": [
+   "mosaic style",
+   "fragmented"
+  ],
+  "normal": [
+   "mosaic style",
+   "fragmented",
+   "assembled",
+   "colorful"
+  ],
+  "strong": [
+   "mosaic style",
+   "fragmented",
+   "assembled",
+   "colorful"
+  ],
+  "neg": [
+   "whole",
+   "unbroken",
+   "monochrome"
+  ]
+ },
+ "MK Van Gogh": {
+  "weak": [
+   "oil painting by van gogh",
+   "expressive"
+  ],
+  "normal": [
+   "oil painting by van gogh",
+   "expressive",
+   "impasto",
+   "swirling brushwork"
+  ],
+  "strong": [
+   "oil painting by van gogh",
+   "expressive",
+   "impasto",
+   "swirling brushwork",
+   "vibrant",
+   "brush strokes"
+  ],
+  "neg": [
+   "realistic",
+   "photorealistic",
+   "calm",
+   "straight lines",
+   "frame"
+  ]
+ },
+ "MK Coloring Book": {
+  "weak": [
+   "coloring book style",
+   "monochrome"
+  ],
+  "normal": [
+   "coloring book style",
+   "monochrome",
+   "blank white background"
+  ],
+  "strong": [
+   "coloring book style",
+   "monochrome",
+   "blank white background"
+  ],
+  "neg": [
+   "greyscale",
+   "gradients",
+   "shadows",
+   "shadow",
+   "colored",
+   "red",
+   "blue",
+   "yellow"
+  ]
+ },
+ "MK Singer Sargent": {
+  "weak": [
+   "oil painting by john singer sargent",
+   "elegant"
+  ],
+  "normal": [
+   "oil painting by john singer sargent",
+   "elegant",
+   "refined",
+   "masterful technique"
+  ],
+  "strong": [
+   "oil painting by john singer sargent",
+   "elegant",
+   "refined",
+   "masterful technique",
+   "realistic portrayal",
+   "subtle play of light"
+  ],
+  "neg": [
+   "realistic",
+   "photorealistic",
+   "abstract",
+   "overly stylized",
+   "excessive contrasts",
+   "distorted",
+   "bright colors",
+   "disorder"
+  ]
+ },
+ "MK Pollock": {
+  "weak": [
+   "oil painting by jackson pollock",
+   "abstract expressionism"
+  ],
+  "normal": [
+   "oil painting by jackson pollock",
+   "abstract expressionism",
+   "drip painting",
+   "chaotic composition"
+  ],
+  "strong": [
+   "oil painting by jackson pollock",
+   "abstract expressionism",
+   "drip painting",
+   "chaotic composition",
+   "energetic",
+   "spontaneous"
+  ],
+  "neg": [
+   "realistic",
+   "photorealistic",
+   "representational",
+   "calm",
+   "ordered composition",
+   "precise lines",
+   "detailed forms",
+   "subdued colors"
+  ]
+ },
+ "MK Basquiat": {
+  "weak": [
+   "artwork by jean-michel basquiat",
+   "neo-expressionism"
+  ],
+  "normal": [
+   "artwork by jean-michel basquiat",
+   "neo-expressionism",
+   "street art influence",
+   "graffiti-inspired"
+  ],
+  "strong": [
+   "artwork by jean-michel basquiat",
+   "neo-expressionism",
+   "street art influence",
+   "graffiti-inspired",
+   "raw",
+   "energetic"
+  ],
+  "neg": [
+   "realistic",
+   "photorealistic",
+   "calm",
+   "precise lines",
+   "conventional composition",
+   "subdued"
+  ]
+ },
+ "MK Andy Warhol": {
+  "weak": [
+   "artwork in the style of andy warhol",
+   "pop art"
+  ],
+  "normal": [
+   "artwork in the style of andy warhol",
+   "pop art",
+   "vibrant colors",
+   "bold compositions"
+  ],
+  "strong": [
+   "artwork in the style of andy warhol",
+   "pop art",
+   "vibrant colors",
+   "bold compositions",
+   "repetition of iconic imagery",
+   "celebrity culture"
+  ],
+  "neg": [
+   "subdued colors",
+   "realistic",
+   "lack of repetition",
+   "minimalistic"
+  ]
+ },
+ "MK Halftone print": {
+  "weak": [
+   "halftone print of",
+   "dot matrix pattern"
+  ],
+  "normal": [
+   "halftone print of",
+   "dot matrix pattern",
+   "grayscale tones",
+   "vintage aesthetic"
+  ],
+  "strong": [
+   "halftone print of",
+   "dot matrix pattern",
+   "grayscale tones",
+   "vintage aesthetic",
+   "newspaper print vibe",
+   "stylized dots"
+  ],
+  "neg": [
+   "smooth gradients",
+   "continuous tones",
+   "vibrant colors"
+  ]
+ },
+ "MK Gond Painting": {
+  "weak": [
+   "gond painting",
+   "intricate patterns"
+  ],
+  "normal": [
+   "gond painting",
+   "intricate patterns",
+   "vibrant colors",
+   "detailed motifs"
+  ],
+  "strong": [
+   "gond painting",
+   "intricate patterns",
+   "vibrant colors",
+   "detailed motifs",
+   "nature-inspired themes",
+   "tribal folklore"
+  ],
+  "neg": [
+   "monochromatic",
+   "abstract shapes",
+   "minimalistic"
+  ]
+ },
+ "MK Albumen Print": {
+  "weak": [
+   "albumen print",
+   "sepia tones"
+  ],
+  "normal": [
+   "albumen print",
+   "sepia tones",
+   "fine details",
+   "subtle tonal gradations"
+  ],
+  "strong": [
+   "albumen print",
+   "sepia tones",
+   "fine details",
+   "subtle tonal gradations",
+   "delicate highlights",
+   "vintage aesthetic"
+  ],
+  "neg": [
+   "vibrant colors",
+   "high contrast",
+   "modern",
+   "digital appearance",
+   "sharp details",
+   "contemporary style"
+  ]
+ },
+ "MK Aquatint Print": {
+  "weak": [
+   "aquatint print",
+   "soft tonal gradations"
+  ],
+  "normal": [
+   "aquatint print",
+   "soft tonal gradations",
+   "atmospheric effects",
+   "velvety textures"
+  ],
+  "strong": [
+   "aquatint print",
+   "soft tonal gradations",
+   "atmospheric effects",
+   "velvety textures",
+   "rich contrasts",
+   "fine details"
+  ],
+  "neg": [
+   "sharp contrasts",
+   "bold lines",
+   "minimalistic"
+  ]
+ },
+ "MK Anthotype Print": {
+  "weak": [
+   "anthotype print",
+   "monochrome dye"
+  ],
+  "normal": [
+   "anthotype print",
+   "monochrome dye",
+   "soft and muted colors",
+   "organic textures"
+  ],
+  "strong": [
+   "anthotype print",
+   "monochrome dye",
+   "soft and muted colors",
+   "organic textures",
+   "ephemeral and delicate appearance",
+   "low details"
+  ],
+  "neg": [
+   "vibrant synthetic dyes",
+   "bold and saturated colors"
+  ]
+ },
+ "MK Inuit Carving": {
+  "weak": [
+   "a sculpture made of ivory",
+   "made of"
+  ],
+  "normal": [
+   "a sculpture made of ivory",
+   "made of",
+   "sculptures",
+   "inuit art style"
+  ],
+  "strong": [
+   "a sculpture made of ivory",
+   "made of",
+   "sculptures",
+   "inuit art style",
+   "intricate carvings",
+   "natural materials"
+  ],
+  "neg": [
+   "abstract",
+   "vibrant colors"
+  ]
+ },
+ "MK Bromoil Print": {
+  "weak": [
+   "bromoil print",
+   "painterly effects"
+  ],
+  "normal": [
+   "bromoil print",
+   "painterly effects",
+   "sepia tones",
+   "textured surfaces"
+  ],
+  "strong": [
+   "bromoil print",
+   "painterly effects",
+   "sepia tones",
+   "textured surfaces",
+   "rich contrasts",
+   "expressive brushwork"
+  ],
+  "neg": [
+   "smooth surfaces",
+   "minimal brushwork",
+   "contemporary digital appearance"
+  ]
+ },
+ "MK Calotype Print": {
+  "weak": [
+   "calotype print",
+   "soft focus"
+  ],
+  "normal": [
+   "calotype print",
+   "soft focus",
+   "subtle tonal range",
+   "paper negative process"
+  ],
+  "strong": [
+   "calotype print",
+   "soft focus",
+   "subtle tonal range",
+   "paper negative process",
+   "fine details",
+   "vintage aesthetic"
+  ],
+  "neg": [
+   "bold contrasts",
+   "modern aesthetic",
+   "digital photography"
+  ]
+ },
+ "MK Color Sketchnote": {
+  "weak": [
+   "color sketchnote",
+   "hand-drawn elements"
+  ],
+  "normal": [
+   "color sketchnote",
+   "hand-drawn elements",
+   "vibrant colors",
+   "visual hierarchy"
+  ],
+  "strong": [
+   "color sketchnote",
+   "hand-drawn elements",
+   "vibrant colors",
+   "visual hierarchy",
+   "playful illustrations",
+   "varied typography"
+  ],
+  "neg": [
+   "monochromatic",
+   "geometric layout"
+  ]
+ },
+ "MK Cibulak Porcelain": {
+  "weak": [
+   "classic design",
+   "blue and white color scheme"
+  ],
+  "normal": [
+   "classic design",
+   "blue and white color scheme",
+   "intricate detailing",
+   "floral motifs"
+  ],
+  "strong": [
+   "classic design",
+   "blue and white color scheme",
+   "intricate detailing",
+   "floral motifs",
+   "onion-shaped elements",
+   "historical charm"
+  ],
+  "neg": [
+   "tea",
+   "teapot",
+   "cup",
+   "teacup",
+   "bright colors",
+   "bold and modern design",
+   "absence of intricate detailing",
+   "lack of floral motifs"
+  ]
+ },
+ "MK Alcohol Ink Art": {
+  "weak": [
+   "alcohol ink art",
+   "fluid and vibrant colors"
+  ],
+  "normal": [
+   "alcohol ink art",
+   "fluid and vibrant colors",
+   "unpredictable patterns",
+   "organic textures"
+  ],
+  "strong": [
+   "alcohol ink art",
+   "fluid and vibrant colors",
+   "unpredictable patterns",
+   "organic textures",
+   "translucent layers",
+   "abstract compositions"
+  ],
+  "neg": [
+   "monochromatic",
+   "controlled patterns"
+  ]
+ },
+ "MK One Line Art": {
+  "weak": [
+   "one line art",
+   "continuous and unbroken black line"
+  ],
+  "normal": [
+   "one line art",
+   "continuous and unbroken black line",
+   "minimalistic",
+   "simplicity"
+  ],
+  "strong": [
+   "one line art",
+   "continuous and unbroken black line",
+   "minimalistic",
+   "simplicity",
+   "economical use of space",
+   "flowing and dynamic"
+  ],
+  "neg": [
+   "disjointed lines",
+   "complexity",
+   "complex detailing"
+  ]
+ },
+ "MK Blacklight Paint": {
+  "weak": [
+   "blacklight paint",
+   "fluorescent pigments"
+  ],
+  "normal": [
+   "blacklight paint",
+   "fluorescent pigments",
+   "vibrant and surreal colors",
+   "ethereal glow"
+  ],
+  "strong": [
+   "blacklight paint",
+   "fluorescent pigments",
+   "vibrant and surreal colors",
+   "ethereal glow",
+   "otherworldly effects",
+   "dynamic and psychedelic compositions"
+  ],
+  "neg": [
+   "muted colors",
+   "traditional and realistic compositions"
+  ]
+ },
+ "MK Carnival Glass": {
+  "weak": [
+   "a sculpture made of carnival glass",
+   "iridescent surfaces"
+  ],
+  "normal": [
+   "a sculpture made of carnival glass",
+   "iridescent surfaces",
+   "vibrant colors",
+   "intricate patterns"
+  ],
+  "strong": [
+   "a sculpture made of carnival glass",
+   "iridescent surfaces",
+   "vibrant colors",
+   "intricate patterns",
+   "opalescent hues",
+   "reflective and prismatic effects"
+  ],
+  "neg": [
+   "non-iridescent surfaces",
+   "muted colors",
+   "absence of intricate patterns",
+   "lack of opalescent hues",
+   "modern and minimalist aesthetic"
+  ]
+ },
+ "MK Cyanotype Print": {
+  "weak": [
+   "cyanotype print",
+   "prussian blue tones"
+  ],
+  "normal": [
+   "cyanotype print",
+   "prussian blue tones",
+   "distinctive coloration",
+   "high contrast"
+  ],
+  "strong": [
+   "cyanotype print",
+   "prussian blue tones",
+   "distinctive coloration",
+   "high contrast",
+   "blueprint aesthetics",
+   "atmospheric mood"
+  ],
+  "neg": [
+   "vibrant colors",
+   "low contrast",
+   "modern and polished appearance"
+  ]
+ },
+ "MK Cross-Stitching": {
+  "weak": [
+   "cross-stitching",
+   "intricate patterns"
+  ],
+  "normal": [
+   "cross-stitching",
+   "intricate patterns",
+   "embroidery thread",
+   "sewing"
+  ],
+  "strong": [
+   "cross-stitching",
+   "intricate patterns",
+   "embroidery thread",
+   "sewing",
+   "fine details",
+   "precise stitches"
+  ],
+  "neg": [
+   "paper",
+   "paint",
+   "ink",
+   "photography"
+  ]
+ },
+ "MK Encaustic Paint": {
+  "weak": [
+   "encaustic paint",
+   "textured surfaces"
+  ],
+  "normal": [
+   "encaustic paint",
+   "textured surfaces",
+   "translucent layers",
+   "luminous quality"
+  ],
+  "strong": [
+   "encaustic paint",
+   "textured surfaces",
+   "translucent layers",
+   "luminous quality",
+   "wax medium",
+   "rich color saturation"
+  ],
+  "neg": [
+   "flat surfaces",
+   "opaque layers",
+   "lack of wax medium",
+   "muted color palette",
+   "non-mixed media"
+  ]
+ },
+ "MK Embroidery": {
+  "weak": [
+   "embroidery",
+   "intricate stitching"
+  ],
+  "normal": [
+   "embroidery",
+   "intricate stitching",
+   "embroidery thread",
+   "fine details"
+  ],
+  "strong": [
+   "embroidery",
+   "intricate stitching",
+   "embroidery thread",
+   "fine details",
+   "varied thread textures",
+   "textile artistry"
+  ],
+  "neg": [
+   "minimalist",
+   "monochromatic"
+  ]
+ },
+ "MK Gyotaku": {
+  "weak": [
+   "gyotaku",
+   "fish impressions"
+  ],
+  "normal": [
+   "gyotaku",
+   "fish impressions",
+   "realistic details",
+   "ink rubbings"
+  ],
+  "strong": [
+   "gyotaku",
+   "fish impressions",
+   "realistic details",
+   "ink rubbings",
+   "textured surfaces",
+   "traditional japanese art form"
+  ],
+  "neg": [
+   "photography"
+  ]
+ },
+ "MK Luminogram": {
+  "weak": [
+   "luminogram",
+   "photogram technique"
+  ],
+  "normal": [
+   "luminogram",
+   "photogram technique",
+   "ethereal and abstract effects",
+   "light and shadow interplay"
+  ],
+  "strong": [
+   "luminogram",
+   "photogram technique",
+   "ethereal and abstract effects",
+   "light and shadow interplay",
+   "luminous quality",
+   "experimental process"
+  ],
+  "neg": []
+ },
+ "MK Lite Brite Art": {
+  "weak": [
+   "lite brite art",
+   "luminous and colorful designs"
+  ],
+  "normal": [
+   "lite brite art",
+   "luminous and colorful designs",
+   "pixelated compositions",
+   "retro aesthetic"
+  ],
+  "strong": [
+   "lite brite art",
+   "luminous and colorful designs",
+   "pixelated compositions",
+   "retro aesthetic",
+   "glowing effects",
+   "creative patterns"
+  ],
+  "neg": [
+   "monochromatic"
+  ]
+ },
+ "MK Mokume-gane": {
+  "weak": [
+   "mokume-gane",
+   "wood-grain patterns"
+  ],
+  "normal": [
+   "mokume-gane",
+   "wood-grain patterns",
+   "mixed metal layers",
+   "intricate and organic designs"
+  ],
+  "strong": [
+   "mokume-gane",
+   "wood-grain patterns",
+   "mixed metal layers",
+   "intricate and organic designs",
+   "traditional japanese metalwork",
+   "harmonious color combinations"
+  ],
+  "neg": [
+   "uniform metal surfaces"
+  ]
+ },
+ "Pebble Art": {
+  "weak": [
+   "a sculpture made of peebles",
+   "pebble art style"
+  ],
+  "normal": [
+   "a sculpture made of peebles",
+   "pebble art style",
+   "natural materials",
+   "textured surfaces"
+  ],
+  "strong": [
+   "a sculpture made of peebles",
+   "pebble art style",
+   "natural materials",
+   "textured surfaces",
+   "balanced compositions",
+   "organic forms"
+  ],
+  "neg": [
+   "non-natural materials",
+   "imbalanced compositions",
+   "absence of organic forms",
+   "non-tactile appearance"
+  ]
+ },
+ "MK Palekh": {
+  "weak": [
+   "palekh art",
+   "miniature paintings"
+  ],
+  "normal": [
+   "palekh art",
+   "miniature paintings",
+   "intricate details",
+   "vivid colors"
+  ],
+  "strong": [
+   "palekh art",
+   "miniature paintings",
+   "intricate details",
+   "vivid colors",
+   "folkloric themes",
+   "lacquer finish"
+  ],
+  "neg": [
+   "large-scale paintings"
+  ]
+ },
+ "MK Suminagashi": {
+  "weak": [
+   "suminagashi",
+   "floating ink patterns"
+  ],
+  "normal": [
+   "suminagashi",
+   "floating ink patterns",
+   "marbled effects",
+   "delicate and ethereal designs"
+  ],
+  "strong": [
+   "suminagashi",
+   "floating ink patterns",
+   "marbled effects",
+   "delicate and ethereal designs",
+   "water-based ink",
+   "fluid and unpredictable compositions"
+  ],
+  "neg": [
+   "vibrant and bold color palette"
+  ]
+ },
+ "MK Scrimshaw": {
+  "weak": [
+   "a scrimshaw engraving of",
+   "marine motifs"
+  ],
+  "normal": [
+   "a scrimshaw engraving of",
+   "marine motifs",
+   "detailed scenes",
+   "nautical themes"
+  ],
+  "strong": [
+   "a scrimshaw engraving of",
+   "marine motifs",
+   "detailed scenes",
+   "nautical themes",
+   "black and white contrasts",
+   "historical craftsmanship"
+  ],
+  "neg": [
+   "colorful",
+   "modern"
+  ]
+ },
+ "MK Shibori": {
+  "weak": [
+   "shibori",
+   "textured fabric"
+  ],
+  "normal": [
+   "shibori",
+   "textured fabric",
+   "intricate patterns",
+   "resist-dyeing technique"
+  ],
+  "strong": [
+   "shibori",
+   "textured fabric",
+   "intricate patterns",
+   "resist-dyeing technique",
+   "indigo or vibrant colors",
+   "organic and flowing designs"
+  ],
+  "neg": [
+   "monochromatic"
+  ]
+ },
+ "MK Vitreous Enamel": {
+  "weak": [
+   "a sculpture made of vitreous enamel",
+   "smooth and glossy surfaces"
+  ],
+  "normal": [
+   "a sculpture made of vitreous enamel",
+   "smooth and glossy surfaces",
+   "vibrant colors",
+   "glass-like finish"
+  ],
+  "strong": [
+   "a sculpture made of vitreous enamel",
+   "smooth and glossy surfaces",
+   "vibrant colors",
+   "glass-like finish",
+   "durable and resilient",
+   "intricate detailing"
+  ],
+  "neg": [
+   "rough surfaces",
+   "muted colors"
+  ]
+ },
+ "MK Ukiyo-e": {
+  "weak": [
+   "ukiyo-e",
+   "woodblock prints"
+  ],
+  "normal": [
+   "ukiyo-e",
+   "woodblock prints",
+   "vibrant colors",
+   "intricate details"
+  ],
+  "strong": [
+   "ukiyo-e",
+   "woodblock prints",
+   "vibrant colors",
+   "intricate details",
+   "depictions of landscapes",
+   "kabuki actors"
+  ],
+  "neg": [
+   "absence of woodblock prints",
+   "muted colors",
+   "lack of intricate details",
+   "non-traditional japanese themes",
+   "absence of cultural scenes"
+  ]
+ },
+ "MK vintage-airline-poster": {
+  "weak": [
+   "vintage airline poster",
+   "classic aviation fonts"
+  ],
+  "normal": [
+   "vintage airline poster",
+   "classic aviation fonts",
+   "pastel colors",
+   "elegant aircraft illustrations"
+  ],
+  "strong": [
+   "vintage airline poster",
+   "classic aviation fonts",
+   "pastel colors",
+   "elegant aircraft illustrations",
+   "scenic destinations",
+   "distressed textures"
+  ],
+  "neg": [
+   "modern fonts",
+   "bold colors",
+   "hyper-realistic",
+   "sleek design"
+  ]
+ },
+ "MK vintage-travel-poster": {
+  "weak": [
+   "vintage travel poster",
+   "retro fonts"
+  ],
+  "normal": [
+   "vintage travel poster",
+   "retro fonts",
+   "muted colors",
+   "scenic illustrations"
+  ],
+  "strong": [
+   "vintage travel poster",
+   "retro fonts",
+   "muted colors",
+   "scenic illustrations",
+   "iconic landmarks",
+   "distressed textures"
+  ],
+  "neg": [
+   "modern fonts",
+   "vibrant colors",
+   "hyper-realistic",
+   "sleek design"
+  ]
+ },
+ "MK bauhaus-style": {
+  "weak": [
+   "bauhaus-inspired",
+   "minimalism"
+  ],
+  "normal": [
+   "bauhaus-inspired",
+   "minimalism",
+   "geometric precision",
+   "primary colors"
+  ],
+  "strong": [
+   "bauhaus-inspired",
+   "minimalism",
+   "geometric precision",
+   "primary colors",
+   "sans-serif typography",
+   "asymmetry"
+  ],
+  "neg": [
+   "ornate",
+   "intricate",
+   "excessive detail",
+   "complex patterns",
+   "serif typography"
+  ]
+ },
+ "MK afrofuturism": {
+  "weak": [
+   "afrofuturism illustration",
+   "vibrant colors"
+  ],
+  "normal": [
+   "afrofuturism illustration",
+   "vibrant colors",
+   "futuristic elements",
+   "cultural symbolism"
+  ],
+  "strong": [
+   "afrofuturism illustration",
+   "vibrant colors",
+   "futuristic elements",
+   "cultural symbolism",
+   "cosmic imagery",
+   "dynamic patterns"
+  ],
+  "neg": [
+   "monochromatic"
+  ]
+ },
+ "MK atompunk": {
+  "weak": [
+   "atompunk illustation",
+   "retro-futuristic"
+  ],
+  "normal": [
+   "atompunk illustation",
+   "retro-futuristic",
+   "atomic age aesthetics",
+   "sleek lines"
+  ],
+  "strong": [
+   "atompunk illustation",
+   "retro-futuristic",
+   "atomic age aesthetics",
+   "sleek lines",
+   "metallic textures",
+   "futuristic technology"
+  ],
+  "neg": [
+   "organic",
+   "rustic",
+   "dystopian"
+  ]
+ },
+ "MK constructivism": {
+  "weak": [
+   "constructivism",
+   "geometric abstraction"
+  ],
+  "normal": [
+   "constructivism",
+   "geometric abstraction",
+   "bold colors",
+   "industrial aesthetics"
+  ],
+  "strong": [
+   "constructivism",
+   "geometric abstraction",
+   "bold colors",
+   "industrial aesthetics",
+   "dynamic compositions",
+   "utilitarian design"
+  ],
+  "neg": [
+   "organic shapes",
+   "muted colors",
+   "ornate elements",
+   "traditional"
+  ]
+ },
+ "MK chicano-art": {
+  "weak": [
+   "chicano art",
+   "bold colors"
+  ],
+  "normal": [
+   "chicano art",
+   "bold colors",
+   "cultural symbolism",
+   "muralism"
+  ],
+  "strong": [
+   "chicano art",
+   "bold colors",
+   "cultural symbolism",
+   "muralism",
+   "lowrider aesthetics",
+   "barrio life"
+  ],
+  "neg": [
+   "monochromatic",
+   "minimalist",
+   "mainstream aesthetics"
+  ]
+ },
+ "MK de-stijl": {
+  "weak": [
+   "de stijl art",
+   "neoplasticism"
+  ],
+  "normal": [
+   "de stijl art",
+   "neoplasticism",
+   "primary colors",
+   "geometric abstraction"
+  ],
+  "strong": [
+   "de stijl art",
+   "neoplasticism",
+   "primary colors",
+   "geometric abstraction",
+   "horizontal and vertical lines",
+   "simplicity"
+  ],
+  "neg": [
+   "complex patterns",
+   "muted colors",
+   "ornate elements",
+   "asymmetry"
+  ]
+ },
+ "MK dayak-art": {
+  "weak": [
+   "dayak art sculpture of",
+   "intricate patterns"
+  ],
+  "normal": [
+   "dayak art sculpture of",
+   "intricate patterns",
+   "nature-inspired motifs",
+   "vibrant colors"
+  ],
+  "strong": [
+   "dayak art sculpture of",
+   "intricate patterns",
+   "nature-inspired motifs",
+   "vibrant colors",
+   "traditional craftsmanship",
+   "cultural symbolism"
+  ],
+  "neg": [
+   "minimalist",
+   "monochromatic",
+   "modern"
+  ]
+ },
+ "MK fayum-portrait": {
+  "weak": [
+   "fayum portrait",
+   "encaustic painting"
+  ],
+  "normal": [
+   "fayum portrait",
+   "encaustic painting",
+   "realistic facial features",
+   "warm earth tones"
+  ],
+  "strong": [
+   "fayum portrait",
+   "encaustic painting",
+   "realistic facial features",
+   "warm earth tones",
+   "serene expressions",
+   "ancient egyptian influences"
+  ],
+  "neg": [
+   "abstract",
+   "vibrant colors",
+   "exaggerated features",
+   "modern"
+  ]
+ },
+ "MK illuminated-manuscript": {
+  "weak": [
+   "illuminated manuscript",
+   "intricate calligraphy"
+  ],
+  "normal": [
+   "illuminated manuscript",
+   "intricate calligraphy",
+   "rich colors",
+   "detailed illustrations"
+  ],
+  "strong": [
+   "illuminated manuscript",
+   "intricate calligraphy",
+   "rich colors",
+   "detailed illustrations",
+   "gold leaf accents",
+   "ornate borders"
+  ],
+  "neg": [
+   "modern typography",
+   "minimalist design",
+   "monochromatic",
+   "abstract themes"
+  ]
+ },
+ "MK kalighat-painting": {
+  "weak": [
+   "kalighat painting",
+   "bold lines"
+  ],
+  "normal": [
+   "kalighat painting",
+   "bold lines",
+   "vibrant colors",
+   "narrative storytelling"
+  ],
+  "strong": [
+   "kalighat painting",
+   "bold lines",
+   "vibrant colors",
+   "narrative storytelling",
+   "cultural motifs",
+   "flat compositions"
+  ],
+  "neg": [
+   "subdued colors",
+   "intricate details",
+   "realistic portrayal",
+   "modern aesthetics"
+  ]
+ },
+ "MK madhubani-painting": {
+  "weak": [
+   "madhubani painting",
+   "intricate patterns"
+  ],
+  "normal": [
+   "madhubani painting",
+   "intricate patterns",
+   "vibrant colors",
+   "nature-inspired motifs"
+  ],
+  "strong": [
+   "madhubani painting",
+   "intricate patterns",
+   "vibrant colors",
+   "nature-inspired motifs",
+   "cultural storytelling",
+   "symmetry"
+  ],
+  "neg": [
+   "abstract",
+   "muted colors",
+   "minimalistic design",
+   "modern aesthetics"
+  ]
+ },
+ "MK pictorialism": {
+  "weak": [
+   "pictorialism illustration",
+   "soft focus"
+  ],
+  "normal": [
+   "pictorialism illustration",
+   "soft focus",
+   "atmospheric effects",
+   "artistic interpretation"
+  ],
+  "strong": [
+   "pictorialism illustration",
+   "soft focus",
+   "atmospheric effects",
+   "artistic interpretation",
+   "tonality",
+   "muted colors"
+  ],
+  "neg": [
+   "high contrast",
+   "realistic depiction",
+   "vivid colors"
+  ]
+ },
+ "MK pichwai-painting": {
+  "weak": [
+   "pichwai painting",
+   "intricate detailing"
+  ],
+  "normal": [
+   "pichwai painting",
+   "intricate detailing",
+   "vibrant colors",
+   "religious themes"
+  ],
+  "strong": [
+   "pichwai painting",
+   "intricate detailing",
+   "vibrant colors",
+   "religious themes",
+   "nature motifs",
+   "devotional storytelling"
+  ],
+  "neg": [
+   "minimalist",
+   "subdued colors",
+   "abstract design"
+  ]
+ },
+ "MK patachitra-painting": {
+  "weak": [
+   "patachitra painting",
+   "bold outlines"
+  ],
+  "normal": [
+   "patachitra painting",
+   "bold outlines",
+   "vibrant colors",
+   "intricate detailing"
+  ],
+  "strong": [
+   "patachitra painting",
+   "bold outlines",
+   "vibrant colors",
+   "intricate detailing",
+   "mythological themes",
+   "storytelling"
+  ],
+  "neg": [
+   "subdued colors",
+   "minimalistic",
+   "abstract",
+   "modern aesthetics"
+  ]
+ },
+ "MK samoan-art-inspired": {
+  "weak": [
+   "samoan art-inspired wooden sculpture",
+   "traditional motifs"
+  ],
+  "normal": [
+   "samoan art-inspired wooden sculpture",
+   "traditional motifs",
+   "natural elements",
+   "bold colors"
+  ],
+  "strong": [
+   "samoan art-inspired wooden sculpture",
+   "traditional motifs",
+   "natural elements",
+   "bold colors",
+   "cultural symbolism",
+   "storytelling"
+  ],
+  "neg": [
+   "modern aesthetics",
+   "minimalist",
+   "abstract"
+  ]
+ },
+ "MK tlingit-art": {
+  "weak": [
+   "tlingit art",
+   "formline design"
+  ],
+  "normal": [
+   "tlingit art",
+   "formline design",
+   "natural elements",
+   "animal motifs"
+  ],
+  "strong": [
+   "tlingit art",
+   "formline design",
+   "natural elements",
+   "animal motifs",
+   "bold colors",
+   "cultural storytelling"
+  ],
+  "neg": []
+ },
+ "MK adnate-style": {
+  "weak": [
+   "painting by adnate",
+   "realistic portraits"
+  ],
+  "normal": [
+   "painting by adnate",
+   "realistic portraits",
+   "street art",
+   "large-scale murals"
+  ],
+  "strong": [
+   "painting by adnate",
+   "realistic portraits",
+   "street art",
+   "large-scale murals",
+   "subdued color palette",
+   "social narratives"
+  ],
+  "neg": [
+   "abstract",
+   "vibrant colors",
+   "small-scale art"
+  ]
+ },
+ "MK ron-english-style": {
+  "weak": [
+   "painting by ron english",
+   "pop-surrealism"
+  ],
+  "normal": [
+   "painting by ron english",
+   "pop-surrealism",
+   "cultural subversion",
+   "iconic mash-ups"
+  ],
+  "strong": [
+   "painting by ron english",
+   "pop-surrealism",
+   "cultural subversion",
+   "iconic mash-ups",
+   "vibrant and bold colors",
+   "satirical commentary"
+  ],
+  "neg": [
+   "traditional",
+   "monochromatic"
+  ]
+ },
+ "MK shepard-fairey-style": {
+  "weak": [
+   "painting by shepard fairey",
+   "street art"
+  ],
+  "normal": [
+   "painting by shepard fairey",
+   "street art",
+   "political activism",
+   "iconic stencils"
+  ],
+  "strong": [
+   "painting by shepard fairey",
+   "street art",
+   "political activism",
+   "iconic stencils",
+   "bold typography",
+   "high contrast"
+  ],
+  "neg": [
+   "traditional",
+   "muted colors"
+  ]
+ }
+}

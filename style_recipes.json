@@ -1,0 +1,606 @@
+{
+ "traditional_media": [
+  "traditional media",
+  "texture"
+ ],
+ "faux_traditional_media": [
+  "traditional media",
+  "texture"
+ ],
+ "mixed_media": [
+  "traditional media",
+  "texture"
+ ],
+ "sketch": [
+  "graphite (medium)",
+  "pencil shading",
+  "cross-hatching",
+  "paper texture"
+ ],
+ "painting_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "watercolor_(medium)": [
+  "traditional media",
+  "transparent colors",
+  "watercolor wash"
+ ],
+ "gouache_(medium)": [
+  "traditional media",
+  "matte finish",
+  "flat color"
+ ],
+ "acrylic_paint_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "oil_painting_(medium)": [
+  "traditional media",
+  "impasto",
+  "thick brushstrokes"
+ ],
+ "graphite_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "colored_pencil_(medium)": [
+  "traditional media",
+  "hatching",
+  "grainy texture"
+ ],
+ "crayon_(medium)": [
+  "traditional media",
+  "childlike drawing",
+  "wobbly lines"
+ ],
+ "pen_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "millipen_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "nib_pen_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "ballpoint_pen_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "ink_(medium)": [
+  "traditional media",
+  "lineart",
+  "high contrast"
+ ],
+ "color_ink_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "marker_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "calligraphy_brush_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "watercolor_pencil_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "pastel_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "ink_wash_painting": [
+  "traditional media",
+  "texture"
+ ],
+ "papercraft_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "masking_tape_(medium)": [
+  "traditional media",
+  "texture"
+ ],
+ "impasto": [
+  "thick brushstrokes",
+  "texture",
+  "rich colors"
+ ],
+ "lineart": [
+  "monochrome",
+  "clear lines"
+ ],
+ "no_lineart": [
+  "lineart",
+  "rough lines"
+ ],
+ "thick_lineart": [
+  "lineart",
+  "rough lines"
+ ],
+ "jaggy_lines": [
+  "lineart",
+  "rough lines"
+ ],
+ "colored_lineart": [
+  "lineart",
+  "rough lines"
+ ],
+ "outline": [
+  "lineart",
+  "rough lines"
+ ],
+ "thick_outlines": [
+  "lineart",
+  "rough lines"
+ ],
+ "black_outline": [
+  "lineart",
+  "rough lines"
+ ],
+ "hatching_(texture)": [
+  "lineart",
+  "rough lines"
+ ],
+ "linear_hatching": [
+  "lineart",
+  "rough lines"
+ ],
+ "crosshatching": [
+  "lineart",
+  "rough lines"
+ ],
+ "brush_stroke": [
+  "lineart",
+  "rough lines"
+ ],
+ "anime_coloring": [
+  "flat color",
+  "simple shading"
+ ],
+ "flat_color": [
+  "cel shading",
+  "simple shading",
+  "bold outlines"
+ ],
+ "watercolor_effect": [
+  "flat color",
+  "simple shading"
+ ],
+ "blending": [
+  "flat color",
+  "simple shading"
+ ],
+ "monochrome": [
+  "greyscale",
+  "monochrome"
+ ],
+ "greyscale": [
+  "monochrome"
+ ],
+ "partially_colored": [
+  "flat color",
+  "simple shading"
+ ],
+ "spot_color": [
+  "flat color",
+  "simple shading"
+ ],
+ "multiple_monochrome": [
+  "flat color",
+  "simple shading"
+ ],
+ "limited_palette": [
+  "flat color",
+  "simple shading"
+ ],
+ "dark": [
+  "flat color",
+  "simple shading"
+ ],
+ "muted_colors": [
+  "muted base colors",
+  "high brightness",
+  "colorful rim light",
+  "rainbow highlights on hair and skin",
+  "iridescent sheen"
+ ],
+ "pale_colors": [
+  "flat color",
+  "simple shading"
+ ],
+ "sepia": [
+  "flat color",
+  "simple shading"
+ ],
+ "pastel_colors": [
+  "flat color",
+  "simple shading"
+ ],
+ "high_contrast": [
+  "flat color",
+  "simple shading"
+ ],
+ "saturated": [
+  "flat color",
+  "simple shading"
+ ],
+ "colorful": [
+  "vivid rim light",
+  "multicolor hair highlights",
+  "rainbow reflections on skin",
+  "saturated lighting"
+ ],
+ "neon_palette": [
+  "flat color",
+  "simple shading"
+ ],
+ "cool_colors": [
+  "flat color",
+  "simple shading"
+ ],
+ "warm_colors": [
+  "flat color",
+  "simple shading"
+ ],
+ "analogous_colors": [
+  "flat color",
+  "simple shading"
+ ],
+ "complementary_colors": [
+  "flat color",
+  "simple shading"
+ ],
+ "hue_shifting": [
+  "flat color",
+  "simple shading"
+ ],
+ "color_trace": [
+  "flat color",
+  "simple shading"
+ ],
+ "motion_lines": [
+  "halftone",
+  "screentone"
+ ],
+ "speed_lines": [
+  "halftone",
+  "screentone"
+ ],
+ "emphasis_lines": [
+  "halftone",
+  "screentone"
+ ],
+ "notice_lines": [
+  "halftone",
+  "screentone"
+ ],
+ "shout_lines": [
+  "halftone",
+  "screentone"
+ ],
+ "halftone": [
+  "screentone",
+  "dot pattern",
+  "monochrome"
+ ],
+ "ben-day_dots": [
+  "halftone",
+  "screentone"
+ ],
+ "screentones": [
+  "halftone",
+  "screentone"
+ ],
+ "dithering": [
+  "halftone",
+  "screentone"
+ ],
+ "3d": [
+  "digital painting",
+  "clean lines"
+ ],
+ "faux_3d": [
+  "smooth 3d shading",
+  "rounded volumes",
+  "rim light",
+  "ambient occlusion",
+  "depth shading"
+ ],
+ "cel_rendering": [
+  "digital painting",
+  "clean lines"
+ ],
+ "oekaki": [
+  "digital painting",
+  "clean lines"
+ ],
+ "pixel_art": [
+  "large 8x8 pixel blocks",
+  "low resolution 64x96",
+  "visible pixel grid",
+  "16 color palette"
+ ],
+ "sprite_art": [
+  "digital painting",
+  "clean lines"
+ ],
+ "low_poly": [
+  "digital painting",
+  "clean lines"
+ ],
+ "pc-98_(style)": [
+  "digital painting",
+  "clean lines"
+ ],
+ "painterly": [
+  "soft shading",
+  "detailed rendering"
+ ],
+ "realistic": [
+  "soft shading",
+  "detailed rendering"
+ ],
+ "fake_photograph": [
+  "soft shading",
+  "detailed rendering"
+ ],
+ "chiaroscuro": [
+  "soft shading",
+  "detailed rendering"
+ ],
+ "abstract": [
+  "abstract",
+  "opal-like iridescence",
+  "refracted rainbow light",
+  "colorful shimmer",
+  "high contrast"
+ ],
+ "minimalism": [
+  "decorative",
+  "stylized"
+ ],
+ "cubism": [
+  "decorative",
+  "stylized"
+ ],
+ "impressionism": [
+  "decorative",
+  "stylized"
+ ],
+ "art_nouveau": [
+  "ornate",
+  "decorative",
+  "flowing lines"
+ ],
+ "nihonga": [
+  "decorative",
+  "stylized"
+ ],
+ "sumi-e": [
+  "traditional media",
+  "ink wash",
+  "monochrome"
+ ],
+ "ukiyo-e": [
+  "traditional media",
+  "flat color",
+  "woodblock print"
+ ],
+ "ligne_claire": [
+  "decorative",
+  "stylized"
+ ],
+ "surreal": [
+  "decorative",
+  "stylized"
+ ],
+ "superflat": [
+  "decorative",
+  "stylized"
+ ],
+ "psychedelic": [
+  "decorative",
+  "stylized"
+ ],
+ "tarot_(medium)": [
+  "decorative",
+  "ornate"
+ ],
+ "collage": [
+  "decorative",
+  "ornate"
+ ],
+ "mosaic_art": [
+  "mosaic artwork",
+  "irregular tesserae",
+  "curved grout lines",
+  "stained glass"
+ ],
+ "toon_(style)": [
+  "stylized",
+  "bold outlines"
+ ],
+ "western_comics_(style)": [
+  "stylized",
+  "bold outlines"
+ ],
+ "animification": [
+  "stylized",
+  "bold outlines"
+ ],
+ "cartoonized": [
+  "stylized",
+  "bold outlines",
+  "gouache texture",
+  "flat opaque paint",
+  "visible brush strokes"
+ ],
+ "style_parody": [
+  "stylized",
+  "bold outlines"
+ ],
+ "fine_art_parody": [
+  "stylized",
+  "bold outlines"
+ ],
+ "retro_artstyle": [
+  "1990s (style)",
+  "grainy",
+  "muted colors"
+ ],
+ "faux_retro_artstyle": [
+  "stylized",
+  "bold outlines"
+ ],
+ "1960s_(style)": [
+  "stylized",
+  "bold outlines"
+ ],
+ "1970s_(style)": [
+  "stylized",
+  "bold outlines"
+ ],
+ "1980s_(style)": [
+  "1980s anime screencap",
+  "retro color palette",
+  "fine thin lines",
+  "slight film grain",
+  "high contrast cel shading"
+ ],
+ "1990s_(style)": [
+  "stylized",
+  "bold outlines"
+ ],
+ "2000s_(style)": [
+  "stylized",
+  "bold outlines"
+ ],
+ "frutiger_metro": [
+  "stylized",
+  "bold outlines"
+ ],
+ "heisei_retro": [
+  "stylized",
+  "bold outlines"
+ ],
+ "vaporwave": [
+  "vaporwave aesthetic",
+  "neon magenta and cyan",
+  "VHS glitch overlay",
+  "marble statue",
+  "grid horizon",
+  "1980s digital art"
+ ],
+ "weirdcore": [
+  "stylized",
+  "bold outlines"
+ ],
+ "glitch_art": [
+  "hue shift",
+  "RGB channel split",
+  "chromatic aberration",
+  "scanlines",
+  "screen glitch artifacts"
+ ],
+ "film_grain": [
+  "texture",
+  "grain"
+ ],
+ "scanlines": [
+  "texture",
+  "grain"
+ ],
+ "paper_texture": [
+  "texture",
+  "grain"
+ ],
+ "canvas_texture": [
+  "texture",
+  "grain"
+ ],
+ "paint_splatter": [
+  "texture",
+  "grain"
+ ],
+ "bloom": [
+  "texture",
+  "grain"
+ ],
+ "bokeh": [
+  "texture",
+  "grain"
+ ],
+ "caustics": [
+  "texture",
+  "grain"
+ ],
+ "chromatic_aberration": [
+  "texture",
+  "grain"
+ ],
+ "silhouette": [
+  "texture",
+  "grain"
+ ],
+ "vhs_artifacts": [
+  "texture",
+  "grain"
+ ],
+ "vignetting": [
+  "texture",
+  "grain"
+ ],
+ "lens_flare": [
+  "texture",
+  "grain"
+ ],
+ "motion_blur": [
+  "texture",
+  "grain"
+ ],
+ "backlighting": [
+  "texture",
+  "grain"
+ ],
+ "diffraction_spikes": [
+  "texture",
+  "grain"
+ ],
+ "depth_of_field": [
+  "texture",
+  "grain"
+ ],
+ "light_rays": [
+  "texture",
+  "grain"
+ ],
+ "double_exposure": [
+  "texture",
+  "grain"
+ ],
+ "drop_shadow": [
+  "texture",
+  "grain"
+ ],
+ "overexposure": [
+  "texture",
+  "grain"
+ ],
+ "honkai:star_rail,official_art,game_cg": [
+  "stylized"
+ ],
+ "chibi": [
+  "chibi",
+  "super deformed",
+  "big head small body",
+  "2 head tall",
+  "simple rounded shapes"
+ ]
+}

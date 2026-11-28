@@ -1,0 +1,5215 @@
+{
+ "1960s_(style)": {
+  "cn": "1960年代画风",
+  "mean": "模仿1960年代动画、漫画和商业插画常见的造型、配色与印刷感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ },
+ "1970s_(style)": {
+  "cn": "1970年代画风",
+  "mean": "模仿1970年代动漫、漫画常见的角色和上色风格",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ },
+ "1980s_(style)": {
+  "cn": "1980年代画风",
+  "mean": "模仿1980年代动漫、漫画常见的线条和配色",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "1980s anime screencap",
+   "retro color palette",
+   "fine thin lines",
+   "slight film grain",
+   "high contrast cel shading"
+  ]
+ },
+ "1990s_(style)": {
+  "cn": "1990年代画风",
+  "mean": "模仿1990年代动漫、漫画常见的造型和上色",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ },
+ "2000s_(style)": {
+  "cn": "2000年代画风",
+  "mean": "模仿2000年代动漫、视觉小说常见的粗黑线和赛璐璐上色",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ },
+ "3d": {
+  "cn": "3D渲染",
+  "mean": "画面主体明显由三维模型和渲染生成",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "digital painting",
+   "clean lines"
+  ]
+ },
+ "Abstract Expressionism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "abstract expressionism art",
+   "high contrast",
+   "minimalistic",
+   "colorful"
+  ]
+ },
+ "Academia": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "academia",
+   "preppy ivy league style",
+   "stark",
+   "dramatic"
+  ]
+ },
+ "Action Figure": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "action figure",
+   "plastic collectable action figure",
+   "collectable toy action figure"
+  ]
+ },
+ "Adorable 3D Character": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "adorable 3d character",
+   "3d render",
+   "adorable character",
+   "3d art"
+  ]
+ },
+ "Adorable Kawaii": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "adorable kawaii",
+   "pretty",
+   "cute",
+   "adorable"
+  ]
+ },
+ "Art Deco": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "art deco",
+   "sleek",
+   "geometric forms",
+   "art deco style"
+  ]
+ },
+ "Astral Aura": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "astral aura",
+   "astral",
+   "colorful aura",
+   "vibrant energy"
+  ]
+ },
+ "Avant-garde": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "avant-garde",
+   "unusual",
+   "experimental",
+   "avant-garde art"
+  ]
+ },
+ "Baroque": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "baroque",
+   "dramatic",
+   "exuberant",
+   "grandeur"
+  ]
+ },
+ "Bauhaus-Style Poster": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "bauhaus-style poster",
+   "simple geometric shapes",
+   "clean lines",
+   "primary colors"
+  ]
+ },
+ "Blueprint Schematic Drawing": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "blueprint schematic drawing",
+   "technical drawing",
+   "blueprint",
+   "schematic"
+  ]
+ },
+ "Caricature": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "caricature",
+   "exaggerated",
+   "comical"
+  ]
+ },
+ "Cel Shaded Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cel shaded art",
+   "flat color",
+   "toon shading",
+   "cel shaded style"
+  ]
+ },
+ "Character Design Sheet": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "character design sheet",
+   "character reference sheet",
+   "character turn around"
+  ]
+ },
+ "Classicism Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "classicism art",
+   "inspired by roman and greek culture",
+   "clarity",
+   "harmonious"
+  ]
+ },
+ "Color Field Painting": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "color field painting",
+   "abstract",
+   "simple",
+   "geometic"
+  ]
+ },
+ "Conceptual Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "conceptual art",
+   "concept art"
+  ]
+ },
+ "Constructivism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "constructivism art",
+   "minimalistic",
+   "geometric forms"
+  ]
+ },
+ "DMT Art Style": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "dmt art style",
+   "bright colors",
+   "surreal visuals",
+   "swirling patterns"
+  ]
+ },
+ "Dadaism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "dadaism art",
+   "satirical",
+   "nonsensical"
+  ]
+ },
+ "Dark Fantasy": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "dark fantasy art",
+   "dark",
+   "moody",
+   "dark fantasy style"
+  ]
+ },
+ "Dark Moody Atmosphere": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "dark moody atmosphere",
+   "dramatic",
+   "mysterious"
+  ]
+ },
+ "Doodle Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "doodle art style",
+   "drawing",
+   "freeform",
+   "swirling patterns"
+  ]
+ },
+ "Dripping Paint Splatter Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "dripping paint splatter art",
+   "dramatic",
+   "paint drips",
+   "splatters"
+  ]
+ },
+ "Expressionism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "expressionism art style",
+   "movement",
+   "contrast",
+   "emotional"
+  ]
+ },
+ "Faded Polaroid Photo": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "faded polaroid photo",
+   "analog",
+   "old faded photo",
+   "old polaroid"
+  ]
+ },
+ "Fauvism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "fauvism art",
+   "painterly",
+   "bold colors",
+   "textured brushwork"
+  ]
+ },
+ "Flat 2D Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "flat 2d art",
+   "simple flat color",
+   "2-dimensional",
+   "flat 2d art style"
+  ]
+ },
+ "Fooocus Cinematic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cinematic still",
+   "emotional",
+   "harmonious",
+   "vignette"
+  ]
+ },
+ "Fooocus Masterpiece": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "ultra-detailed",
+   "illustration",
+   "disheveled hair",
+   "detailed eyes"
+  ]
+ },
+ "Fooocus Photograph": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "photograph",
+   "50mm",
+   "35mm photo",
+   "grainy"
+  ]
+ },
+ "Fooocus Sharp": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cinematic still",
+   "emotional",
+   "harmonious",
+   "vignette"
+  ]
+ },
+ "Fortnite Art Style": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "fortnite art style",
+   "3d cartoon",
+   "colorful"
+  ]
+ },
+ "Futurism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "futurism art style",
+   "dynamic",
+   "dramatic"
+  ]
+ },
+ "Glitchcore": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "glitchcore art style",
+   "dynamic",
+   "dramatic",
+   "distorted"
+  ]
+ },
+ "Glo-fi": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "glo-fi art style",
+   "dynamic",
+   "dramatic",
+   "vibrant colors"
+  ]
+ },
+ "Googie Art Style": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "googie art style",
+   "dynamic",
+   "dramatic",
+   "1950's futurism"
+  ]
+ },
+ "Graffiti Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "graffiti art style",
+   "dynamic",
+   "dramatic",
+   "vibrant colors"
+  ]
+ },
+ "Harlem Renaissance Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "harlem renaissance art style",
+   "dynamic",
+   "dramatic",
+   "1920s african american culture"
+  ]
+ },
+ "High Fashion": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "high fashion",
+   "dynamic",
+   "dramatic",
+   "haute couture"
+  ]
+ },
+ "Idyllic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "idyllic",
+   "peaceful",
+   "happy",
+   "pleasant"
+  ]
+ },
+ "Infographic Drawing": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "infographic drawing",
+   "diagram",
+   "infographic"
+  ]
+ },
+ "Ink Dripping Drawing": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "ink dripping drawing",
+   "ink drawing",
+   "dripping ink"
+  ]
+ },
+ "Japanese Ink Drawing": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "japanese ink drawing",
+   "ink drawing",
+   "inkwash"
+  ]
+ },
+ "Knolling Photography": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "knolling photography",
+   "flat lay photography",
+   "object arrangment"
+  ]
+ },
+ "Light Cheery Atmosphere": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "light cheery atmosphere",
+   "happy",
+   "joyful",
+   "cheerful"
+  ]
+ },
+ "Logo Design": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "logo design",
+   "dynamic graphic art",
+   "vector art",
+   "minimalist"
+  ]
+ },
+ "Luxurious Elegance": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "luxurious elegance",
+   "extravagant",
+   "ornate",
+   "designer"
+  ]
+ },
+ "MK Albumen Print": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "albumen print",
+   "sepia tones",
+   "fine details",
+   "subtle tonal gradations"
+  ]
+ },
+ "MK Alcohol Ink Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "alcohol ink art",
+   "fluid and vibrant colors",
+   "unpredictable patterns",
+   "organic textures"
+  ]
+ },
+ "MK Andy Warhol": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "artwork in the style of andy warhol",
+   "pop art",
+   "vibrant colors",
+   "bold compositions"
+  ]
+ },
+ "MK Anthotype Print": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "anthotype print",
+   "monochrome dye",
+   "soft and muted colors",
+   "organic textures"
+  ]
+ },
+ "MK Aquatint Print": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "aquatint print",
+   "soft tonal gradations",
+   "atmospheric effects",
+   "velvety textures"
+  ]
+ },
+ "MK Basquiat": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "artwork by jean-michel basquiat",
+   "neo-expressionism",
+   "street art influence",
+   "graffiti-inspired"
+  ]
+ },
+ "MK Blacklight Paint": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "blacklight paint",
+   "fluorescent pigments",
+   "vibrant and surreal colors",
+   "ethereal glow"
+  ]
+ },
+ "MK Bromoil Print": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "bromoil print",
+   "painterly effects",
+   "sepia tones",
+   "textured surfaces"
+  ]
+ },
+ "MK Calotype Print": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "calotype print",
+   "soft focus",
+   "subtle tonal range",
+   "paper negative process"
+  ]
+ },
+ "MK Carnival Glass": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "a sculpture made of carnival glass",
+   "iridescent surfaces",
+   "vibrant colors",
+   "intricate patterns"
+  ]
+ },
+ "MK Chromolithography": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "chromolithograph",
+   "vibrant colors",
+   "intricate details",
+   "rich color saturation"
+  ]
+ },
+ "MK Cibulak Porcelain": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "classic design",
+   "blue and white color scheme",
+   "intricate detailing",
+   "floral motifs"
+  ]
+ },
+ "MK Color Sketchnote": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "color sketchnote",
+   "hand-drawn elements",
+   "vibrant colors",
+   "visual hierarchy"
+  ]
+ },
+ "MK Coloring Book": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "coloring book style",
+   "monochrome",
+   "blank white background"
+  ]
+ },
+ "MK Cross Processing Print": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cross processing print",
+   "experimental color shifts",
+   "unconventional tonalities",
+   "vibrant and surreal hues"
+  ]
+ },
+ "MK Cross-Stitching": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cross-stitching",
+   "intricate patterns",
+   "embroidery thread",
+   "sewing"
+  ]
+ },
+ "MK Cyanotype Print": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cyanotype print",
+   "prussian blue tones",
+   "distinctive coloration",
+   "high contrast"
+  ]
+ },
+ "MK Dufaycolor Photograph": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "dufaycolor photograph",
+   "vintage color palette",
+   "distinctive color rendering",
+   "soft and dreamy atmosphere"
+  ]
+ },
+ "MK Embroidery": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "embroidery",
+   "intricate stitching",
+   "embroidery thread",
+   "fine details"
+  ]
+ },
+ "MK Encaustic Paint": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "encaustic paint",
+   "textured surfaces",
+   "translucent layers",
+   "luminous quality"
+  ]
+ },
+ "MK Gond Painting": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "gond painting",
+   "intricate patterns",
+   "vibrant colors",
+   "detailed motifs"
+  ]
+ },
+ "MK Gyotaku": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "gyotaku",
+   "fish impressions",
+   "realistic details",
+   "ink rubbings"
+  ]
+ },
+ "MK Halftone print": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "halftone print of",
+   "dot matrix pattern",
+   "grayscale tones",
+   "vintage aesthetic"
+  ]
+ },
+ "MK Herbarium": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "herbarium drawing",
+   "botanical accuracy",
+   "old botanical book illustration",
+   "detailed illustrations"
+  ]
+ },
+ "MK Inuit Carving": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "a sculpture made of ivory",
+   "made of",
+   "sculptures",
+   "inuit art style"
+  ]
+ },
+ "MK Lite Brite Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "lite brite art",
+   "luminous and colorful designs",
+   "pixelated compositions",
+   "retro aesthetic"
+  ]
+ },
+ "MK Luminogram": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "luminogram",
+   "photogram technique",
+   "ethereal and abstract effects",
+   "light and shadow interplay"
+  ]
+ },
+ "MK Mokume-gane": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "mokume-gane",
+   "wood-grain patterns",
+   "mixed metal layers",
+   "intricate and organic designs"
+  ]
+ },
+ "MK One Line Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "one line art",
+   "continuous and unbroken black line",
+   "minimalistic",
+   "simplicity"
+  ]
+ },
+ "MK Palekh": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "palekh art",
+   "miniature paintings",
+   "intricate details",
+   "vivid colors"
+  ]
+ },
+ "MK Pollock": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "oil painting by jackson pollock",
+   "abstract expressionism",
+   "drip painting",
+   "chaotic composition"
+  ]
+ },
+ "MK Punk Collage": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "punk collage style",
+   "mixed media",
+   "papercut",
+   "textured paper"
+  ]
+ },
+ "MK Scrimshaw": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "a scrimshaw engraving of",
+   "marine motifs",
+   "detailed scenes",
+   "nautical themes"
+  ]
+ },
+ "MK Shibori": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "shibori",
+   "textured fabric",
+   "intricate patterns",
+   "resist-dyeing technique"
+  ]
+ },
+ "MK Singer Sargent": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "oil painting by john singer sargent",
+   "elegant",
+   "refined",
+   "masterful technique"
+  ]
+ },
+ "MK Suminagashi": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "suminagashi",
+   "floating ink patterns",
+   "marbled effects",
+   "delicate and ethereal designs"
+  ]
+ },
+ "MK Ukiyo-e": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "ukiyo-e",
+   "woodblock prints",
+   "vibrant colors",
+   "intricate details"
+  ]
+ },
+ "MK Van Gogh": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "oil painting by van gogh",
+   "expressive",
+   "impasto",
+   "swirling brushwork"
+  ]
+ },
+ "MK Vitreous Enamel": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "a sculpture made of vitreous enamel",
+   "smooth and glossy surfaces",
+   "vibrant colors",
+   "glass-like finish"
+  ]
+ },
+ "MK adnate-style": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "painting by adnate",
+   "realistic portraits",
+   "street art",
+   "large-scale murals"
+  ]
+ },
+ "MK afrofuturism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "afrofuturism illustration",
+   "vibrant colors",
+   "futuristic elements",
+   "cultural symbolism"
+  ]
+ },
+ "MK atompunk": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "atompunk illustation",
+   "retro-futuristic",
+   "atomic age aesthetics",
+   "sleek lines"
+  ]
+ },
+ "MK bauhaus-style": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "bauhaus-inspired",
+   "minimalism",
+   "geometric precision",
+   "primary colors"
+  ]
+ },
+ "MK chicano-art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "chicano art",
+   "bold colors",
+   "cultural symbolism",
+   "muralism"
+  ]
+ },
+ "MK constructivism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "constructivism",
+   "geometric abstraction",
+   "bold colors",
+   "industrial aesthetics"
+  ]
+ },
+ "MK dayak-art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "dayak art sculpture of",
+   "intricate patterns",
+   "nature-inspired motifs",
+   "vibrant colors"
+  ]
+ },
+ "MK de-stijl": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "de stijl art",
+   "neoplasticism",
+   "primary colors",
+   "geometric abstraction"
+  ]
+ },
+ "MK fayum-portrait": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "fayum portrait",
+   "encaustic painting",
+   "realistic facial features",
+   "warm earth tones"
+  ]
+ },
+ "MK illuminated-manuscript": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "illuminated manuscript",
+   "intricate calligraphy",
+   "rich colors",
+   "detailed illustrations"
+  ]
+ },
+ "MK kalighat-painting": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "kalighat painting",
+   "bold lines",
+   "vibrant colors",
+   "narrative storytelling"
+  ]
+ },
+ "MK madhubani-painting": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "madhubani painting",
+   "intricate patterns",
+   "vibrant colors",
+   "nature-inspired motifs"
+  ]
+ },
+ "MK mosaic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "mosaic style",
+   "fragmented",
+   "assembled",
+   "colorful"
+  ]
+ },
+ "MK patachitra-painting": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "patachitra painting",
+   "bold outlines",
+   "vibrant colors",
+   "intricate detailing"
+  ]
+ },
+ "MK pichwai-painting": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "pichwai painting",
+   "intricate detailing",
+   "vibrant colors",
+   "religious themes"
+  ]
+ },
+ "MK pictorialism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "pictorialism illustration",
+   "soft focus",
+   "atmospheric effects",
+   "artistic interpretation"
+  ]
+ },
+ "MK ron-english-style": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "painting by ron english",
+   "pop-surrealism",
+   "cultural subversion",
+   "iconic mash-ups"
+  ]
+ },
+ "MK samoan-art-inspired": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "samoan art-inspired wooden sculpture",
+   "traditional motifs",
+   "natural elements",
+   "bold colors"
+  ]
+ },
+ "MK shepard-fairey-style": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "painting by shepard fairey",
+   "street art",
+   "political activism",
+   "iconic stencils"
+  ]
+ },
+ "MK tlingit-art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "tlingit art",
+   "formline design",
+   "natural elements",
+   "animal motifs"
+  ]
+ },
+ "MK vintage-airline-poster": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "vintage airline poster",
+   "classic aviation fonts",
+   "pastel colors",
+   "elegant aircraft illustrations"
+  ]
+ },
+ "MK vintage-travel-poster": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "vintage travel poster",
+   "retro fonts",
+   "muted colors",
+   "scenic illustrations"
+  ]
+ },
+ "Macro Photography": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "macro photography",
+   "close-up",
+   "macro 100mm"
+  ]
+ },
+ "Mandola Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "mandola art style",
+   "complex",
+   "circular design",
+   "mandola"
+  ]
+ },
+ "Marker Drawing": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "marker drawing",
+   "bold marker lines",
+   "visibile paper texture"
+  ]
+ },
+ "Medievalism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "medievalism",
+   "inspired by the middle ages",
+   "medieval art",
+   "elaborate patterns and decoration"
+  ]
+ },
+ "Neo-Baroque": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "neo-baroque",
+   "ornate and elaborate",
+   "dynaimc"
+  ]
+ },
+ "Neo-Byzantine": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "neo-byzantine",
+   "grand decorative religious style",
+   "orthodox christian inspired"
+  ]
+ },
+ "Neo-Futurism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "neo-futurism",
+   "high-tech",
+   "curves",
+   "spirals"
+  ]
+ },
+ "Neo-Impressionism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "neo-impressionism",
+   "tiny dabs of color",
+   "pointillism",
+   "painterly"
+  ]
+ },
+ "Neo-Rococo": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "neo-rococo",
+   "curved forms",
+   "naturalistic ornamentation",
+   "elaborate"
+  ]
+ },
+ "Neoclassicism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "neoclassicism",
+   "ancient rome and greece inspired",
+   "idealic",
+   "sober colors"
+  ]
+ },
+ "Op Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "op art",
+   "optical illusion",
+   "abstract",
+   "geometric pattern"
+  ]
+ },
+ "Ornate and Intricate": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "ornate and intricate",
+   "decorative",
+   "elaborate",
+   "ornate"
+  ]
+ },
+ "Pebble Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "a sculpture made of peebles",
+   "pebble art style",
+   "natural materials",
+   "textured surfaces"
+  ]
+ },
+ "Pencil Sketch Drawing": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "pencil sketch drawing",
+   "black and white drawing",
+   "graphite drawing"
+  ]
+ },
+ "Pop Art 2": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "pop art",
+   "vivid colors",
+   "flat color",
+   "strong lines"
+  ]
+ },
+ "Rococo": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "rococo",
+   "flamboyant",
+   "pastel colors",
+   "curved lines"
+  ]
+ },
+ "Simple Vector Art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "simple vector art",
+   "2d flat",
+   "simple shapes",
+   "minimalistic"
+  ]
+ },
+ "Sketchup": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "sketchup",
+   "professional design"
+  ]
+ },
+ "Steampunk 2": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "steampunk",
+   "retrofuturistic science fantasy",
+   "steam-powered tech",
+   "vintage industry"
+  ]
+ },
+ "Sticker Designs": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "vector art stickers",
+   "professional vector design",
+   "sticker designs",
+   "sticker sheet"
+  ]
+ },
+ "Suprematism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "suprematism",
+   "abstract",
+   "limited color palette",
+   "geometric forms"
+  ]
+ },
+ "Surrealism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "surrealism",
+   "expressive",
+   "dramatic",
+   "organic lines and forms"
+  ]
+ },
+ "Terragen": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "terragen",
+   "beautiful massive landscape",
+   "epic scenery"
+  ]
+ },
+ "Tranquil Relaxing Atmosphere": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "tranquil relaxing atmosphere",
+   "calming style",
+   "soothing colors",
+   "peaceful"
+  ]
+ },
+ "Vibrant Rim Light": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "vibrant rim light",
+   "bright rim light",
+   "high contrast",
+   "bold edge light"
+  ]
+ },
+ "Volumetric Lighting": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "volumetric lighting",
+   "light depth",
+   "dramatic atmospheric lighting"
+  ]
+ },
+ "Watercolor 2": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "watercolor style painting",
+   "visible paper texture",
+   "colorwash",
+   "watercolor"
+  ]
+ },
+ "Whimsical and Playful": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "whimsical and playful",
+   "imaginative",
+   "fantastical",
+   "bight colors"
+  ]
+ },
+ "abstract": {
+  "cn": "抽象艺术",
+  "mean": "不强调真实物体，主要靠形状、颜色和结构表达",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "abstract",
+   "opal-like iridescence",
+   "refracted rainbow light",
+   "colorful shimmer",
+   "high contrast"
+  ]
+ },
+ "acrylic_paint_(medium)": {
+  "cn": "丙烯画",
+  "mean": "真实丙烯颜料绘制，颜色厚实、覆盖力强",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "ads-advertising": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "advertising poster style",
+   "professional",
+   "modern",
+   "product-focused"
+  ]
+ },
+ "ads-automotive": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "automotive advertisement style",
+   "sleek",
+   "dynamic",
+   "professional"
+  ]
+ },
+ "ads-corporate": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "corporate branding style",
+   "professional",
+   "clean",
+   "modern"
+  ]
+ },
+ "ads-fashion editorial": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "fashion editorial style",
+   "high fashion",
+   "trendy",
+   "stylish"
+  ]
+ },
+ "ads-food photography": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "food photography style",
+   "appetizing",
+   "professional",
+   "culinary"
+  ]
+ },
+ "ads-gourmet food photography": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "gourmet food photo of",
+   "soft natural lighting",
+   "macro details",
+   "vibrant colors"
+  ]
+ },
+ "ads-luxury": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "luxury product style",
+   "elegant",
+   "sophisticated",
+   "high-end"
+  ]
+ },
+ "ads-real estate": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "real estate photography style",
+   "professional",
+   "inviting",
+   "well-lit"
+  ]
+ },
+ "ads-retail": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "retail packaging style",
+   "vibrant",
+   "enticing",
+   "commercial"
+  ]
+ },
+ "analogous_colors": {
+  "cn": "邻近色配色",
+  "mean": "主要使用色环上彼此接近的颜色，整体很协调",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "anime_coloring": {
+  "cn": "动画式上色",
+  "mean": "像动画赛璐璐上色，色块清楚，阴影层级少而硬",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "animification": {
+  "cn": "动漫化",
+  "mean": "把原本非动漫造型的人物或事物改画成日系动漫风",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ },
+ "art_nouveau": {
+  "cn": "新艺术 / 穆夏风格",
+  "mean": "典型穆夏式装饰画感：流动曲线、花草纹样、平涂和华丽圆形边框",
+  "sources": [
+   "tags",
+   "recipes",
+   "fooocus"
+  ],
+  "words": [
+   "ornate",
+   "decorative",
+   "flowing lines",
+   "art nouveau",
+   "beautiful art",
+   "sleek",
+   "organic forms"
+  ]
+ },
+ "artstyle-abstract": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "abstract style",
+   "non-representational",
+   "colors and shapes",
+   "expression of feelings"
+  ]
+ },
+ "artstyle-abstract expressionism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "abstract expressionist painting",
+   "energetic brushwork",
+   "bold colors",
+   "abstract forms"
+  ]
+ },
+ "artstyle-art deco": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "art deco style",
+   "geometric shapes",
+   "bold colors",
+   "luxurious"
+  ]
+ },
+ "artstyle-art nouveau": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "art nouveau style",
+   "elegant",
+   "decorative",
+   "curvilinear forms"
+  ]
+ },
+ "artstyle-constructivist": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "constructivist style",
+   "geometric shapes",
+   "bold colors",
+   "dynamic composition"
+  ]
+ },
+ "artstyle-cubist": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cubist artwork",
+   "geometric shapes",
+   "abstract",
+   "innovative"
+  ]
+ },
+ "artstyle-expressionist": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "expressionist",
+   "raw",
+   "emotional",
+   "dynamic"
+  ]
+ },
+ "artstyle-graffiti": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "graffiti style",
+   "street art",
+   "vibrant",
+   "urban"
+  ]
+ },
+ "artstyle-hyperrealism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "hyperrealistic art",
+   "extremely high-resolution details",
+   "photographic",
+   "realism pushed to extreme"
+  ]
+ },
+ "artstyle-impressionist": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "impressionist painting",
+   "loose brushwork",
+   "vibrant color",
+   "light and shadow play"
+  ]
+ },
+ "artstyle-pointillism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "pointillism style",
+   "composed entirely of small",
+   "distinct dots of color",
+   "vibrant"
+  ]
+ },
+ "artstyle-pop art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "pop art style",
+   "bright colors",
+   "bold outlines",
+   "popular culture themes"
+  ]
+ },
+ "artstyle-psychedelic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "psychedelic style",
+   "vibrant colors",
+   "swirling patterns",
+   "abstract forms"
+  ]
+ },
+ "artstyle-renaissance": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "renaissance style",
+   "realistic",
+   "perspective",
+   "light and shadow"
+  ]
+ },
+ "artstyle-steampunk": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "steampunk style",
+   "antique",
+   "mechanical",
+   "brass and copper tones"
+  ]
+ },
+ "artstyle-surrealist": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "surrealist art",
+   "dreamlike",
+   "mysterious",
+   "provocative"
+  ]
+ },
+ "artstyle-typography": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "typographic art",
+   "stylized",
+   "intricate",
+   "artistic"
+  ]
+ },
+ "artstyle-watercolor": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "watercolor painting",
+   "vibrant",
+   "beautiful",
+   "painterly"
+  ]
+ },
+ "backlighting": {
+  "cn": "逆光",
+  "mean": "光从主体背后照来，边缘发亮，正面通常更暗",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "ballpoint_pen_(medium)": {
+  "cn": "圆珠笔画",
+  "mean": "用圆珠笔绘制，常见细密线条和密集排线",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "ben-day_dots": {
+  "cn": "本戴点",
+  "mean": "用明显、规则的大网点形成复古印刷和漫画感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "halftone",
+   "screentone"
+  ]
+ },
+ "black_outline": {
+  "cn": "黑色描边",
+  "mean": "人物或物体外圈用黑色线条描边",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "lineart",
+   "rough lines"
+  ]
+ },
+ "blending": {
+  "cn": "柔和混色",
+  "mean": "前景与背景相融，颜色和明暗之间被平滑揉开，过渡很柔",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "bloom": {
+  "cn": "泛光",
+  "mean": "高亮区域向周围溢出柔光，形成发亮的光晕",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "bokeh": {
+  "cn": "散景光斑",
+  "mean": "背景或失焦区域出现圆形、柔软的虚化光斑",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "brush_stroke": {
+  "cn": "明显笔刷痕",
+  "mean": "画面保留看得出的刷痕或笔触，不刻意抹平",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "lineart",
+   "rough lines"
+  ]
+ },
+ "calligraphy_brush_(medium)": {
+  "cn": "毛笔画",
+  "mean": "用毛笔类工具绘制，线条有明显提按和粗细变化",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "canvas_texture": {
+  "cn": "画布纹理",
+  "mean": "画面能明显看到油画布一类的网格或织物底纹",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "cartoonized": {
+  "cn": "卡通化",
+  "mean": "把原本非卡通形象改成西式卡通式造型",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines",
+   "gouache texture",
+   "flat opaque paint",
+   "visible brush strokes"
+  ]
+ },
+ "caustics": {
+  "cn": "焦散光纹",
+  "mean": "水面或玻璃折射后形成跳动、弯曲的亮纹",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "cel_rendering": {
+  "cn": "赛璐璐式3D渲染",
+  "mean": "3D画面做成二维动画般的硬阴影和描边效果",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "digital painting",
+   "clean lines"
+  ]
+ },
+ "chiaroscuro": {
+  "cn": "明暗对照法",
+  "mean": "用很强的亮暗对比塑造体积和戏剧性光影",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "soft shading",
+   "detailed rendering"
+  ]
+ },
+ "chibi": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "recipes"
+  ],
+  "words": [
+   "chibi",
+   "super deformed",
+   "big head small body",
+   "2 head tall",
+   "simple rounded shapes"
+  ]
+ },
+ "chromatic_aberration": {
+  "cn": "色差效果",
+  "mean": "轮廓边缘出现红绿蓝分离，像镜头像差或数字故障",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "cinematic-diva": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "a cinematic photograph of",
+   "beautiful lighting",
+   "great composition"
+  ]
+ },
+ "collage": {
+  "cn": "拼贴画 / 拼贴风格",
+  "mean": "把照片、纸片、插画或不同图像素材切开后重新拼成一张画",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "decorative",
+   "ornate"
+  ]
+ },
+ "color_ink_(medium)": {
+  "cn": "彩色墨水画",
+  "mean": "用彩色墨水绘制，颜色通透并带明显墨水质感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "color_trace": {
+  "cn": "彩线贴色",
+  "mean": "线稿颜色跟随附近填色变化，而不是统一黑线",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "colored_lineart": {
+  "cn": "彩色线稿",
+  "mean": "线稿不是纯黑色，而是用彩色线条勾勒",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "lineart",
+   "rough lines"
+  ]
+ },
+ "colored_pencil_(medium)": {
+  "cn": "彩铅画",
+  "mean": "用彩色铅笔绘制，能看到细密的铅笔线和叠色",
+  "sources": [
+   "tags",
+   "recipes",
+   "fooocus"
+  ],
+  "words": [
+   "traditional media",
+   "hatching",
+   "grainy texture",
+   "colored pencil art",
+   "colored pencil strokes",
+   "light color",
+   "visible paper texture"
+  ]
+ },
+ "colorful": {
+  "cn": "多彩",
+  "mean": "画面同时使用很多明显不同的颜色",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "vivid rim light",
+   "multicolor hair highlights",
+   "rainbow reflections on skin",
+   "saturated lighting"
+  ]
+ },
+ "complementary_colors": {
+  "cn": "互补色配色",
+  "mean": "主要用色环上相对的两组颜色制造强反差",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "cool_colors": {
+  "cn": "冷色调",
+  "mean": "整体以蓝、青、紫等冷色为主",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "crayon_(medium)": {
+  "cn": "蜡笔画",
+  "mean": "用蜡笔绘制，线条粗糙、有颗粒和明显的蜡质涂抹感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "childlike drawing",
+   "wobbly lines"
+  ]
+ },
+ "crosshatching": {
+  "cn": "交叉排线",
+  "mean": "用多组交叉线条叠出更深的阴影",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "lineart",
+   "rough lines"
+  ]
+ },
+ "cubism": {
+  "cn": "立体主义",
+  "mean": "把人物和物体拆成几何块面，从多个角度同时重组画面",
+  "sources": [
+   "tags",
+   "recipes",
+   "fooocus"
+  ],
+  "words": [
+   "decorative",
+   "stylized",
+   "cubism art",
+   "flat geometric forms"
+  ]
+ },
+ "dark": {
+  "cn": "暗色调",
+  "mean": "整体明度很低，画面偏暗",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "depth_of_field": {
+  "cn": "景深",
+  "mean": "主体清晰，而前景或背景明显虚化，像相机大光圈效果",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "diffraction_spikes": {
+  "cn": "星芒",
+  "mean": "点光源向外拉出十字或放射状尖刺，像镜头拍灯光",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "dithering": {
+  "cn": "抖动网点",
+  "mean": "用像素点或交错点阵模拟中间色和渐变",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "halftone",
+   "screentone"
+  ]
+ },
+ "double_exposure": {
+  "cn": "双重曝光",
+  "mean": "把两层影像半透明叠在一起，常让人物轮廓里出现另一幅场景",
+  "sources": [
+   "tags",
+   "recipes",
+   "fooocus"
+  ],
+  "words": [
+   "texture",
+   "grain",
+   "double exposure style",
+   "double image ghost effect",
+   "image combination"
+  ]
+ },
+ "drop_shadow": {
+  "cn": "投影 / 下落阴影",
+  "mean": "主体后方有一块偏移的平面阴影，常见于贴纸、海报和图形设计",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "emphasis_lines": {
+  "cn": "强调线",
+  "mean": "用放射线或集中线条把视觉注意力拉到主体",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "halftone",
+   "screentone"
+  ]
+ },
+ "fake_photograph": {
+  "cn": "仿照片",
+  "mean": "明明是绘图，却故意做成像随手拍摄的照片",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "soft shading",
+   "detailed rendering"
+  ]
+ },
+ "faux_3d": {
+  "cn": "伪3D",
+  "mean": "本质是二维画面，但故意做出立体模型或3D渲染般的观感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "smooth 3d shading",
+   "rounded volumes",
+   "rim light",
+   "ambient occlusion",
+   "depth shading"
+  ]
+ },
+ "faux_retro_artstyle": {
+  "cn": "现代仿复古",
+  "mean": "新作品故意画成旧年代动画或漫画的样子",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ },
+ "faux_traditional_media": {
+  "cn": "数码仿传统媒材",
+  "mean": "数码画，但故意做成纸上手绘、颜料或铅笔的感觉",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "film_grain": {
+  "cn": "胶片颗粒",
+  "mean": "画面覆盖明显颗粒，像老胶片或高感光照片",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "fine_art_parody": {
+  "cn": "名画仿作",
+  "mean": "模仿或改编经典美术作品的画面、构图或表现方式",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ },
+ "flat_color": {
+  "cn": "平涂",
+  "mean": "大面积用均匀纯色铺色，几乎没有复杂明暗",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "cel shading",
+   "simple shading",
+   "bold outlines"
+  ]
+ },
+ "frutiger_metro": {
+  "cn": "Frutiger Metro",
+  "mean": "用扁平矢量形状、亮色和城市科技图形做千禧复古设计",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ },
+ "futuristic-biomechanical": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "biomechanical style",
+   "blend of organic and mechanical elements",
+   "futuristic",
+   "cybernetic"
+  ]
+ },
+ "futuristic-biomechanical cyberpunk": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "biomechanical cyberpunk",
+   "cybernetics",
+   "human-machine fusion",
+   "dystopian"
+  ]
+ },
+ "futuristic-cybernetic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cybernetic style",
+   "futuristic",
+   "technological",
+   "cybernetic enhancements"
+  ]
+ },
+ "futuristic-cybernetic robot": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cybernetic robot",
+   "android",
+   "machine",
+   "metal"
+  ]
+ },
+ "futuristic-cyberpunk cityscape": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cyberpunk cityscape",
+   "neon lights",
+   "dark alleys",
+   "skyscrapers"
+  ]
+ },
+ "futuristic-futuristic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "futuristic style",
+   "sleek",
+   "modern",
+   "ultramodern"
+  ]
+ },
+ "futuristic-retro cyberpunk": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "retro cyberpunk",
+   "80's inspired",
+   "synthwave",
+   "neon"
+  ]
+ },
+ "futuristic-retro futurism": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "retro-futuristic",
+   "vintage sci-fi",
+   "50s and 60s style",
+   "atomic age"
+  ]
+ },
+ "futuristic-sci-fi": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "sci-fi style",
+   "futuristic",
+   "technological",
+   "alien worlds"
+  ]
+ },
+ "futuristic-vaporwave": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "vaporwave style",
+   "retro aesthetic",
+   "cyberpunk",
+   "vibrant"
+  ]
+ },
+ "game-bubble bobble": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "bubble bobble style",
+   "8-bit",
+   "cute",
+   "pixelated"
+  ]
+ },
+ "game-cyberpunk game": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cyberpunk game style",
+   "neon",
+   "dystopian",
+   "futuristic"
+  ]
+ },
+ "game-fighting game": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "fighting game style",
+   "dynamic",
+   "vibrant",
+   "action-packed"
+  ]
+ },
+ "game-gta": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "gta-style artwork",
+   "satirical",
+   "exaggerated",
+   "pop art style"
+  ]
+ },
+ "game-mario": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "super mario style",
+   "vibrant",
+   "cute",
+   "cartoony"
+  ]
+ },
+ "game-minecraft": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "minecraft style",
+   "blocky",
+   "pixelated",
+   "vibrant colors"
+  ]
+ },
+ "game-pokemon": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "pokémon style",
+   "vibrant",
+   "cute",
+   "anime"
+  ]
+ },
+ "game-retro arcade": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "retro arcade style",
+   "8-bit",
+   "pixelated",
+   "vibrant"
+  ]
+ },
+ "game-retro game": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "retro game art",
+   "16-bit",
+   "vibrant colors",
+   "pixelated"
+  ]
+ },
+ "game-rpg fantasy game": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "role-playing game (rpg) style fantasy",
+   "vibrant",
+   "immersive",
+   "reminiscent of high fantasy rpg games"
+  ]
+ },
+ "game-strategy game": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "strategy game style",
+   "overhead view",
+   "detailed map",
+   "units"
+  ]
+ },
+ "game-streetfighter": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "street fighter style",
+   "vibrant",
+   "dynamic",
+   "arcade"
+  ]
+ },
+ "game-zelda": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "legend of zelda style",
+   "vibrant",
+   "fantasy",
+   "epic"
+  ]
+ },
+ "glitch_art": {
+  "cn": "故障艺术",
+  "mean": "故意加入数字错位、破图、扫描错误等故障视觉",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "hue shift",
+   "RGB channel split",
+   "chromatic aberration",
+   "scanlines",
+   "screen glitch artifacts"
+  ]
+ },
+ "gouache_(medium)": {
+  "cn": "水粉画",
+  "mean": "用水粉颜料绘制，颜色比水彩更厚、更不透明，常有平整色块",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "gouache (medium)",
+   "opaque pigment",
+   "pigment granulation",
+   "visible brush strokes",
+   "uneven brush edges",
+   "wet-on-wet blending at edges",
+   "dry brush streaks",
+   "paper grain showing through",
+   "layered color patches",
+   "chalky muted color",
+   "soft irregular edges",
+   "painterly rendering",
+   "traditional media",
+   "matte finish",
+   "flat color"
+  ]
+ },
+ "graphite_(medium)": {
+  "cn": "石墨铅笔画",
+  "mean": "用石墨铅笔画，整体偏灰黑，能看到铅笔纹理",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "greyscale": {
+  "cn": "灰度",
+  "mean": "画面只有黑、白、灰，没有彩色",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "monochrome"
+  ]
+ },
+ "halftone": {
+  "cn": "半色调网点",
+  "mean": "用规则小点或网纹模拟灰阶和印刷阴影",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "screentone",
+   "dot pattern",
+   "monochrome"
+  ]
+ },
+ "hatching_(texture)": {
+  "cn": "排线阴影",
+  "mean": "用一组组平行短线来做阴影或材质",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "lineart",
+   "rough lines"
+  ]
+ },
+ "heisei_retro": {
+  "cn": "平成复古",
+  "mean": "模仿日本平成时期流行插画、广告和数码视觉的怀旧感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ },
+ "high_contrast": {
+  "cn": "高对比",
+  "mean": "亮部和暗部差距很大，黑白或色彩反差强",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "honkai:star_rail,official_art,game_cg": {
+  "cn": "星穹铁道画风",
+  "mean": "第一个tag为星铁的名字，更换为其他ip的tag可以模仿其他游戏的画风",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized"
+  ]
+ },
+ "hue_shifting": {
+  "cn": "色相偏移上色",
+  "mean": "明暗变化时颜色也跟着换色相，不只是简单变亮变暗",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "impasto": {
+  "cn": "厚涂颜料",
+  "mean": "颜料堆得很厚，能明显看到立体笔触或刮刀痕迹；做梵高感时很实用",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "impasto",
+   "thick paint ridges",
+   "palette knife scrapes",
+   "visible brush strokes",
+   "canvas weave showing",
+   "layered thick paint",
+   "textured highlights",
+   "rich color layering",
+   "thick brushstrokes",
+   "texture",
+   "rich colors"
+  ]
+ },
+ "impressionism": {
+  "cn": "印象派",
+  "mean": "强调光色和松散笔触，不追求细节轮廓完全清楚",
+  "sources": [
+   "tags",
+   "recipes",
+   "fooocus"
+  ],
+  "words": [
+   "decorative",
+   "stylized",
+   "impressionism",
+   "painterly",
+   "small brushstrokes",
+   "visible brushstrokes"
+  ]
+ },
+ "ink_(medium)": {
+  "cn": "墨水画",
+  "mean": "主要用墨水在纸上绘制，黑白或墨色表现明显",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "lineart",
+   "high contrast"
+  ]
+ },
+ "ink_wash_painting": {
+  "cn": "水墨画 / 国画 / 中国画 / 国画风 / 传统国画 / 水墨画 / 中国水墨国画 / 水墨国画",
+  "mean": "用浓淡墨色、留白和水分变化来表现画面",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "jaggy_lines": {
+  "cn": "锯齿线条",
+  "mean": "线条故意呈现不平滑、锯齿或像素化的边缘",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "lineart",
+   "rough lines"
+  ]
+ },
+ "lens_flare": {
+  "cn": "镜头眩光",
+  "mean": "强光进入镜头后出现光斑、光环或横向耀光",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "light_rays": {
+  "cn": "光束",
+  "mean": "能直接看见一束束穿透空气的光线或放射光柱",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "ligne_claire": {
+  "cn": "清线风格",
+  "mean": "线条粗细均匀、清晰干净，色块平整，细节易读",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "decorative",
+   "stylized"
+  ]
+ },
+ "limited_palette": {
+  "cn": "限定色板",
+  "mean": "整张图只用少量几种颜色，配色数量被刻意限制",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "linear_hatching": {
+  "cn": "直线排线",
+  "mean": "主要用规则直线排线表现明暗",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "lineart",
+   "rough lines"
+  ]
+ },
+ "lineart": {
+  "cn": "线稿 / 工笔 / 工笔画 / 白描 / 线描",
+  "mean": "以清晰线条为主体，基本没有完整上色",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "monochrome",
+   "clear lines"
+  ]
+ },
+ "low_poly": {
+  "cn": "低多边形",
+  "mean": "用少量多边形和明显几何面组成3D造型",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "digital painting",
+   "clean lines"
+  ]
+ },
+ "marker_(medium)": {
+  "cn": "马克笔画",
+  "mean": "用马克笔上色，色块直接，笔触和叠色很明显",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "masking_tape_(medium)": {
+  "cn": "胶带画",
+  "mean": "用彩色胶带或和纸胶带拼贴出图像",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "millipen_(medium)": {
+  "cn": "针管笔画",
+  "mean": "用细号针管笔绘制，线条细、均匀、干净",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "minimalism": {
+  "cn": "极简主义",
+  "mean": "元素很少，画面留白多，造型和颜色都尽量简化",
+  "sources": [
+   "tags",
+   "recipes",
+   "fooocus"
+  ],
+  "words": [
+   "decorative",
+   "stylized",
+   "minimalism",
+   "abstract",
+   "simple geometic shapes",
+   "hard edges"
+  ]
+ },
+ "misc-architectural": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "architectural style",
+   "clean lines",
+   "geometric shapes",
+   "minimalist"
+  ]
+ },
+ "misc-disco": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "disco-themed",
+   "vibrant",
+   "groovy",
+   "retro 70s style"
+  ]
+ },
+ "misc-dreamscape": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "dreamscape",
+   "surreal",
+   "ethereal",
+   "dreamy"
+  ]
+ },
+ "misc-dystopian": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "dystopian style",
+   "bleak",
+   "post-apocalyptic",
+   "somber"
+  ]
+ },
+ "misc-fairy tale": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "fairy tale",
+   "magical",
+   "fantastical",
+   "enchanting"
+  ]
+ },
+ "misc-gothic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "gothic style",
+   "dark",
+   "mysterious",
+   "haunting"
+  ]
+ },
+ "misc-grunge": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "grunge style",
+   "textured",
+   "distressed",
+   "vintage"
+  ]
+ },
+ "misc-horror": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "horror-themed",
+   "eerie",
+   "unsettling",
+   "dark"
+  ]
+ },
+ "misc-kawaii": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "kawaii style",
+   "cute",
+   "adorable",
+   "brightly colored"
+  ]
+ },
+ "misc-lovecraftian": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "lovecraftian horror",
+   "eldritch",
+   "cosmic horror",
+   "unknown"
+  ]
+ },
+ "misc-macabre": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "macabre style",
+   "dark",
+   "gothic",
+   "grim"
+  ]
+ },
+ "misc-manga": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "manga style",
+   "vibrant",
+   "high-energy",
+   "iconic"
+  ]
+ },
+ "misc-metropolis": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "metropolis-themed",
+   "urban",
+   "cityscape",
+   "skyscrapers"
+  ]
+ },
+ "misc-minimalist": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "minimalist style",
+   "simple",
+   "clean",
+   "uncluttered"
+  ]
+ },
+ "misc-monochrome": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "monochrome",
+   "black and white",
+   "contrast",
+   "tone"
+  ]
+ },
+ "misc-nautical": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "nautical-themed",
+   "sea",
+   "ocean",
+   "ships"
+  ]
+ },
+ "misc-space": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "space-themed",
+   "cosmic",
+   "celestial",
+   "stars"
+  ]
+ },
+ "misc-stained glass": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "stained glass style",
+   "vibrant",
+   "beautiful",
+   "translucent"
+  ]
+ },
+ "misc-techwear fashion": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "techwear fashion",
+   "futuristic",
+   "cyberpunk",
+   "urban"
+  ]
+ },
+ "misc-tribal": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "tribal style",
+   "indigenous",
+   "ethnic",
+   "traditional patterns"
+  ]
+ },
+ "misc-zentangle": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "zentangle",
+   "intricate",
+   "abstract",
+   "monochrome"
+  ]
+ },
+ "mixed_media": {
+  "cn": "混合媒材",
+  "mean": "传统手绘、数码、照片或3D等不同媒介明显混着使用",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "monochrome": {
+  "cn": "单色画面",
+  "mean": "整张图主要只使用一种色相及其深浅变化",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "greyscale",
+   "monochrome"
+  ]
+ },
+ "mosaic_art": {
+  "cn": "马赛克艺术",
+  "mean": "用很多小块色片、石块或方片拼成完整图像；不是打码马赛克",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "mosaic artwork",
+   "irregular tesserae",
+   "curved grout lines",
+   "stained glass"
+  ]
+ },
+ "motion_blur": {
+  "cn": "动态模糊",
+  "mean": "移动方向上出现拖影和模糊，强化速度感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "motion_lines": {
+  "cn": "运动线",
+  "mean": "用方向线表现物体或角色正在移动",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "halftone",
+   "screentone"
+  ]
+ },
+ "mre-ancient-illustration": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "sublime ancient illustration of",
+   "predating human civilization",
+   "crude and simple",
+   "but also surprisingly beautiful artwork"
+  ]
+ },
+ "mre-anime": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "anime artwork illustrating",
+   "created by japanese anime studio",
+   "highly emotional",
+   "high resolution"
+  ]
+ },
+ "mre-artistic-vision": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "powerful artistic vision of",
+   "high resolution"
+  ]
+ },
+ "mre-bad-dream": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "true horror",
+   "bone-chilling vision",
+   "mad world that shouldn't exist",
+   "high resolution"
+  ]
+ },
+ "mre-brave-art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "brave",
+   "shocking",
+   "and brutally true art showing",
+   "truth found in chaos"
+  ]
+ },
+ "mre-cinematic-dynamic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "epic cinematic shot of dynamic in motion",
+   "main subject of high budget action movie",
+   "raw photo",
+   "motion blur"
+  ]
+ },
+ "mre-comic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "fabulous artwork",
+   "high resolution"
+  ]
+ },
+ "mre-dark-cyberpunk": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "ruled by ruthless criminal corporations",
+   "high resolution"
+  ]
+ },
+ "mre-dark-dream": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "dark and unsettling dream showing",
+   "high resolution",
+   "created by genius but depressed mad artist",
+   "grim beauty"
+  ]
+ },
+ "mre-dynamic-illustration": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "insanely dynamic illustration of",
+   "high resolution",
+   "crazy artstyle",
+   "careless brushstrokes"
+  ]
+ },
+ "mre-elemental-art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "avatar of elements",
+   "magical surrealism",
+   "wizardry",
+   "high resolution"
+  ]
+ },
+ "mre-gloomy-art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "forming",
+   "masterful usage of lighting",
+   "shadows and chiaroscuro",
+   "made by black-hearted artist"
+  ]
+ },
+ "mre-heroic-fantasy": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "heroic fantasy painting of",
+   "in the dangerous fantasy world",
+   "airbrush over oil on canvas",
+   "high resolution"
+  ]
+ },
+ "mre-lyrical-geometry": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "oil on metal",
+   "high resolution"
+  ]
+ },
+ "mre-manga": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "manga artwork presenting",
+   "created by japanese manga artist",
+   "highly emotional",
+   "high resolution"
+  ]
+ },
+ "mre-space-art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "symbol of the interstellar singularity",
+   "high resolution"
+  ]
+ },
+ "mre-spontaneous-picture": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "spontaneous picture of",
+   "taken by talented amateur",
+   "high resolution",
+   "magical moment"
+  ]
+ },
+ "mre-sumi-e-detailed": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "highly detailed black sumi-e painting of",
+   "in-depth study of perfection",
+   "created by a master",
+   "high resolution"
+  ]
+ },
+ "mre-sumi-e-symbolic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "master level raw art",
+   "high resolution"
+  ]
+ },
+ "mre-surreal-painting": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "harmonious madness",
+   "synergy with chance",
+   "unique artstyle",
+   "mindbending art"
+  ]
+ },
+ "mre-undead-art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "tribute to the death and decay",
+   "miserable art of the damned",
+   "wretched and decaying world",
+   "high resolution"
+  ]
+ },
+ "mre-underground": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "uncanny caliginous vision of",
+   "created by remarkable underground artist",
+   "high resolution",
+   "raw and brutal art"
+  ]
+ },
+ "multiple_monochrome": {
+  "cn": "多组单色块",
+  "mean": "不同区域各自使用不同的单色系，而不是全图同一色",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "muted_colors": {
+  "cn": "低饱和色",
+  "mean": "颜色被压灰，整体不鲜艳",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "muted base colors",
+   "high brightness",
+   "colorful rim light",
+   "rainbow highlights on hair and skin",
+   "iridescent sheen"
+  ]
+ },
+ "neon_palette": {
+  "cn": "霓虹配色",
+  "mean": "使用强烈的荧光、霓虹感高饱和颜色",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "nib_pen_(medium)": {
+  "cn": "蘸水笔画",
+  "mean": "用笔尖蘸墨绘制，线条粗细会随力度变化",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "nihonga": {
+  "cn": "日本画",
+  "mean": "模仿或采用近现代日本传统绘画的材料和审美",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "decorative",
+   "stylized"
+  ]
+ },
+ "no_lineart": {
+  "cn": "无线稿",
+  "mean": "轮廓主要靠色块和明暗区分，看不到明显勾线",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "lineart",
+   "rough lines"
+  ]
+ },
+ "notice_lines": {
+  "cn": "注意线",
+  "mean": "用短小强调线提示某个细节突然被注意到",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "halftone",
+   "screentone"
+  ]
+ },
+ "oekaki": {
+  "cn": "网页涂鸦风",
+  "mean": "带早期网页绘图板常见的简单笔刷、低分辨率手绘感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "digital painting",
+   "clean lines"
+  ]
+ },
+ "oil_painting_(medium)": {
+  "cn": "油画",
+  "mean": "真实油彩绘制，常见厚重颜料、笔触和画布感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "impasto",
+   "thick brushstrokes"
+  ]
+ },
+ "outline": {
+  "cn": "外轮廓描边",
+  "mean": "人物或物体外侧有一圈明显的描边",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "lineart",
+   "rough lines"
+  ]
+ },
+ "overexposure": {
+  "cn": "过曝",
+  "mean": "高光亮到接近纯白，部分细节被强光吃掉",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "paint_splatter": {
+  "cn": "颜料飞溅",
+  "mean": "画面带随机的泼墨、甩漆或颜料点",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "painterly": {
+  "cn": "绘画感渲染",
+  "mean": "不追求干净赛璐璐边界，更多靠笔触和色块塑造体积",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "soft shading",
+   "detailed rendering"
+  ]
+ },
+ "painting_(medium)": {
+  "cn": "绘画媒材",
+  "mean": "以颜料绘画方式完成的实体画作，泛指传统绘画",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "pale_colors": {
+  "cn": "浅淡色",
+  "mean": "颜色很浅、明度高，整体轻柔发白",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "paper_texture": {
+  "cn": "纸张纹理",
+  "mean": "画面能明显看到纸纤维、纸面颗粒或纸张底纹",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "papercraft-collage": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "collage style",
+   "mixed media",
+   "layered",
+   "textural"
+  ]
+ },
+ "papercraft-flat papercut": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "flat papercut style",
+   "silhouette",
+   "clean cuts",
+   "paper"
+  ]
+ },
+ "papercraft-kirigami": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "kirigami representation of",
+   "paper folding",
+   "paper cutting",
+   "japanese"
+  ]
+ },
+ "papercraft-paper mache": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "paper mache representation of",
+   "sculptural",
+   "textured",
+   "handmade"
+  ]
+ },
+ "papercraft-paper quilling": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "paper quilling art of",
+   "intricate",
+   "delicate",
+   "curling"
+  ]
+ },
+ "papercraft-papercut collage": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "papercut collage of",
+   "mixed media",
+   "textured paper",
+   "overlapping"
+  ]
+ },
+ "papercraft-papercut shadow box": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "3d papercut shadow box of",
+   "layered",
+   "dimensional",
+   "depth"
+  ]
+ },
+ "papercraft-stacked papercut": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "stacked papercut art of",
+   "layered",
+   "dimensional",
+   "depth"
+  ]
+ },
+ "papercraft-thick layered papercut": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "thick layered papercut art of",
+   "deep 3d",
+   "volumetric",
+   "dimensional"
+  ]
+ },
+ "papercraft_(medium)": {
+  "cn": "纸艺",
+  "mean": "主体由剪纸、折纸、纸雕等纸材制作而成",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "partially_colored": {
+  "cn": "局部上色",
+  "mean": "大部分画面无彩色，只给少数区域上色",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "pastel_(medium)": {
+  "cn": "粉彩画",
+  "mean": "用粉彩棒绘制，颜色柔和，表面有粉末和擦涂感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "pastel_colors": {
+  "cn": "粉彩色",
+  "mean": "使用柔和、偏浅、低冲击的粉彩配色",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "pc-98_(style)": {
+  "cn": "PC-98风格",
+  "mean": "模仿PC-98时代游戏的低色数、像素与复古CG观感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "digital painting",
+   "clean lines"
+  ]
+ },
+ "pen_(medium)": {
+  "cn": "笔墨绘画",
+  "mean": "用实体笔蘸墨或类似工具绘制，线条感明显",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "photo-alien": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "alien-themed",
+   "extraterrestrial",
+   "cosmic",
+   "otherworldly"
+  ]
+ },
+ "photo-film noir": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "film noir style",
+   "monochrome",
+   "high contrast",
+   "dramatic shadows"
+  ]
+ },
+ "photo-glamour": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "glamorous photo",
+   "high fashion",
+   "luxurious",
+   "extravagant"
+  ]
+ },
+ "photo-hdr": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "hdr photo of",
+   "high dynamic range",
+   "vivid",
+   "rich details"
+  ]
+ },
+ "photo-iphone photographic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "iphone photo",
+   "large depth of field",
+   "deep depth of field"
+  ]
+ },
+ "photo-long exposure": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "long exposure photo of",
+   "blurred motion",
+   "streaks of light",
+   "surreal"
+  ]
+ },
+ "photo-neon noir": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "neon noir",
+   "cyberpunk",
+   "dark",
+   "rainy streets"
+  ]
+ },
+ "photo-silhouette": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "silhouette style",
+   "high contrast",
+   "minimalistic",
+   "black and white"
+  ]
+ },
+ "photo-tilt-shift": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "tilt-shift photo of",
+   "selective focus",
+   "miniature effect",
+   "blurred background"
+  ]
+ },
+ "pixel_art": {
+  "cn": "像素画",
+  "mean": "用可见的方形像素块构成图像",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "large 8x8 pixel blocks",
+   "low resolution 64x96",
+   "visible pixel grid",
+   "16 color palette"
+  ]
+ },
+ "psychedelic": {
+  "cn": "迷幻风格",
+  "mean": "颜色、形状和图案强烈扭曲，带眩晕或幻觉感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "decorative",
+   "stylized"
+  ]
+ },
+ "realistic": {
+  "cn": "写实风格",
+  "mean": "人体、材质、光影和比例整体更接近现实",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "soft shading",
+   "detailed rendering"
+  ]
+ },
+ "retro_artstyle": {
+  "cn": "复古画风",
+  "mean": "整体画法明显像过去年代的动画、漫画或插画",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "1990s (style)",
+   "grainy",
+   "muted colors"
+  ]
+ },
+ "rough_brushstrokes": {
+  "cn": "狂野派 / 狂放 / 泼墨挥洒 / wild brushwork",
+  "mean": "笔触粗放、有力、不修饰",
+  "sources": [
+   "tags"
+  ],
+  "words": []
+ },
+ "sai-3d-model": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "professional 3d model",
+   "octane render",
+   "volumetric",
+   "dramatic lighting"
+  ]
+ },
+ "sai-analog film": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "analog film photo",
+   "faded film",
+   "desaturated",
+   "35mm photo"
+  ]
+ },
+ "sai-anime": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "anime artwork",
+   "anime style",
+   "key visual",
+   "vibrant"
+  ]
+ },
+ "sai-cinematic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cinematic film still",
+   "shallow depth of field",
+   "vignette",
+   "high budget"
+  ]
+ },
+ "sai-comic book": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "comic",
+   "graphic illustration",
+   "comic art",
+   "graphic novel art"
+  ]
+ },
+ "sai-craft clay": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "play-doh style",
+   "sculpture",
+   "clay art",
+   "centered composition"
+  ]
+ },
+ "sai-digital art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "concept art",
+   "digital artwork",
+   "illustrative",
+   "painterly"
+  ]
+ },
+ "sai-enhance": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "breathtaking",
+   "award-winning",
+   "professional"
+  ]
+ },
+ "sai-fantasy art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "ethereal fantasy concept art of",
+   "magnificent",
+   "celestial",
+   "ethereal"
+  ]
+ },
+ "sai-isometric": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "isometric style",
+   "vibrant",
+   "beautiful",
+   "crisp"
+  ]
+ },
+ "sai-line art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "line art drawing",
+   "professional",
+   "sleek",
+   "modern"
+  ]
+ },
+ "sai-lowpoly": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "low-poly style",
+   "low-poly game art",
+   "polygon mesh",
+   "jagged"
+  ]
+ },
+ "sai-neonpunk": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "neonpunk style",
+   "cyberpunk",
+   "vaporwave",
+   "neon"
+  ]
+ },
+ "sai-origami": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "origami style",
+   "paper art",
+   "pleated paper",
+   "folded"
+  ]
+ },
+ "sai-photographic": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "cinematic photo",
+   "35mm photograph",
+   "film",
+   "bokeh"
+  ]
+ },
+ "sai-pixel art": {
+  "cn": "",
+  "mean": "",
+  "sources": [
+   "fooocus"
+  ],
+  "words": [
+   "pixel-art",
+   "low-res",
+   "blocky",
+   "pixel art style"
+  ]
+ },
+ "saturated": {
+  "cn": "高饱和",
+  "mean": "颜色非常鲜艳、浓烈",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "scanlines": {
+  "cn": "扫描线",
+  "mean": "画面出现CRT或旧显示器那样的横向扫描线",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "screentones": {
+  "cn": "漫画网点",
+  "mean": "使用漫画常见网点、纹理纸来表现灰度和阴影",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "halftone",
+   "screentone"
+  ]
+ },
+ "selective_coloring": {
+  "cn": "主体不上色 / 局部上色 / 选择性上色 / selective coloring",
+  "mean": "只给局部上色，其余留黑白或单色",
+  "sources": [
+   "tags"
+  ],
+  "words": []
+ },
+ "sepia": {
+  "cn": "棕褐色调",
+  "mean": "画面以棕褐色为主，像旧照片或老纸张",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "shout_lines": {
+  "cn": "喊叫强调线",
+  "mean": "用强烈放射线配合喊叫或激烈情绪",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "halftone",
+   "screentone"
+  ]
+ },
+ "silhouette": {
+  "cn": "剪影",
+  "mean": "主体主要表现为整块深色或纯色轮廓，内部细节很少",
+  "sources": [
+   "tags",
+   "recipes",
+   "fooocus"
+  ],
+  "words": [
+   "texture",
+   "grain",
+   "silhouette art",
+   "high contrast",
+   "well defined"
+  ]
+ },
+ "sketch": {
+  "cn": "素描/草图",
+  "mean": "像起稿一样，结构线、试探线和粗糙笔触比较明显",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "graphite (medium)",
+   "pencil shading",
+   "cross-hatching",
+   "paper texture"
+  ]
+ },
+ "speed_lines": {
+  "cn": "速度线",
+  "mean": "用密集放射或平行线强化高速运动感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "halftone",
+   "screentone"
+  ]
+ },
+ "spot_color": {
+  "cn": "重点色",
+  "mean": "整体接近黑白，只用一两种颜色突出重点",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "sprite_art": {
+  "cn": "精灵图",
+  "mean": "像游戏角色素材一样的小型像素角色或对象图",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "digital painting",
+   "clean lines"
+  ]
+ },
+ "stained_glass": {
+  "cn": "彩窗玻璃",
+  "mean": "整幅像教堂彩绘玻璃窗：彩色玻璃片+深色铅条分隔，透光、平涂、宗教壁画感",
+  "sources": [
+   "tags"
+  ],
+  "words": []
+ },
+ "style_parody": {
+  "cn": "画风模仿",
+  "mean": "故意模仿另一位作者、作品或特定画风的视觉特征",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ },
+ "sumi-e": {
+  "cn": "墨绘 / 水墨写意风",
+  "mean": "只用少量黑墨和简练线条表现对象，强调留白和概括",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "ink wash",
+   "monochrome"
+  ]
+ },
+ "superflat": {
+  "cn": "超扁平",
+  "mean": "强调二维平面、扁平色块和日本流行视觉感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "decorative",
+   "stylized"
+  ]
+ },
+ "surreal": {
+  "cn": "超现实主义",
+  "mean": "把现实物体以不合常理、梦境般的方式组合",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "decorative",
+   "stylized"
+  ]
+ },
+ "tarot_(medium)": {
+  "cn": "塔罗牌画面 / 塔罗牌风格",
+  "mean": "整张图被设计成一张塔罗牌，通常带牌框、象征图案和仪式感构图",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "decorative",
+   "ornate"
+  ]
+ },
+ "thick_lineart": {
+  "cn": "粗线稿",
+  "mean": "整套线稿都明显比常规线条更粗、更有重量",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "lineart",
+   "rough lines"
+  ]
+ },
+ "thick_outlines": {
+  "cn": "粗外轮廓",
+  "mean": "人物或物体最外圈描边特别粗",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "lineart",
+   "rough lines"
+  ]
+ },
+ "toon_(style)": {
+  "cn": "西式卡通风",
+  "mean": "整体造型、线条和表情接近西方动画或卡通",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ },
+ "traditional_media": {
+  "cn": "传统媒材 / 宣纸 / 绢本 / 纸本质感",
+  "mean": "真的用铅笔、颜料等实体工具完成，不是纯数码绘制",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "ukiyo-e": {
+  "cn": "浮世绘",
+  "mean": "模仿日本浮世绘版画的平面色块、线条和构图",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "flat color",
+   "woodblock print"
+  ]
+ },
+ "vaporwave": {
+  "cn": "蒸汽波",
+  "mean": "粉紫霓虹、复古电脑、雕像等元素组成的怀旧数码审美",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "vaporwave aesthetic",
+   "neon magenta and cyan",
+   "VHS glitch overlay",
+   "marble statue",
+   "grid horizon",
+   "1980s digital art"
+  ]
+ },
+ "vhs_artifacts": {
+  "cn": "VHS录像带伪影",
+  "mean": "旧录像带式横纹、噪点、画面抖动和颜色错位",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "vignetting": {
+  "cn": "暗角",
+  "mean": "画面四周明显压暗，让视线更集中到中间",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "texture",
+   "grain"
+  ]
+ },
+ "warm_colors": {
+  "cn": "暖色调",
+  "mean": "整体以红、橙、黄等暖色为主",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "watercolor_(medium)": {
+  "cn": "水彩画",
+  "mean": "真实水彩颜料绘制，颜色透明，常有水痕和晕染",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "watercolor (medium)",
+   "transparent wash",
+   "color bleeding",
+   "wet edges",
+   "bloom spots",
+   "paper texture",
+   "light pigment",
+   "soft irregular edges",
+   "pigment granulation",
+   "traditional media",
+   "transparent colors",
+   "watercolor wash"
+  ]
+ },
+ "watercolor_effect": {
+  "cn": "水彩效果",
+  "mean": "不是实际水彩媒材，但视觉上故意做出水彩晕染感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "flat color",
+   "simple shading"
+  ]
+ },
+ "watercolor_pencil_(medium)": {
+  "cn": "水溶彩铅",
+  "mean": "先像彩铅一样画，再用水化开形成水彩式晕染",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "traditional media",
+   "texture"
+  ]
+ },
+ "weirdcore": {
+  "cn": "怪核",
+  "mean": "用低清、诡异空间和不安文字制造梦境般怪异感",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ },
+ "western_comics_(style)": {
+  "cn": "欧美漫画风",
+  "mean": "模仿欧美漫画常见的墨线、阴影和夸张造型",
+  "sources": [
+   "tags",
+   "recipes"
+  ],
+  "words": [
+   "stylized",
+   "bold outlines"
+  ]
+ }
+}
