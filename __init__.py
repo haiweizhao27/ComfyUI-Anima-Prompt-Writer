@@ -9,7 +9,7 @@ from .nodes import NODE_CLASS_MAPPINGS as _M, NODE_DISPLAY_NAME_MAPPINGS as _D
 NODE_CLASS_MAPPINGS = dict(_M)
 NODE_DISPLAY_NAME_MAPPINGS = dict(_D)
 
-for _name in ("nodes_qwen", "nodes_h3", "nodes_moss"):
+for _name in ():
     try:
         _m = importlib.import_module("." + _name, __package__)
         NODE_CLASS_MAPPINGS.update(getattr(_m, "NODE_CLASS_MAPPINGS", {}))
